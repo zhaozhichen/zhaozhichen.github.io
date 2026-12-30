@@ -658,6 +658,39 @@ a:focus-visible,
   background: #14161a;
 }
 
+.btn-next-overlay {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 4;
+  padding: 0.72rem 1.85rem;
+  border-radius: 999px;
+  border: 1px solid rgba(212, 175, 106, 0.55);
+  background: rgba(16, 17, 19, 0.78);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  color: var(--accent-gold);
+  font-size: 1.05rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  cursor: pointer;
+  white-space: nowrap;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.58);
+  transition: transform 0.14s ease, background-color 0.16s ease, border-color 0.16s ease, color 0.16s ease;
+}
+
+.btn-next-overlay:hover {
+  background: var(--accent-gold);
+  color: #14120e;
+  border-color: var(--accent-gold);
+  transform: translate(-50%, -50%) scale(1.04);
+}
+
+.btn-next-overlay:active {
+  transform: translate(-50%, -50%) scale(0.97);
+}
+
 /* ---------- Scale Ruler ---------- */
 .scale-ruler {
   width: min(740px, 100%);

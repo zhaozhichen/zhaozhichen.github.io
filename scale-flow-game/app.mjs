@@ -298,6 +298,7 @@ async function startRound(idx) {
   canvas.getContext('2d').clearRect(0, 0, canvas.width, canvas.height);
 
   $('plaque-panel').hidden = true;
+  $('btn-next-round').hidden = true;
   $('stage-loading').hidden = false;
   $('guess-input').value = '';
   $('btn-manual-hit').disabled = false;
@@ -570,6 +571,7 @@ function resolveRound({ hit, source, spoken = '' }) {
 
   const isLastRound = state.roundIdx >= state.queue.length - 1;
   $('btn-next-round').textContent = isLastRound ? '查看结果' : '下一题';
+  $('btn-next-round').hidden = false;
 
   $('plaque-panel').hidden = false;
   syncRightRail();

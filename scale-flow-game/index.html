@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>尺度流 · ScaleFlow</title>
-  <link rel="stylesheet" href="./style.css?v=20261230a" />
+  <link rel="stylesheet" href="./style.css?v=20261230b" />
 </head>
 <body>
   <div id="ambient-wash" class="ambient-wash" aria-hidden="true"></div>
@@ -85,22 +85,6 @@
       <div class="stage-right">
         <span id="stage-streak" class="stage-streak" hidden>×2</span>
         <span id="stage-score" class="stage-score">0</span>
-        <button type="button" id="btn-toggle-log" class="btn btn-icon" aria-pressed="true" title="收听记录" aria-label="收听记录">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <line x1="8" y1="6" x2="21" y2="6"></line>
-            <line x1="8" y1="12" x2="21" y2="12"></line>
-            <line x1="8" y1="18" x2="21" y2="18"></line>
-            <line x1="3" y1="6" x2="3.01" y2="6"></line>
-            <line x1="3" y1="12" x2="3.01" y2="12"></line>
-            <line x1="3" y1="18" x2="3.01" y2="18"></line>
-          </svg>
-        </button>
-        <button type="button" id="btn-toggle-sound" class="btn btn-icon" title="音效" aria-label="音效" aria-pressed="true">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
-            <path d="M15.54 8.46a5 5 0 0 1 0 7.07M19.07 4.93a10 10 0 0 1 0 14.14"></path>
-          </svg>
-        </button>
         <button type="button" id="btn-toggle-fullscreen" class="btn btn-icon" title="全屏 (F)" aria-label="全屏">
           <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <path d="M8 3H5a2 2 0 0 0-2 2v3m18 0V5a2 2 0 0 0-2-2h-3m0 18h3a2 2 0 0 0 2-2v-3M3 16v3a2 2 0 0 0 2 2h3"></path>
@@ -136,42 +120,15 @@
         </div>
       </div>
 
-      <!-- Right Rail: Reveal Plaque + Live Speech Log -->
-      <div id="stage-rail" class="stage-rail">
-        <aside id="plaque-panel" class="plaque-panel" hidden aria-live="polite">
-          <div class="plaque-top-row">
-            <span id="plaque-status" class="plaque-status">✓ 8×8</span>
-            <span id="plaque-points" class="plaque-points">+720</span>
-          </div>
-          <h2 id="plaque-title" class="plaque-title">蒙娜丽莎</h2>
-          <p id="plaque-subtitle" class="plaque-subtitle">列奥纳多·达·芬奇 · 约1503</p>
-
-          <div class="entropy-card">
-            <div class="entropy-header">
-              <span class="entropy-title">残差熵</span>
-              <span id="entropy-peak-label" class="entropy-peak">8→16</span>
-            </div>
-            <svg id="entropy-svg" class="entropy-svg" viewBox="0 0 300 96" role="img" aria-label="残差熵曲线"></svg>
-          </div>
-        </aside>
-
-        <section id="voice-log-panel" class="voice-log-panel" aria-label="收听记录">
-          <div class="voice-log-head">
-            <span class="voice-log-title">收听</span>
-            <div class="voice-log-head-right">
-              <span id="voice-log-count" class="voice-log-count">0</span>
-              <button type="button" id="btn-clear-log" class="btn-link" title="清空">清空</button>
-            </div>
-          </div>
-          <div id="voice-log-interim" class="voice-log-interim" hidden aria-live="polite">
-            <span class="interim-dot" aria-hidden="true"></span>
-            <span id="voice-log-interim-text" class="interim-text"></span>
-          </div>
-          <ul id="voice-log-list" class="voice-log-list" aria-live="polite">
-            <li class="voice-log-empty">—</li>
-          </ul>
-        </section>
-      </div>
+      <!-- Reveal Plaque -->
+      <aside id="plaque-panel" class="plaque-panel" hidden aria-live="polite">
+        <div class="plaque-top-row">
+          <span id="plaque-status" class="plaque-status">✓ 8×8</span>
+          <span id="plaque-points" class="plaque-points">+720</span>
+        </div>
+        <h2 id="plaque-title" class="plaque-title">蒙娜丽莎</h2>
+        <p id="plaque-subtitle" class="plaque-subtitle">列奥纳多·达·芬奇 · 约1503</p>
+      </aside>
     </main>
 
     <footer class="voice-dock">
@@ -188,18 +145,8 @@
         </div>
       </div>
 
-      <form id="guess-form" class="guess-form">
-        <label for="guess-input" class="visually-hidden">输入答案</label>
-        <input id="guess-input" type="text" autocomplete="off" placeholder="输入答案…" />
-        <button type="submit" class="btn btn-secondary btn-icon" title="提交" aria-label="提交">↵</button>
-      </form>
-
       <div class="host-controls">
-        <button type="button" id="btn-step-prev" class="btn btn-ghost btn-icon" title="退一阶 (←)" aria-label="退一阶">←</button>
-        <button type="button" id="btn-pause" class="btn btn-ghost btn-icon" title="暂停/继续 (Space)" aria-label="暂停或继续">⏸</button>
-        <button type="button" id="btn-step-next" class="btn btn-ghost btn-icon" title="进一阶 (→)" aria-label="进一阶">→</button>
-        <button type="button" id="btn-manual-hit" class="btn btn-hit-manual btn-sm" title="判中 (H)">判中</button>
-        <button type="button" id="btn-reveal" class="btn btn-ghost btn-sm" title="揭晓 (R)">揭晓</button>
+        <button type="button" id="btn-reveal" class="btn btn-secondary btn-sm" title="揭晓答案 (R)">揭晓答案</button>
       </div>
     </footer>
   </div>
@@ -273,6 +220,6 @@
     </div>
   </dialog>
 
-  <script type="module" src="./app.mjs?v=20261230a"></script>
+  <script type="module" src="./app.mjs?v=20261230b"></script>
 </body>
 </html>

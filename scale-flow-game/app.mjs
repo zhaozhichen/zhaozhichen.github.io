@@ -8,7 +8,7 @@ import {
   drawPooledLevel,
   drawPooledTransition,
 } from './pooling.mjs';
-import { compileTarget, matchAlternatives, matchSinglePhrase } from './matcher.mjs';
+import { compileTarget, matchAlternatives } from './matcher.mjs';
 import { VoiceController, SoundCues, isSpeechSupported } from './voice.mjs';
 
 const STAGE_SCORES = {
@@ -45,8 +45,6 @@ const state = {
   totalScore: 0,
   streak: 0,
   history: [],
-  voiceLogVisible: true,
-  voiceLogCount: 0,
 
   currentItem: null,
   currentTarget: null,
@@ -211,8 +209,6 @@ async function startSession({ withVoice }) {
   state.history = [];
 
   showView('stage');
-  clearVoiceLog();
-  syncRightRail();
   updateHud();
 
   if (withVoice) voice.start();
@@ -285,7 +281,6 @@ async function startRound(idx) {
   state.resolved = false;
   state.paused = false;
   state.pausedElapsedMs = 0;
-  $('btn-pause').textContent = '⏸';
 
   const item = state.queue[idx];
   state.currentItem = item;
@@ -300,19 +295,12 @@ async function startRound(idx) {
   $('plaque-panel').hidden = true;
   $('btn-next-round').hidden = true;
   $('stage-loading').hidden = false;
-  $('guess-input').value = '';
-  $('btn-manual-hit').disabled = false;
   $('btn-reveal').disabled = false;
   setTranscriptDisplay('', 'placeholder');
-  setVoiceLogInterim('');
-  syncRightRail();
 
   const catObj = state.categories.find((c) => c.id === item.category);
   const catName = catObj ? catObj.name : item.category;
   $('stage-category').textContent = catName;
-  if (state.voiceLogCount > 0) {
-    addVoiceLogSeparator(`#${idx + 1}`);
-  }
   updateHud();
   voice.resetRoundWindow();
 
@@ -497,12 +485,10 @@ function togglePause() {
     state.paused = true;
     state.pausedElapsedMs = performance.now() - state.stepStartedAt;
     cancelRoundLoop();
-    $('btn-pause').textContent = '▶';
     $('ruler-countdown').textContent = '暂停';
   } else {
     state.paused = false;
     state.stepStartedAt = performance.now() - state.pausedElapsedMs;
-    $('btn-pause').textContent = '⏸';
     startRoundLoop();
   }
 }
@@ -545,7 +531,6 @@ function resolveRound({ hit, source, spoken = '' }) {
   triggerFrameJelly('original', { gleam: true });
   $('ruler-fill').style.width = '100%';
   $('ruler-countdown').textContent = `${elapsedSec.toFixed(1)}s`;
-  $('btn-manual-hit').disabled = true;
   $('btn-reveal').disabled = true;
   updateRulerTickStates(hit ? state.stepIdx : -1);
   updateHud();
@@ -567,14 +552,16 @@ function resolveRound({ hit, source, spoken = '' }) {
   $('plaque-subtitle').textContent = item.subtitle || item.titleEn || '';
   $('plaque-subtitle').hidden = !item.subtitle && !item.titleEn;
 
-  renderEntropySvg(state.currentPyramid, hit ? step : null);
-
   const isLastRound = state.roundIdx >= state.queue.length - 1;
   $('btn-next-round').textContent = isLastRound ? '查看结果' : '下一题';
   $('btn-next-round').hidden = false;
 
   $('plaque-panel').hidden = false;
-  syncRightRail();
+  requestAnimationFrame(() => {
+    if (state.currentPyramid && !$('view-stage').hidden) {
+      layoutArtworkFrame(state.currentPyramid.aspectRatio);
+    }
+  });
 }
 
 function renderEntropySvg(pyramid, crackedStep) {
@@ -746,112 +733,20 @@ function handleVoiceState({ state: vState, message }) {
   }
 }
 
-function handleVoiceTranscript({ display, interim = '', final = '', alternatives = [] }) {
-  if ($('view-stage').hidden) return;
+function handleVoiceTranscript({ display, alternatives = [] }) {
+  if ($('view-stage').hidden || state.resolved) return;
 
-  if (!state.resolved && !state.voiceLogVisible) {
-    setTranscriptDisplay(display, '');
-  }
-  setVoiceLogInterim(interim);
+  setTranscriptDisplay(display, '');
 
-  if (!state.resolved && state.currentTarget) {
+  if (state.currentTarget) {
     const res = matchAlternatives(alternatives, state.currentTarget);
     if (res.matched) {
-      setVoiceLogInterim('');
-      appendVoiceLogEntry({
-        text: res.spoken || display,
-        alternatives,
-        hit: true,
-      });
       resolveRound({
         hit: true,
         source: 'voice',
         spoken: res.spoken || display,
       });
-      return;
     }
-  }
-
-  if (final && final.trim()) {
-    appendVoiceLogEntry({
-      text: final.trim(),
-      alternatives,
-      hit: false,
-    });
-  }
-}
-
-function syncRightRail() {
-  const plaqueOpen = !$('plaque-panel').hidden;
-  $('voice-log-panel').hidden = !state.voiceLogVisible;
-  $('stage-rail').hidden = !plaqueOpen && !state.voiceLogVisible;
-  $('btn-toggle-log').setAttribute('aria-pressed', String(state.voiceLogVisible));
-  requestAnimationFrame(() => {
-    if (state.currentPyramid && !$('view-stage').hidden) {
-      layoutArtworkFrame(state.currentPyramid.aspectRatio);
-      if (!state.resolved) renderCurrentStep(false);
-    }
-  });
-}
-
-function clearVoiceLog() {
-  state.voiceLogCount = 0;
-  $('voice-log-count').textContent = '0';
-  $('voice-log-interim').hidden = true;
-  $('voice-log-interim-text').textContent = '';
-  $('voice-log-list').innerHTML = '<li class="voice-log-empty">—</li>';
-}
-
-function setVoiceLogInterim(text) {
-  const clean = String(text || '').trim();
-  const box = $('voice-log-interim');
-  if (!clean) {
-    box.hidden = true;
-    $('voice-log-interim-text').textContent = '';
-  } else {
-    box.hidden = false;
-    $('voice-log-interim-text').textContent = clean;
-  }
-}
-
-function addVoiceLogSeparator(label) {
-  const list = $('voice-log-list');
-  const empty = list.querySelector('.voice-log-empty');
-  if (empty) empty.remove();
-  const li = document.createElement('li');
-  li.className = 'voice-log-sep';
-  li.textContent = label;
-  list.prepend(li);
-}
-
-function appendVoiceLogEntry({ text, alternatives = [], hit = false }) {
-  const list = $('voice-log-list');
-  const empty = list.querySelector('.voice-log-empty');
-  if (empty) empty.remove();
-
-  const step = state.steps[state.stepIdx];
-  const scaleLabel = step === 'original' ? '原图' : step ? `${step}×${step}` : '—';
-  const otherAlts = alternatives
-    .map((s) => s.trim())
-    .filter((s) => s && s !== text)
-    .slice(0, 3);
-
-  const li = document.createElement('li');
-  li.className = `voice-log-entry${hit ? ' is-hit' : ''}`;
-  li.innerHTML = `
-    <div class="voice-log-entry-row">
-      <span class="voice-log-entry-text">${escapeHtml(text)}</span>
-      <span class="voice-log-entry-meta">${hit ? `✓ ${scaleLabel}` : scaleLabel}</span>
-    </div>
-    ${otherAlts.length > 0 ? `<div class="voice-log-entry-alts">${escapeHtml(otherAlts.join(' / '))}</div>` : ''}
-  `;
-
-  list.prepend(li);
-  state.voiceLogCount++;
-  $('voice-log-count').textContent = String(state.voiceLogCount);
-
-  while (list.children.length > 60) {
-    list.lastElementChild?.remove();
   }
 }
 
@@ -1004,44 +899,12 @@ function bindEvents() {
     else voice.start();
   });
 
-  $('btn-pause').addEventListener('click', togglePause);
-  $('btn-step-prev').addEventListener('click', () => manualStep(-1));
-  $('btn-step-next').addEventListener('click', () => manualStep(1));
-  $('btn-manual-hit').addEventListener('click', () => resolveRound({ hit: true, source: 'manual' }));
   $('btn-reveal').addEventListener('click', () => resolveRound({ hit: false, source: 'reveal' }));
   $('btn-next-round').addEventListener('click', advanceRound);
-
-  $('btn-toggle-log').addEventListener('click', () => {
-    state.voiceLogVisible = !state.voiceLogVisible;
-    syncRightRail();
-  });
-
-  $('btn-clear-log').addEventListener('click', clearVoiceLog);
-
-  $('btn-toggle-sound').addEventListener('click', () => {
-    sound.enabled = !sound.enabled;
-    const btn = $('btn-toggle-sound');
-    btn.setAttribute('aria-pressed', String(sound.enabled));
-    btn.style.opacity = sound.enabled ? '1' : '0.4';
-  });
 
   $('btn-toggle-fullscreen').addEventListener('click', () => {
     if (!document.fullscreenElement) document.documentElement.requestFullscreen?.().catch(() => {});
     else document.exitFullscreen?.().catch(() => {});
-  });
-
-  const guessForm = $('guess-form');
-  const guessInput = $('guess-input');
-  guessForm.addEventListener('submit', (e) => {
-    e.preventDefault();
-    submitTextGuess();
-  });
-  guessInput.addEventListener('keydown', (e) => {
-    if (e.key === 'Enter') {
-      e.preventDefault();
-      if (e.isComposing || e.keyCode === 229) return;
-      guessForm.requestSubmit();
-    }
   });
 
   $('btn-summary-lobby').addEventListener('click', () => showView('lobby'));

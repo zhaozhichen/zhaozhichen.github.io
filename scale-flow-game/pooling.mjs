@@ -109,66 +109,7 @@ export function computePooledGrid(integral, b) {
 }
 
 /**
- * Compute Shannon residual entropy (bits / child block) between a coarse grid b
- * and its 2x finer grid 2b.
- *
- * Each parent block splits into 4 children; residuals delta = child - parent
- * are quantized with binWidth = 8 and Shannon entropy is averaged across R, G, B.
- *
- * @param {{ b: number, rgb: Uint8ClampedArray }} parentGrid
- * @param {{ b: number, rgb: Uint8ClampedArray }} childGrid
- * @param {number} [binWidth=8]
- */
-export function computeResidualEntropy(parentGrid, childGrid, binWidth = 8) {
-  const pb = parentGrid.b;
-  const cb = childGrid.b;
-  if (cb !== pb * 2) {
-    throw new Error(`Expected child grid ${pb * 2}, got ${cb}`);
-  }
-
-  const totalChildren = cb * cb;
-  // Residual range is [-255, 255], quantized into integer bins offset by +64
-  const bins = [new Map(), new Map(), new Map()];
-
-  for (let py = 0; py < pb; py++) {
-    for (let px = 0; px < pb; px++) {
-      const pIdx = (py * pb + px) * 3;
-      const pr = parentGrid.rgb[pIdx];
-      const pg = parentGrid.rgb[pIdx + 1];
-      const pbl = parentGrid.rgb[pIdx + 2];
-
-      for (let dy = 0; dy < 2; dy++) {
-        for (let dx = 0; dx < 2; dx++) {
-          const cx = px * 2 + dx;
-          const cy = py * 2 + dy;
-          const cIdx = (cy * cb + cx) * 3;
-          const dr = Math.round((childGrid.rgb[cIdx] - pr) / binWidth);
-          const dg = Math.round((childGrid.rgb[cIdx + 1] - pg) / binWidth);
-          const db = Math.round((childGrid.rgb[cIdx + 2] - pbl) / binWidth);
-
-          bins[0].set(dr, (bins[0].get(dr) || 0) + 1);
-          bins[1].set(dg, (bins[1].get(dg) || 0) + 1);
-          bins[2].set(db, (bins[2].get(db) || 0) + 1);
-        }
-      }
-    }
-  }
-
-  let entropySum = 0;
-  for (let ch = 0; ch < 3; ch++) {
-    let h = 0;
-    for (const count of bins[ch].values()) {
-      const p = count / totalChildren;
-      if (p > 0) h -= p * Math.log2(p);
-    }
-    entropySum += h;
-  }
-
-  return Number((entropySum / 3).toFixed(3));
-}
-
-/**
- * Precompute all pooled grid levels and the residual entropy curve for an image.
+ * Precompute all pooled grid levels for an image.
  *
  * @param {Uint8ClampedArray|Uint8Array} rgba
  * @param {number} width
@@ -182,34 +123,12 @@ export function buildScalePyramid(rgba, width, height, steps = DEFAULT_GRID_STEP
     ? [levels[0].rgb[0], levels[0].rgb[1], levels[0].rgb[2]]
     : [32, 34, 38];
 
-  const entropyCurve = [];
-  for (let i = 0; i < levels.length - 1; i++) {
-    const parent = levels[i];
-    const child = levels[i + 1];
-    if (child.b === parent.b * 2) {
-      entropyCurve.push({
-        fromB: parent.b,
-        toB: child.b,
-        bits: computeResidualEntropy(parent, child),
-      });
-    }
-  }
-
-  let peakTransition = entropyCurve[0] || null;
-  for (const pt of entropyCurve) {
-    if (!peakTransition || pt.bits > peakTransition.bits) {
-      peakTransition = pt;
-    }
-  }
-
   return {
     width,
     height,
     aspectRatio: width / height,
     avgColor,
     levels,
-    entropyCurve,
-    peakTransition,
   };
 }
 

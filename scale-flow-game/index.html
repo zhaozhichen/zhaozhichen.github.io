@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>尺度流 · ScaleFlow</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <div id="ambient-wash" class="ambient-wash" aria-hidden="true"></div>
+
+  <!-- ========== VIEW 1: LOBBY ========== -->
+  <div id="view-lobby" class="view view-lobby">
+    <main class="lobby-main">
+      <section class="hero-visual" aria-label="尺度流">
+        <div class="hero-mark" aria-hidden="true">
+          <span class="hm hm-1"></span>
+          <span class="hm-arrow"></span>
+          <span class="hm hm-2"><i></i><i></i><i></i><i></i></span>
+          <span class="hm-arrow"></span>
+          <span class="hm hm-4">
+            <i></i><i></i><i></i><i></i>
+            <i></i><i></i><i></i><i></i>
+            <i></i><i></i><i></i><i></i>
+            <i></i><i></i><i></i><i></i>
+          </span>
+        </div>
+        <h1 class="hero-title">尺度流</h1>
+      </section>
+
+      <section class="category-section" aria-label="主题">
+        <div id="category-grid" class="category-grid" role="radiogroup" aria-label="主题"></div>
+      </section>
+
+      <section class="config-strip" aria-label="设置">
+        <label class="config-pill">
+          <span>步频</span>
+          <select id="cfg-interval" aria-label="细化步频">
+            <option value="800">0.8s</option>
+            <option value="1000" selected>1.0s</option>
+            <option value="1500">1.5s</option>
+            <option value="2000">2.0s</option>
+            <option value="3000">3.0s</option>
+          </select>
+        </label>
+
+        <label class="config-pill">
+          <span>题数</span>
+          <select id="cfg-rounds" aria-label="本局题数">
+            <option value="5">5</option>
+            <option value="10" selected>10</option>
+            <option value="20">20</option>
+            <option value="999">全部</option>
+          </select>
+        </label>
+      </section>
+
+      <div class="lobby-cta">
+        <button type="button" id="btn-start-voice" class="btn btn-primary btn-lg">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z"></path>
+            <path d="M19 10v2a7 7 0 0 1-14 0v-2"></path>
+            <line x1="12" y1="19" x2="12" y2="23"></line>
+          </svg>
+          开始
+        </button>
+        <button type="button" id="btn-open-answers" class="btn btn-secondary btn-lg">答案</button>
+        <p id="lobby-mic-note" class="mic-note" hidden aria-live="polite"></p>
+      </div>
+    </main>
+  </div>
+
+  <!-- ========== VIEW 2: BIG-SCREEN STAGE ========== -->
+  <div id="view-stage" class="view view-stage" hidden>
+    <header class="stage-header">
+      <div class="stage-left">
+        <button type="button" id="btn-back-lobby" class="btn btn-icon" title="返回" aria-label="返回">←</button>
+        <span id="stage-category" class="stage-category">世界名画</span>
+      </div>
+
+      <div class="stage-center">
+        <span id="stage-round" class="stage-round">1 / 10</span>
+      </div>
+
+      <div class="stage-right">
+        <span id="stage-streak" class="stage-streak" hidden>×2</span>
+        <span id="stage-score" class="stage-score">0</span>
+        <button type="button" id="btn-toggle-log" class="btn btn-icon" aria-pressed="true" title="收听记录" aria-label="收听记录">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="8" y1="6" x2="21" y2="6"></line>
+            <line x1="8" y1="12" x2="21" y2="12"></line>
+            <line x1="8" y1="18" x2="21" y2="18"></line>
+            <line x1="3" y1="6" x2="3.01" y2="6"></line>
+            <line x1="3" y1="12" x2="3.01" y2="12"></line>
+            <line x1="3" y1="18" x2="3.01" y2="18"></line>
+          </svg>
+        </button>
+        <button type="button" id="btn-toggle-sound" class="btn btn-icon" title="音效" aria-label="音效" aria-pressed="true">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
+            <path d="M15.54 8.46a5 5 0 0 1 0 7.07M19.07 4.93a10 10 0 0 1 0 14.14"></path>
+          </svg>
+        </button>
+        <button type="button" id="btn-toggle-fullscreen" class="btn btn-icon" title="全屏 (F)" aria-label="全屏">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M8 3H5a2 2 0 0 0-2 2v3m18 0V5a2 2 0 0 0-2-2h-3m0 18h3a2 2 0 0 0 2-2v-3M3 16v3a2 2 0 0 0 2 2h3"></path>
+          </svg>
+        </button>
+      </div>
+    </header>
+
+    <main id="stage-body" class="stage-body">
+      <div class="artwork-column">
+        <div id="artwork-shell" class="artwork-shell">
+          <div id="artwork-frame" class="artwork-frame">
+            <canvas id="stage-canvas" class="stage-canvas"></canvas>
+            <img id="reveal-img" class="reveal-img" alt="" decoding="async" hidden />
+            <div id="hit-flash" class="hit-flash" aria-hidden="true"></div>
+            <div id="stage-loading" class="stage-loading" hidden></div>
+          </div>
+        </div>
+
+        <div class="scale-ruler" aria-label="细化进度">
+          <div class="ruler-meta">
+            <span id="ruler-grid-label" class="grid-label">1×1</span>
+            <div class="ruler-right-meta">
+              <span id="ruler-potential" class="potential-score">+1000</span>
+              <span id="ruler-countdown" class="countdown-text">1.0s</span>
+            </div>
+          </div>
+          <div class="ruler-track">
+            <div id="ruler-fill" class="ruler-fill"></div>
+          </div>
+          <div id="ruler-ticks" class="ruler-ticks"></div>
+        </div>
+      </div>
+
+      <!-- Right Rail: Reveal Plaque + Live Speech Log -->
+      <div id="stage-rail" class="stage-rail">
+        <aside id="plaque-panel" class="plaque-panel" hidden aria-live="polite">
+          <div class="plaque-top-row">
+            <span id="plaque-status" class="plaque-status">✓ 8×8</span>
+            <span id="plaque-points" class="plaque-points">+720</span>
+          </div>
+          <h2 id="plaque-title" class="plaque-title">蒙娜丽莎</h2>
+          <p id="plaque-subtitle" class="plaque-subtitle">列奥纳多·达·芬奇 · 约1503</p>
+
+          <div class="entropy-card">
+            <div class="entropy-header">
+              <span class="entropy-title">残差熵</span>
+              <span id="entropy-peak-label" class="entropy-peak">8→16</span>
+            </div>
+            <svg id="entropy-svg" class="entropy-svg" viewBox="0 0 300 96" role="img" aria-label="残差熵曲线"></svg>
+          </div>
+
+          <button type="button" id="btn-next-round" class="btn btn-primary btn-full">下一题</button>
+        </aside>
+
+        <section id="voice-log-panel" class="voice-log-panel" aria-label="收听记录">
+          <div class="voice-log-head">
+            <span class="voice-log-title">收听</span>
+            <div class="voice-log-head-right">
+              <span id="voice-log-count" class="voice-log-count">0</span>
+              <button type="button" id="btn-clear-log" class="btn-link" title="清空">清空</button>
+            </div>
+          </div>
+          <div id="voice-log-interim" class="voice-log-interim" hidden aria-live="polite">
+            <span class="interim-dot" aria-hidden="true"></span>
+            <span id="voice-log-interim-text" class="interim-text"></span>
+          </div>
+          <ul id="voice-log-list" class="voice-log-list" aria-live="polite">
+            <li class="voice-log-empty">—</li>
+          </ul>
+        </section>
+      </div>
+    </main>
+
+    <footer class="voice-dock">
+      <div class="voice-cluster">
+        <button type="button" id="btn-mic-toggle" class="mic-pill" aria-pressed="false" title="开关麦克风">
+          <span class="mic-indicator" aria-hidden="true"></span>
+          <span id="mic-status-text">麦克风</span>
+          <span class="eq-bars" id="eq-bars" aria-hidden="true">
+            <i></i><i></i><i></i><i></i><i></i>
+          </span>
+        </button>
+        <div class="transcript-box" aria-live="polite" aria-atomic="true">
+          <span id="transcript-text" class="transcript-text placeholder"></span>
+        </div>
+      </div>
+
+      <form id="guess-form" class="guess-form">
+        <label for="guess-input" class="visually-hidden">输入答案</label>
+        <input id="guess-input" type="text" autocomplete="off" placeholder="输入答案…" />
+        <button type="submit" class="btn btn-secondary btn-icon" title="提交" aria-label="提交">↵</button>
+      </form>
+
+      <div class="host-controls">
+        <button type="button" id="btn-step-prev" class="btn btn-ghost btn-icon" title="退一阶 (←)" aria-label="退一阶">←</button>
+        <button type="button" id="btn-pause" class="btn btn-ghost btn-icon" title="暂停/继续 (Space)" aria-label="暂停或继续">⏸</button>
+        <button type="button" id="btn-step-next" class="btn btn-ghost btn-icon" title="进一阶 (→)" aria-label="进一阶">→</button>
+        <button type="button" id="btn-manual-hit" class="btn btn-hit-manual btn-sm" title="判中 (H)">判中</button>
+        <button type="button" id="btn-reveal" class="btn btn-ghost btn-sm" title="揭晓 (R)">揭晓</button>
+      </div>
+    </footer>
+  </div>
+
+  <!-- ========== VIEW 3: SUMMARY ========== -->
+  <div id="view-summary" class="view view-summary" hidden>
+    <header class="top-nav">
+      <div class="brand">
+        <span class="brand-title">本局结果</span>
+      </div>
+      <div class="nav-actions">
+        <button type="button" id="btn-summary-lobby" class="btn btn-ghost btn-sm">展厅</button>
+        <button type="button" id="btn-summary-replay" class="btn btn-primary btn-sm">再来一局</button>
+      </div>
+    </header>
+
+    <main class="summary-main">
+      <section class="summary-hero">
+        <div class="summary-metric">
+          <span class="metric-label">总分</span>
+          <strong id="sum-total-score" class="metric-big">0</strong>
+        </div>
+        <div class="summary-metric">
+          <span class="metric-label">命中</span>
+          <strong id="sum-hit-rate" class="metric-big">0 / 10</strong>
+        </div>
+        <div class="summary-metric">
+          <span class="metric-label">均尺度</span>
+          <strong id="sum-avg-scale" class="metric-big">—</strong>
+        </div>
+        <div class="summary-metric">
+          <span class="metric-label">最快</span>
+          <strong id="sum-best-scale" class="metric-big">—</strong>
+        </div>
+      </section>
+
+      <div id="summary-gallery" class="summary-gallery"></div>
+    </main>
+  </div>
+
+  <!-- ========== VIEW 4: ANSWERS GALLERY ========== -->
+  <div id="view-answers" class="view view-answers" hidden>
+    <header class="top-nav">
+      <div class="brand">
+        <button type="button" id="btn-answers-back" class="btn btn-icon" title="返回" aria-label="返回">←</button>
+        <span id="answers-title" class="brand-title">世界名画</span>
+        <span id="answers-count" class="muted-text">40</span>
+      </div>
+    </header>
+
+    <main class="answers-main">
+      <div id="answers-grid" class="answers-grid"></div>
+    </main>
+  </div>
+
+  <!-- ========== DIALOG: CONFIRM VIEW ANSWERS ========== -->
+  <dialog id="dialog-answers-confirm" closedby="any" aria-labelledby="answers-confirm-title">
+    <div class="dialog-inner">
+      <header class="dialog-head">
+        <h1 id="answers-confirm-title">查看答案？</h1>
+      </header>
+      <div class="dialog-body prose">
+        <p id="answers-confirm-desc">将展示该类别全部原图与标签，可能提前剧透题目。</p>
+      </div>
+      <footer class="dialog-foot dialog-foot-end">
+        <form method="dialog" class="dialog-foot-btns">
+          <button type="submit" value="cancel" class="btn btn-ghost btn-sm" autofocus>取消</button>
+          <button type="submit" value="confirm" class="btn btn-primary btn-sm">查看答案</button>
+        </form>
+      </footer>
+    </div>
+  </dialog>
+
+  <script type="module" src="./app.mjs"></script>
+</body>
+</html>

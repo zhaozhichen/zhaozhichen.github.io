@@ -1,0 +1,7733 @@
+{
+  "categories": [
+    {
+      "id": "animals",
+      "name": "动物世界",
+      "nameEn": "Wildlife",
+      "icon": "🐼"
+    },
+    {
+      "id": "logos",
+      "name": "品牌标志",
+      "nameEn": "Brand Logos",
+      "icon": "™️"
+    },
+    {
+      "id": "food",
+      "name": "世界美食",
+      "nameEn": "World Food",
+      "icon": "🍜"
+    },
+    {
+      "id": "sports",
+      "name": "体育运动",
+      "nameEn": "Sports",
+      "icon": "⚽"
+    },
+    {
+      "id": "cities",
+      "name": "世界城市",
+      "nameEn": "World Cities",
+      "icon": "🗼"
+    },
+    {
+      "id": "flags",
+      "name": "世界国旗",
+      "nameEn": "World Flags",
+      "icon": "🏳️"
+    },
+    {
+      "id": "characters",
+      "name": "经典角色",
+      "nameEn": "Characters",
+      "icon": "🎮"
+    },
+    {
+      "id": "people",
+      "name": "名人",
+      "nameEn": "Icons",
+      "icon": "👤"
+    },
+    {
+      "id": "movies",
+      "name": "经典电影",
+      "nameEn": "Classic Cinema",
+      "icon": "🎬"
+    },
+    {
+      "id": "art",
+      "name": "世界名画",
+      "nameEn": "Masterpieces",
+      "icon": "🖼️"
+    },
+    {
+      "id": "albums",
+      "name": "专辑封面",
+      "nameEn": "Album Covers",
+      "icon": "💿"
+    },
+    {
+      "id": "history",
+      "name": "历史名照",
+      "nameEn": "Iconic Moments",
+      "icon": "📷"
+    }
+  ],
+  "items": [
+    {
+      "id": "giant-panda",
+      "category": "animals",
+      "title": "大熊猫",
+      "titleEn": "Giant Panda",
+      "subtitle": "Ailuropoda melanoleuca",
+      "aliases": [
+        "大熊猫",
+        "熊猫",
+        "国宝",
+        "Giant Panda",
+        "Panda"
+      ],
+      "image": "assets/animals/giant-panda.webp",
+      "width": 720,
+      "height": 480
+    },
+    {
+      "id": "giraffe",
+      "category": "animals",
+      "title": "长颈鹿",
+      "titleEn": "Giraffe",
+      "subtitle": "Giraffa camelopardalis",
+      "aliases": [
+        "长颈鹿",
+        "Giraffe"
+      ],
+      "image": "assets/animals/giraffe.webp",
+      "width": 569,
+      "height": 720
+    },
+    {
+      "id": "lion",
+      "category": "animals",
+      "title": "狮子",
+      "titleEn": "Lion",
+      "subtitle": "Panthera leo",
+      "aliases": [
+        "狮子",
+        "非洲狮",
+        "雄狮",
+        "公狮",
+        "Lion"
+      ],
+      "image": "assets/animals/lion.webp",
+      "width": 720,
+      "height": 480
+    },
+    {
+      "id": "emperor-penguin",
+      "category": "animals",
+      "title": "企鹅",
+      "titleEn": "Emperor Penguin",
+      "subtitle": "Aptenodytes forsteri · 帝企鹅",
+      "aliases": [
+        "企鹅",
+        "帝企鹅",
+        "皇帝企鹅",
+        "Penguin",
+        "Emperor Penguin"
+      ],
+      "image": "assets/animals/emperor-penguin.webp",
+      "width": 448,
+      "height": 720
+    },
+    {
+      "id": "flamingo",
+      "category": "animals",
+      "title": "火烈鸟",
+      "titleEn": "Flamingo",
+      "subtitle": "Phoenicopterus · 红鹳",
+      "aliases": [
+        "火烈鸟",
+        "红鹳",
+        "Flamingo"
+      ],
+      "image": "assets/animals/flamingo.webp",
+      "width": 720,
+      "height": 480
+    },
+    {
+      "id": "tiger",
+      "category": "animals",
+      "title": "老虎",
+      "titleEn": "Tiger",
+      "subtitle": "Panthera tigris",
+      "aliases": [
+        "老虎",
+        "虎",
+        "孟加拉虎",
+        "东北虎",
+        "Tiger"
+      ],
+      "image": "assets/animals/tiger.webp",
+      "width": 720,
+      "height": 480
+    },
+    {
+      "id": "peacock",
+      "category": "animals",
+      "title": "孔雀",
+      "titleEn": "Peacock",
+      "subtitle": "Pavo cristatus · 蓝孔雀",
+      "aliases": [
+        "孔雀",
+        "蓝孔雀",
+        "孔雀开屏",
+        "Peacock",
+        "Peafowl"
+      ],
+      "image": "assets/animals/peacock.webp",
+      "width": 480,
+      "height": 720
+    },
+    {
+      "id": "zebra",
+      "category": "animals",
+      "title": "斑马",
+      "titleEn": "Zebra",
+      "subtitle": "Equus quagga",
+      "aliases": [
+        "斑马",
+        "Zebra"
+      ],
+      "image": "assets/animals/zebra.webp",
+      "width": 720,
+      "height": 480
+    },
+    {
+      "id": "koala",
+      "category": "animals",
+      "title": "考拉",
+      "titleEn": "Koala",
+      "subtitle": "Phascolarctos cinereus · 树袋熊",
+      "aliases": [
+        "考拉",
+        "树袋熊",
+        "无尾熊",
+        "Koala"
+      ],
+      "image": "assets/animals/koala.webp",
+      "width": 720,
+      "height": 708
+    },
+    {
+      "id": "red-fox",
+      "category": "animals",
+      "title": "狐狸",
+      "titleEn": "Red Fox",
+      "subtitle": "Vulpes vulpes · 赤狐",
+      "aliases": [
+        "狐狸",
+        "赤狐",
+        "红狐",
+        "红狐狸",
+        "Fox",
+        "Red Fox"
+      ],
+      "image": "assets/animals/red-fox.webp",
+      "width": 720,
+      "height": 540
+    },
+    {
+      "id": "elephant",
+      "category": "animals",
+      "title": "大象",
+      "titleEn": "African Elephant",
+      "subtitle": "Loxodonta africana · 非洲象",
+      "aliases": [
+        "大象",
+        "象",
+        "非洲象",
+        "Elephant"
+      ],
+      "image": "assets/animals/elephant.webp",
+      "width": 720,
+      "height": 480
+    },
+    {
+      "id": "clownfish",
+      "category": "animals",
+      "title": "小丑鱼",
+      "titleEn": "Clownfish",
+      "subtitle": "Amphiprioninae · 海葵鱼",
+      "aliases": [
+        "小丑鱼",
+        "尼莫",
+        "海葵鱼",
+        "Clownfish",
+        "Nemo"
+      ],
+      "image": "assets/animals/clownfish.webp",
+      "width": 720,
+      "height": 482
+    },
+    {
+      "id": "toucan",
+      "category": "animals",
+      "title": "巨嘴鸟",
+      "titleEn": "Toucan",
+      "subtitle": "Ramphastos toco · 托哥巨嘴鸟",
+      "aliases": [
+        "巨嘴鸟",
+        "大嘴鸟",
+        "鵎鵼",
+        "Toucan"
+      ],
+      "image": "assets/animals/toucan.webp",
+      "width": 720,
+      "height": 461
+    },
+    {
+      "id": "polar-bear",
+      "category": "animals",
+      "title": "北极熊",
+      "titleEn": "Polar Bear",
+      "subtitle": "Ursus maritimus · 白熊",
+      "aliases": [
+        "北极熊",
+        "白熊",
+        "Polar Bear"
+      ],
+      "image": "assets/animals/polar-bear.webp",
+      "width": 563,
+      "height": 565
+    },
+    {
+      "id": "bald-eagle",
+      "category": "animals",
+      "title": "白头海雕",
+      "titleEn": "Bald Eagle",
+      "subtitle": "Haliaeetus leucocephalus · 鹰",
+      "aliases": [
+        "白头海雕",
+        "白头鹰",
+        "海雕",
+        "老鹰",
+        "雕",
+        "Bald Eagle",
+        "Eagle"
+      ],
+      "image": "assets/animals/bald-eagle.webp",
+      "width": 720,
+      "height": 576
+    },
+    {
+      "id": "monarch-butterfly",
+      "category": "animals",
+      "title": "蝴蝶",
+      "titleEn": "Monarch Butterfly",
+      "subtitle": "Danaus plexippus · 帝王蝶",
+      "aliases": [
+        "蝴蝶",
+        "帝王蝶",
+        "黑脉金斑蝶",
+        "Butterfly",
+        "Monarch Butterfly"
+      ],
+      "image": "assets/animals/monarch-butterfly.webp",
+      "width": 720,
+      "height": 540
+    },
+    {
+      "id": "gray-wolf",
+      "category": "animals",
+      "title": "狼",
+      "titleEn": "Gray Wolf",
+      "subtitle": "Canis lupus · 灰狼",
+      "aliases": [
+        "狼",
+        "灰狼",
+        "野狼",
+        "Wolf",
+        "Gray Wolf"
+      ],
+      "image": "assets/animals/gray-wolf.webp",
+      "width": 680,
+      "height": 526
+    },
+    {
+      "id": "cheetah",
+      "category": "animals",
+      "title": "猎豹",
+      "titleEn": "Cheetah",
+      "subtitle": "Acinonyx jubatus",
+      "aliases": [
+        "猎豹",
+        "豹子",
+        "金钱豹",
+        "花豹",
+        "Cheetah",
+        "Leopard"
+      ],
+      "image": "assets/animals/cheetah.webp",
+      "width": 680,
+      "height": 453
+    },
+    {
+      "id": "hippopotamus",
+      "category": "animals",
+      "title": "河马",
+      "titleEn": "Hippopotamus",
+      "subtitle": "Hippopotamus amphibius",
+      "aliases": [
+        "河马",
+        "Hippopotamus",
+        "Hippo"
+      ],
+      "image": "assets/animals/hippopotamus.webp",
+      "width": 680,
+      "height": 453
+    },
+    {
+      "id": "rhinoceros",
+      "category": "animals",
+      "title": "犀牛",
+      "titleEn": "Rhinoceros",
+      "subtitle": "Ceratotherium simum",
+      "aliases": [
+        "犀牛",
+        "白犀牛",
+        "黑犀牛",
+        "Rhinoceros",
+        "Rhino"
+      ],
+      "image": "assets/animals/rhinoceros.webp",
+      "width": 680,
+      "height": 453
+    },
+    {
+      "id": "kangaroo",
+      "category": "animals",
+      "title": "袋鼠",
+      "titleEn": "Kangaroo",
+      "subtitle": "Osphranter rufus · 红袋鼠",
+      "aliases": [
+        "袋鼠",
+        "红袋鼠",
+        "Kangaroo"
+      ],
+      "image": "assets/animals/kangaroo.webp",
+      "width": 680,
+      "height": 453
+    },
+    {
+      "id": "camel",
+      "category": "animals",
+      "title": "骆驼",
+      "titleEn": "Camel",
+      "subtitle": "Camelus dromedarius",
+      "aliases": [
+        "骆驼",
+        "单峰驼",
+        "双峰驼",
+        "Camel"
+      ],
+      "image": "assets/animals/camel.webp",
+      "width": 680,
+      "height": 455
+    },
+    {
+      "id": "dolphin",
+      "category": "animals",
+      "title": "海豚",
+      "titleEn": "Dolphin",
+      "subtitle": "Tursiops truncatus · 宽吻海豚",
+      "aliases": [
+        "海豚",
+        "宽吻海豚",
+        "Dolphin"
+      ],
+      "image": "assets/animals/dolphin.webp",
+      "width": 680,
+      "height": 502
+    },
+    {
+      "id": "orca",
+      "category": "animals",
+      "title": "虎鲸",
+      "titleEn": "Orca / Killer Whale",
+      "subtitle": "Orcinus orca · 杀人鲸",
+      "aliases": [
+        "虎鲸",
+        "杀人鲸",
+        "逆戟鲸",
+        "鲸鱼",
+        "Orca",
+        "Killer Whale"
+      ],
+      "image": "assets/animals/orca.webp",
+      "width": 680,
+      "height": 452
+    },
+    {
+      "id": "great-white-shark",
+      "category": "animals",
+      "title": "鲨鱼",
+      "titleEn": "Great White Shark",
+      "subtitle": "Carcharodon carcharias · 大白鲨",
+      "aliases": [
+        "鲨鱼",
+        "大白鲨",
+        "Shark",
+        "Great White Shark"
+      ],
+      "image": "assets/animals/great-white-shark.webp",
+      "width": 680,
+      "height": 473
+    },
+    {
+      "id": "sea-turtle",
+      "category": "animals",
+      "title": "海龟",
+      "titleEn": "Green Sea Turtle",
+      "subtitle": "Chelonia mydas · 绿海龟",
+      "aliases": [
+        "海龟",
+        "绿海龟",
+        "乌龟",
+        "Sea Turtle",
+        "Turtle"
+      ],
+      "image": "assets/animals/sea-turtle.webp",
+      "width": 680,
+      "height": 453
+    },
+    {
+      "id": "octopus",
+      "category": "animals",
+      "title": "章鱼",
+      "titleEn": "Octopus",
+      "subtitle": "Octopus vulgaris · 八爪鱼",
+      "aliases": [
+        "章鱼",
+        "八爪鱼",
+        "鱿鱼",
+        "Octopus"
+      ],
+      "image": "assets/animals/octopus.webp",
+      "width": 680,
+      "height": 518
+    },
+    {
+      "id": "jellyfish",
+      "category": "animals",
+      "title": "水母",
+      "titleEn": "Jellyfish",
+      "subtitle": "Chrysaora · 海蜇",
+      "aliases": [
+        "水母",
+        "海蜇",
+        "Jellyfish"
+      ],
+      "image": "assets/animals/jellyfish.webp",
+      "width": 680,
+      "height": 452
+    },
+    {
+      "id": "snowy-owl",
+      "category": "animals",
+      "title": "猫头鹰",
+      "titleEn": "Snowy Owl",
+      "subtitle": "Bubo scandiacus · 雪鸮",
+      "aliases": [
+        "猫头鹰",
+        "雪鸮",
+        "鸮",
+        "Owl",
+        "Snowy Owl"
+      ],
+      "image": "assets/animals/snowy-owl.webp",
+      "width": 680,
+      "height": 453
+    },
+    {
+      "id": "scarlet-macaw",
+      "category": "animals",
+      "title": "鹦鹉",
+      "titleEn": "Scarlet Macaw",
+      "subtitle": "Ara macao · 金刚鹦鹉",
+      "aliases": [
+        "鹦鹉",
+        "金刚鹦鹉",
+        "红金刚鹦鹉",
+        "Parrot",
+        "Macaw"
+      ],
+      "image": "assets/animals/scarlet-macaw.webp",
+      "width": 680,
+      "height": 453
+    },
+    {
+      "id": "swan",
+      "category": "animals",
+      "title": "天鹅",
+      "titleEn": "Mute Swan",
+      "subtitle": "Cygnus olor · 白天鹅",
+      "aliases": [
+        "天鹅",
+        "白天鹅",
+        "大天鹅",
+        "Swan"
+      ],
+      "image": "assets/animals/swan.webp",
+      "width": 680,
+      "height": 453
+    },
+    {
+      "id": "chameleon",
+      "category": "animals",
+      "title": "变色龙",
+      "titleEn": "Chameleon",
+      "subtitle": "Chamaeleonidae",
+      "aliases": [
+        "变色龙",
+        "避役",
+        "蜥蜴",
+        "Chameleon"
+      ],
+      "image": "assets/animals/chameleon.webp",
+      "width": 680,
+      "height": 510
+    },
+    {
+      "id": "tree-frog",
+      "category": "animals",
+      "title": "青蛙",
+      "titleEn": "Red-eyed Tree Frog",
+      "subtitle": "Agalychnis callidryas · 红眼树蛙",
+      "aliases": [
+        "青蛙",
+        "树蛙",
+        "红眼树蛙",
+        "蛙",
+        "Frog",
+        "Tree Frog"
+      ],
+      "image": "assets/animals/tree-frog.webp",
+      "width": 680,
+      "height": 543
+    },
+    {
+      "id": "crocodile",
+      "category": "animals",
+      "title": "鳄鱼",
+      "titleEn": "Nile Crocodile",
+      "subtitle": "Crocodylus niloticus",
+      "aliases": [
+        "鳄鱼",
+        "短吻鳄",
+        "尼罗鳄",
+        "Crocodile",
+        "Alligator"
+      ],
+      "image": "assets/animals/crocodile.webp",
+      "width": 680,
+      "height": 533
+    },
+    {
+      "id": "squirrel",
+      "category": "animals",
+      "title": "松鼠",
+      "titleEn": "Red Squirrel",
+      "subtitle": "Sciurus vulgaris · 红松鼠",
+      "aliases": [
+        "松鼠",
+        "小松鼠",
+        "红松鼠",
+        "Squirrel"
+      ],
+      "image": "assets/animals/squirrel.webp",
+      "width": 680,
+      "height": 568
+    },
+    {
+      "id": "hedgehog",
+      "category": "animals",
+      "title": "刺猬",
+      "titleEn": "Hedgehog",
+      "subtitle": "Erinaceus europaeus",
+      "aliases": [
+        "刺猬",
+        "小刺猬",
+        "Hedgehog"
+      ],
+      "image": "assets/animals/hedgehog.webp",
+      "width": 680,
+      "height": 509
+    },
+    {
+      "id": "alpaca",
+      "category": "animals",
+      "title": "羊驼",
+      "titleEn": "Alpaca",
+      "subtitle": "Vicugna pacos",
+      "aliases": [
+        "羊驼",
+        "草泥马",
+        "大羊驼",
+        "Alpaca",
+        "Llama"
+      ],
+      "image": "assets/animals/alpaca.webp",
+      "width": 680,
+      "height": 510
+    },
+    {
+      "id": "sloth",
+      "category": "animals",
+      "title": "树懒",
+      "titleEn": "Sloth",
+      "subtitle": "Bradypus · 三趾树懒",
+      "aliases": [
+        "树懒",
+        "闪电",
+        "Sloth"
+      ],
+      "image": "assets/animals/sloth.webp",
+      "width": 680,
+      "height": 453
+    },
+    {
+      "id": "raccoon",
+      "category": "animals",
+      "title": "浣熊",
+      "titleEn": "Raccoon",
+      "subtitle": "Procyon lotor · 小浣熊",
+      "aliases": [
+        "浣熊",
+        "小浣熊",
+        "干脆面",
+        "Raccoon"
+      ],
+      "image": "assets/animals/raccoon.webp",
+      "width": 680,
+      "height": 533
+    },
+    {
+      "id": "red-panda",
+      "category": "animals",
+      "title": "小熊猫",
+      "titleEn": "Red Panda",
+      "subtitle": "Ailurus fulgens",
+      "aliases": [
+        "小熊猫",
+        "红熊猫",
+        "Red Panda"
+      ],
+      "image": "assets/animals/red-panda.webp",
+      "width": 680,
+      "height": 450
+    },
+    {
+      "id": "logo-apple",
+      "category": "logos",
+      "title": "苹果",
+      "titleEn": "Apple",
+      "subtitle": "科技品牌",
+      "aliases": [
+        "苹果",
+        "Apple"
+      ],
+      "image": "assets/logos/logo-apple.webp",
+      "width": 521,
+      "height": 640
+    },
+    {
+      "id": "logo-google",
+      "category": "logos",
+      "title": "谷歌",
+      "titleEn": "Google",
+      "subtitle": "科技品牌",
+      "aliases": [
+        "谷歌",
+        "Google"
+      ],
+      "image": "assets/logos/logo-google.webp",
+      "width": 640,
+      "height": 640
+    },
+    {
+      "id": "logo-microsoft",
+      "category": "logos",
+      "title": "微软",
+      "titleEn": "Microsoft",
+      "subtitle": "科技品牌",
+      "aliases": [
+        "微软",
+        "Microsoft"
+      ],
+      "image": "assets/logos/logo-microsoft.webp",
+      "width": 640,
+      "height": 640
+    },
+    {
+      "id": "logo-amazon",
+      "category": "logos",
+      "title": "亚马逊",
+      "titleEn": "Amazon",
+      "subtitle": "电商科技",
+      "aliases": [
+        "亚马逊",
+        "Amazon"
+      ],
+      "image": "assets/logos/logo-amazon.webp",
+      "width": 640,
+      "height": 194
+    },
+    {
+      "id": "logo-tesla",
+      "category": "logos",
+      "title": "特斯拉",
+      "titleEn": "Tesla",
+      "subtitle": "新能源汽车",
+      "aliases": [
+        "特斯拉",
+        "Tesla"
+      ],
+      "image": "assets/logos/logo-tesla.webp",
+      "width": 495,
+      "height": 640
+    },
+    {
+      "id": "logo-nike",
+      "category": "logos",
+      "title": "耐克",
+      "titleEn": "Nike",
+      "subtitle": "运动品牌",
+      "aliases": [
+        "耐克",
+        "钩子",
+        "Nike"
+      ],
+      "image": "assets/logos/logo-nike.webp",
+      "width": 640,
+      "height": 229
+    },
+    {
+      "id": "logo-adidas",
+      "category": "logos",
+      "title": "阿迪达斯",
+      "titleEn": "Adidas",
+      "subtitle": "运动品牌",
+      "aliases": [
+        "阿迪达斯",
+        "阿迪",
+        "三叶草",
+        "Adidas"
+      ],
+      "image": "assets/logos/logo-adidas.webp",
+      "width": 640,
+      "height": 380
+    },
+    {
+      "id": "logo-mcdonalds",
+      "category": "logos",
+      "title": "麦当劳",
+      "titleEn": "McDonald's",
+      "subtitle": "快餐连锁",
+      "aliases": [
+        "麦当劳",
+        "金拱门",
+        "McDonalds",
+        "McDonald's"
+      ],
+      "image": "assets/logos/logo-mcdonalds.webp",
+      "width": 640,
+      "height": 560
+    },
+    {
+      "id": "logo-starbucks",
+      "category": "logos",
+      "title": "星巴克",
+      "titleEn": "Starbucks",
+      "subtitle": "咖啡连锁",
+      "aliases": [
+        "星巴克",
+        "Starbucks"
+      ],
+      "image": "assets/logos/logo-starbucks.webp",
+      "width": 632,
+      "height": 640
+    },
+    {
+      "id": "logo-cocacola",
+      "category": "logos",
+      "title": "可口可乐",
+      "titleEn": "Coca-Cola",
+      "subtitle": "饮料品牌",
+      "aliases": [
+        "可口可乐",
+        "可乐",
+        "Coca-Cola",
+        "Coca Cola"
+      ],
+      "image": "assets/logos/logo-cocacola.webp",
+      "width": 640,
+      "height": 201
+    },
+    {
+      "id": "logo-pepsi",
+      "category": "logos",
+      "title": "百事可乐",
+      "titleEn": "Pepsi",
+      "subtitle": "饮料品牌",
+      "aliases": [
+        "百事可乐",
+        "百事",
+        "Pepsi"
+      ],
+      "image": "assets/logos/logo-pepsi.webp",
+      "width": 640,
+      "height": 640
+    },
+    {
+      "id": "logo-mercedes",
+      "category": "logos",
+      "title": "奔驰",
+      "titleEn": "Mercedes-Benz",
+      "subtitle": "汽车品牌",
+      "aliases": [
+        "奔驰",
+        "梅赛德斯奔驰",
+        "梅赛德斯",
+        "Mercedes",
+        "Mercedes-Benz"
+      ],
+      "image": "assets/logos/logo-mercedes.webp",
+      "width": 640,
+      "height": 640
+    },
+    {
+      "id": "logo-bmw",
+      "category": "logos",
+      "title": "宝马",
+      "titleEn": "BMW",
+      "subtitle": "汽车品牌",
+      "aliases": [
+        "宝马",
+        "BMW"
+      ],
+      "image": "assets/logos/logo-bmw.webp",
+      "width": 640,
+      "height": 640
+    },
+    {
+      "id": "logo-audi",
+      "category": "logos",
+      "title": "奥迪",
+      "titleEn": "Audi",
+      "subtitle": "汽车品牌",
+      "aliases": [
+        "奥迪",
+        "四个圈",
+        "Audi"
+      ],
+      "image": "assets/logos/logo-audi.webp",
+      "width": 640,
+      "height": 333
+    },
+    {
+      "id": "logo-ferrari",
+      "category": "logos",
+      "title": "法拉利",
+      "titleEn": "Ferrari",
+      "subtitle": "跑车品牌",
+      "aliases": [
+        "法拉利",
+        "跃马",
+        "Ferrari"
+      ],
+      "image": "assets/logos/logo-ferrari.webp",
+      "width": 463,
+      "height": 640
+    },
+    {
+      "id": "logo-toyota",
+      "category": "logos",
+      "title": "丰田",
+      "titleEn": "Toyota",
+      "subtitle": "汽车品牌",
+      "aliases": [
+        "丰田",
+        "Toyota"
+      ],
+      "image": "assets/logos/logo-toyota.webp",
+      "width": 640,
+      "height": 106
+    },
+    {
+      "id": "logo-vw",
+      "category": "logos",
+      "title": "大众",
+      "titleEn": "Volkswagen",
+      "subtitle": "汽车品牌",
+      "aliases": [
+        "大众",
+        "大众汽车",
+        "Volkswagen",
+        "VW"
+      ],
+      "image": "assets/logos/logo-vw.webp",
+      "width": 640,
+      "height": 640
+    },
+    {
+      "id": "logo-chanel",
+      "category": "logos",
+      "title": "香奈儿",
+      "titleEn": "Chanel",
+      "subtitle": "奢侈品牌",
+      "aliases": [
+        "香奈儿",
+        "双C",
+        "Chanel"
+      ],
+      "image": "assets/logos/logo-chanel.webp",
+      "width": 640,
+      "height": 411
+    },
+    {
+      "id": "logo-lv",
+      "category": "logos",
+      "title": "路易威登",
+      "titleEn": "Louis Vuitton",
+      "subtitle": "奢侈品牌",
+      "aliases": [
+        "路易威登",
+        "LV",
+        "Louis Vuitton"
+      ],
+      "image": "assets/logos/logo-lv.webp",
+      "width": 524,
+      "height": 640
+    },
+    {
+      "id": "logo-gucci",
+      "category": "logos",
+      "title": "古驰",
+      "titleEn": "Gucci",
+      "subtitle": "奢侈品牌",
+      "aliases": [
+        "古驰",
+        "Gucci"
+      ],
+      "image": "assets/logos/logo-gucci.webp",
+      "width": 640,
+      "height": 102
+    },
+    {
+      "id": "logo-lego",
+      "category": "logos",
+      "title": "乐高",
+      "titleEn": "LEGO",
+      "subtitle": "玩具品牌",
+      "aliases": [
+        "乐高",
+        "LEGO",
+        "Lego"
+      ],
+      "image": "assets/logos/logo-lego.webp",
+      "width": 640,
+      "height": 640
+    },
+    {
+      "id": "logo-nintendo",
+      "category": "logos",
+      "title": "任天堂",
+      "titleEn": "Nintendo",
+      "subtitle": "游戏公司",
+      "aliases": [
+        "任天堂",
+        "Nintendo"
+      ],
+      "image": "assets/logos/logo-nintendo.webp",
+      "width": 640,
+      "height": 213
+    },
+    {
+      "id": "logo-netflix",
+      "category": "logos",
+      "title": "奈飞",
+      "titleEn": "Netflix",
+      "subtitle": "流媒体平台",
+      "aliases": [
+        "奈飞",
+        "网飞",
+        "Netflix"
+      ],
+      "image": "assets/logos/logo-netflix.webp",
+      "width": 353,
+      "height": 640
+    },
+    {
+      "id": "logo-spotify",
+      "category": "logos",
+      "title": "Spotify",
+      "titleEn": "Spotify",
+      "subtitle": "音乐流媒体",
+      "aliases": [
+        "Spotify",
+        "声破天"
+      ],
+      "image": "assets/logos/logo-spotify.webp",
+      "width": 640,
+      "height": 640
+    },
+    {
+      "id": "logo-youtube",
+      "category": "logos",
+      "title": "YouTube",
+      "titleEn": "YouTube",
+      "subtitle": "视频平台",
+      "aliases": [
+        "YouTube",
+        "油管"
+      ],
+      "image": "assets/logos/logo-youtube.webp",
+      "width": 640,
+      "height": 449
+    },
+    {
+      "id": "logo-instagram",
+      "category": "logos",
+      "title": "Instagram",
+      "titleEn": "Instagram",
+      "subtitle": "社交平台",
+      "aliases": [
+        "Instagram",
+        "INS",
+        "照片墙"
+      ],
+      "image": "assets/logos/logo-instagram.webp",
+      "width": 640,
+      "height": 640
+    },
+    {
+      "id": "logo-wechat",
+      "category": "logos",
+      "title": "微信",
+      "titleEn": "WeChat",
+      "subtitle": "社交平台",
+      "aliases": [
+        "微信",
+        "WeChat"
+      ],
+      "image": "assets/logos/logo-wechat.webp",
+      "width": 600,
+      "height": 600
+    },
+    {
+      "id": "logo-tiktok",
+      "category": "logos",
+      "title": "抖音 / TikTok",
+      "titleEn": "TikTok",
+      "subtitle": "短视频平台",
+      "aliases": [
+        "抖音",
+        "TikTok",
+        "国际版抖音"
+      ],
+      "image": "assets/logos/logo-tiktok.webp",
+      "width": 640,
+      "height": 187
+    },
+    {
+      "id": "logo-ikea",
+      "category": "logos",
+      "title": "宜家",
+      "titleEn": "IKEA",
+      "subtitle": "家居品牌",
+      "aliases": [
+        "宜家",
+        "宜家家居",
+        "IKEA",
+        "Ikea"
+      ],
+      "image": "assets/logos/logo-ikea.webp",
+      "width": 640,
+      "height": 256
+    },
+    {
+      "id": "logo-disney",
+      "category": "logos",
+      "title": "迪士尼",
+      "titleEn": "Disney",
+      "subtitle": "娱乐集团",
+      "aliases": [
+        "迪士尼",
+        "迪斯尼",
+        "Disney"
+      ],
+      "image": "assets/logos/logo-disney.webp",
+      "width": 640,
+      "height": 332
+    },
+    {
+      "id": "logo-olympics",
+      "category": "logos",
+      "title": "奥运五环",
+      "titleEn": "Olympic Rings",
+      "subtitle": "奥林匹克",
+      "aliases": [
+        "奥运五环",
+        "奥运会",
+        "五环",
+        "奥林匹克",
+        "Olympics",
+        "Olympic"
+      ],
+      "image": "assets/logos/logo-olympics.webp",
+      "width": 640,
+      "height": 296
+    },
+    {
+      "id": "logo-nasa",
+      "category": "logos",
+      "title": "NASA",
+      "titleEn": "NASA",
+      "subtitle": "美国国家航空航天局",
+      "aliases": [
+        "NASA",
+        "美国宇航局",
+        "宇航局"
+      ],
+      "image": "assets/logos/logo-nasa.webp",
+      "width": 640,
+      "height": 640
+    },
+    {
+      "id": "logo-shell",
+      "category": "logos",
+      "title": "壳牌",
+      "titleEn": "Shell",
+      "subtitle": "能源品牌",
+      "aliases": [
+        "壳牌",
+        "贝壳",
+        "Shell"
+      ],
+      "image": "assets/logos/logo-shell.webp",
+      "width": 640,
+      "height": 593
+    },
+    {
+      "id": "logo-fedex",
+      "category": "logos",
+      "title": "联邦快递",
+      "titleEn": "FedEx",
+      "subtitle": "物流快递",
+      "aliases": [
+        "联邦快递",
+        "FedEx",
+        "Fedex"
+      ],
+      "image": "assets/logos/logo-fedex.webp",
+      "width": 640,
+      "height": 291
+    },
+    {
+      "id": "logo-visa",
+      "category": "logos",
+      "title": "Visa",
+      "titleEn": "Visa",
+      "subtitle": "支付网络",
+      "aliases": [
+        "Visa",
+        "维萨"
+      ],
+      "image": "assets/logos/logo-visa.webp",
+      "width": 640,
+      "height": 207
+    },
+    {
+      "id": "logo-mastercard",
+      "category": "logos",
+      "title": "万事达",
+      "titleEn": "Mastercard",
+      "subtitle": "支付网络",
+      "aliases": [
+        "万事达",
+        "万事达卡",
+        "Mastercard"
+      ],
+      "image": "assets/logos/logo-mastercard.webp",
+      "width": 640,
+      "height": 396
+    },
+    {
+      "id": "logo-rolex",
+      "category": "logos",
+      "title": "劳力士",
+      "titleEn": "Rolex",
+      "subtitle": "腕表品牌",
+      "aliases": [
+        "劳力士",
+        "皇冠表",
+        "Rolex"
+      ],
+      "image": "assets/logos/logo-rolex.webp",
+      "width": 640,
+      "height": 360
+    },
+    {
+      "id": "logo-redbull",
+      "category": "logos",
+      "title": "红牛",
+      "titleEn": "Red Bull",
+      "subtitle": "能量饮料",
+      "aliases": [
+        "红牛",
+        "Red Bull"
+      ],
+      "image": "assets/logos/logo-redbull.webp",
+      "width": 640,
+      "height": 372
+    },
+    {
+      "id": "logo-nvidia",
+      "category": "logos",
+      "title": "英伟达",
+      "titleEn": "NVIDIA",
+      "subtitle": "芯片科技",
+      "aliases": [
+        "英伟达",
+        "辉达",
+        "NVIDIA",
+        "Nvidia"
+      ],
+      "image": "assets/logos/logo-nvidia.webp",
+      "width": 640,
+      "height": 121
+    },
+    {
+      "id": "logo-playstation",
+      "category": "logos",
+      "title": "PlayStation",
+      "titleEn": "PlayStation",
+      "subtitle": "索尼游戏",
+      "aliases": [
+        "PlayStation",
+        "PS",
+        "索尼PS"
+      ],
+      "image": "assets/logos/logo-playstation.webp",
+      "width": 640,
+      "height": 496
+    },
+    {
+      "id": "food-pizza",
+      "category": "food",
+      "title": "披萨",
+      "titleEn": "Pizza",
+      "subtitle": "意大利",
+      "aliases": [
+        "披萨",
+        "比萨",
+        "比萨饼",
+        "Pizza"
+      ],
+      "image": "assets/food/food-pizza.webp",
+      "width": 640,
+      "height": 427
+    },
+    {
+      "id": "food-sushi",
+      "category": "food",
+      "title": "寿司",
+      "titleEn": "Sushi",
+      "subtitle": "日本",
+      "aliases": [
+        "寿司",
+        "刺身",
+        "Sushi"
+      ],
+      "image": "assets/food/food-sushi.webp",
+      "width": 640,
+      "height": 640
+    },
+    {
+      "id": "food-hamburger",
+      "category": "food",
+      "title": "汉堡",
+      "titleEn": "Hamburger",
+      "subtitle": "西式快餐",
+      "aliases": [
+        "汉堡",
+        "汉堡包",
+        "牛肉汉堡",
+        "Hamburger",
+        "Burger"
+      ],
+      "image": "assets/food/food-hamburger.webp",
+      "width": 640,
+      "height": 427
+    },
+    {
+      "id": "food-ramen",
+      "category": "food",
+      "title": "拉面",
+      "titleEn": "Ramen",
+      "subtitle": "日本",
+      "aliases": [
+        "拉面",
+        "日式拉面",
+        "面条",
+        "Ramen"
+      ],
+      "image": "assets/food/food-ramen.webp",
+      "width": 640,
+      "height": 480
+    },
+    {
+      "id": "food-hotpot",
+      "category": "food",
+      "title": "火锅",
+      "titleEn": "Hot Pot",
+      "subtitle": "中国",
+      "aliases": [
+        "火锅",
+        "麻辣火锅",
+        "鸳鸯锅",
+        "Hot Pot",
+        "Hotpot"
+      ],
+      "image": "assets/food/food-hotpot.webp",
+      "width": 480,
+      "height": 640
+    },
+    {
+      "id": "food-peking-duck",
+      "category": "food",
+      "title": "北京烤鸭",
+      "titleEn": "Peking Duck",
+      "subtitle": "中国北京",
+      "aliases": [
+        "北京烤鸭",
+        "烤鸭",
+        "Peking Duck"
+      ],
+      "image": "assets/food/food-peking-duck.webp",
+      "width": 640,
+      "height": 449
+    },
+    {
+      "id": "food-xiaolongbao",
+      "category": "food",
+      "title": "小笼包",
+      "titleEn": "Xiaolongbao",
+      "subtitle": "中国江南",
+      "aliases": [
+        "小笼包",
+        "灌汤包",
+        "包子",
+        "Xiaolongbao"
+      ],
+      "image": "assets/food/food-xiaolongbao.webp",
+      "width": 640,
+      "height": 480
+    },
+    {
+      "id": "food-jiaozi",
+      "category": "food",
+      "title": "饺子",
+      "titleEn": "Jiaozi / Dumplings",
+      "subtitle": "中国",
+      "aliases": [
+        "饺子",
+        "水饺",
+        "蒸饺",
+        "煎饺",
+        "Dumplings",
+        "Jiaozi"
+      ],
+      "image": "assets/food/food-jiaozi.webp",
+      "width": 480,
+      "height": 640
+    },
+    {
+      "id": "food-croissant",
+      "category": "food",
+      "title": "可颂",
+      "titleEn": "Croissant",
+      "subtitle": "法国 · 牛角包",
+      "aliases": [
+        "可颂",
+        "牛角包",
+        "羊角面包",
+        "羊角包",
+        "Croissant"
+      ],
+      "image": "assets/food/food-croissant.webp",
+      "width": 640,
+      "height": 427
+    },
+    {
+      "id": "food-tiramisu",
+      "category": "food",
+      "title": "提拉米苏",
+      "titleEn": "Tiramisu",
+      "subtitle": "意大利甜点",
+      "aliases": [
+        "提拉米苏",
+        "Tiramisu"
+      ],
+      "image": "assets/food/food-tiramisu.webp",
+      "width": 640,
+      "height": 480
+    },
+    {
+      "id": "food-macaron",
+      "category": "food",
+      "title": "马卡龙",
+      "titleEn": "Macaron",
+      "subtitle": "法国甜点",
+      "aliases": [
+        "马卡龙",
+        "杏仁小圆饼",
+        "Macaron"
+      ],
+      "image": "assets/food/food-macaron.webp",
+      "width": 640,
+      "height": 563
+    },
+    {
+      "id": "food-taco",
+      "category": "food",
+      "title": "塔可",
+      "titleEn": "Taco",
+      "subtitle": "墨西哥玉米卷",
+      "aliases": [
+        "塔可",
+        "墨西哥卷饼",
+        "玉米卷",
+        "Taco",
+        "Tacos"
+      ],
+      "image": "assets/food/food-taco.webp",
+      "width": 640,
+      "height": 480
+    },
+    {
+      "id": "food-paella",
+      "category": "food",
+      "title": "西班牙海鲜饭",
+      "titleEn": "Paella",
+      "subtitle": "西班牙",
+      "aliases": [
+        "西班牙海鲜饭",
+        "海鲜饭",
+        "Paella"
+      ],
+      "image": "assets/food/food-paella.webp",
+      "width": 640,
+      "height": 427
+    },
+    {
+      "id": "food-pad-thai",
+      "category": "food",
+      "title": "泰式炒河粉",
+      "titleEn": "Pad Thai",
+      "subtitle": "泰国",
+      "aliases": [
+        "泰式炒河粉",
+        "炒河粉",
+        "泰国炒粉",
+        "Pad Thai"
+      ],
+      "image": "assets/food/food-pad-thai.webp",
+      "width": 640,
+      "height": 640
+    },
+    {
+      "id": "food-curry",
+      "category": "food",
+      "title": "咖喱",
+      "titleEn": "Curry",
+      "subtitle": "南亚 / 日式",
+      "aliases": [
+        "咖喱",
+        "咖喱饭",
+        "印度咖喱",
+        "Curry"
+      ],
+      "image": "assets/food/food-curry.webp",
+      "width": 640,
+      "height": 481
+    },
+    {
+      "id": "food-fish-chips",
+      "category": "food",
+      "title": "炸鱼薯条",
+      "titleEn": "Fish and Chips",
+      "subtitle": "英国",
+      "aliases": [
+        "炸鱼薯条",
+        "Fish and Chips"
+      ],
+      "image": "assets/food/food-fish-chips.webp",
+      "width": 640,
+      "height": 424
+    },
+    {
+      "id": "food-steak",
+      "category": "food",
+      "title": "牛排",
+      "titleEn": "Steak",
+      "subtitle": "西餐",
+      "aliases": [
+        "牛排",
+        "牛扒",
+        "西冷牛排",
+        "Steak"
+      ],
+      "image": "assets/food/food-steak.webp",
+      "width": 640,
+      "height": 480
+    },
+    {
+      "id": "food-fries",
+      "category": "food",
+      "title": "薯条",
+      "titleEn": "French Fries",
+      "subtitle": "炸薯条",
+      "aliases": [
+        "薯条",
+        "炸薯条",
+        "French Fries",
+        "Fries"
+      ],
+      "image": "assets/food/food-fries.webp",
+      "width": 640,
+      "height": 428
+    },
+    {
+      "id": "food-hotdog",
+      "category": "food",
+      "title": "热狗",
+      "titleEn": "Hot Dog",
+      "subtitle": "美式小吃",
+      "aliases": [
+        "热狗",
+        "Hot Dog",
+        "Hotdog"
+      ],
+      "image": "assets/food/food-hotdog.webp",
+      "width": 640,
+      "height": 313
+    },
+    {
+      "id": "food-donut",
+      "category": "food",
+      "title": "甜甜圈",
+      "titleEn": "Doughnut",
+      "subtitle": "甜点",
+      "aliases": [
+        "甜甜圈",
+        "多拿滋",
+        "Donut",
+        "Doughnut"
+      ],
+      "image": "assets/food/food-donut.webp",
+      "width": 640,
+      "height": 419
+    },
+    {
+      "id": "food-icecream",
+      "category": "food",
+      "title": "冰淇淋",
+      "titleEn": "Ice Cream",
+      "subtitle": "甜点",
+      "aliases": [
+        "冰淇淋",
+        "冰激凌",
+        "雪糕",
+        "甜筒",
+        "Ice Cream"
+      ],
+      "image": "assets/food/food-icecream.webp",
+      "width": 427,
+      "height": 640
+    },
+    {
+      "id": "food-waffle",
+      "category": "food",
+      "title": "华夫饼",
+      "titleEn": "Waffle",
+      "subtitle": "比利时甜点",
+      "aliases": [
+        "华夫饼",
+        "格子饼",
+        "Waffle"
+      ],
+      "image": "assets/food/food-waffle.webp",
+      "width": 640,
+      "height": 480
+    },
+    {
+      "id": "food-pancake",
+      "category": "food",
+      "title": "松饼",
+      "titleEn": "Pancake",
+      "subtitle": "美式煎饼",
+      "aliases": [
+        "松饼",
+        "煎饼",
+        "薄煎饼",
+        "厚松饼",
+        "Pancake"
+      ],
+      "image": "assets/food/food-pancake.webp",
+      "width": 512,
+      "height": 640
+    },
+    {
+      "id": "food-bubble-tea",
+      "category": "food",
+      "title": "珍珠奶茶",
+      "titleEn": "Bubble Tea",
+      "subtitle": "中国台湾",
+      "aliases": [
+        "珍珠奶茶",
+        "奶茶",
+        "波霸奶茶",
+        "Bubble Tea",
+        "Boba"
+      ],
+      "image": "assets/food/food-bubble-tea.webp",
+      "width": 342,
+      "height": 640
+    },
+    {
+      "id": "food-bibimbap",
+      "category": "food",
+      "title": "石锅拌饭",
+      "titleEn": "Bibimbap",
+      "subtitle": "韩国",
+      "aliases": [
+        "石锅拌饭",
+        "韩式拌饭",
+        "拌饭",
+        "Bibimbap"
+      ],
+      "image": "assets/food/food-bibimbap.webp",
+      "width": 640,
+      "height": 427
+    },
+    {
+      "id": "food-kimchi",
+      "category": "food",
+      "title": "泡菜",
+      "titleEn": "Kimchi",
+      "subtitle": "韩国",
+      "aliases": [
+        "泡菜",
+        "韩国泡菜",
+        "辣白菜",
+        "Kimchi"
+      ],
+      "image": "assets/food/food-kimchi.webp",
+      "width": 640,
+      "height": 426
+    },
+    {
+      "id": "food-pho",
+      "category": "food",
+      "title": "越南河粉",
+      "titleEn": "Pho",
+      "subtitle": "越南",
+      "aliases": [
+        "越南河粉",
+        "越南粉",
+        "河粉",
+        "Pho"
+      ],
+      "image": "assets/food/food-pho.webp",
+      "width": 640,
+      "height": 480
+    },
+    {
+      "id": "food-spaghetti",
+      "category": "food",
+      "title": "意大利面",
+      "titleEn": "Spaghetti",
+      "subtitle": "意大利",
+      "aliases": [
+        "意大利面",
+        "意面",
+        "肉酱面",
+        "Spaghetti",
+        "Pasta"
+      ],
+      "image": "assets/food/food-spaghetti.webp",
+      "width": 480,
+      "height": 640
+    },
+    {
+      "id": "food-watermelon",
+      "category": "food",
+      "title": "西瓜",
+      "titleEn": "Watermelon",
+      "subtitle": "水果",
+      "aliases": [
+        "西瓜",
+        "Watermelon"
+      ],
+      "image": "assets/food/food-watermelon.webp",
+      "width": 425,
+      "height": 640
+    },
+    {
+      "id": "food-strawberry",
+      "category": "food",
+      "title": "草莓",
+      "titleEn": "Strawberry",
+      "subtitle": "水果",
+      "aliases": [
+        "草莓",
+        "Strawberry"
+      ],
+      "image": "assets/food/food-strawberry.webp",
+      "width": 640,
+      "height": 427
+    },
+    {
+      "id": "food-avocado",
+      "category": "food",
+      "title": "牛油果",
+      "titleEn": "Avocado",
+      "subtitle": "鳄梨",
+      "aliases": [
+        "牛油果",
+        "鳄梨",
+        "Avocado"
+      ],
+      "image": "assets/food/food-avocado.webp",
+      "width": 512,
+      "height": 640
+    },
+    {
+      "id": "food-pineapple",
+      "category": "food",
+      "title": "菠萝",
+      "titleEn": "Pineapple",
+      "subtitle": "凤梨",
+      "aliases": [
+        "菠萝",
+        "凤梨",
+        "Pineapple"
+      ],
+      "image": "assets/food/food-pineapple.webp",
+      "width": 640,
+      "height": 429
+    },
+    {
+      "id": "food-banana",
+      "category": "food",
+      "title": "香蕉",
+      "titleEn": "Banana",
+      "subtitle": "水果",
+      "aliases": [
+        "香蕉",
+        "Banana"
+      ],
+      "image": "assets/food/food-banana.webp",
+      "width": 387,
+      "height": 221
+    },
+    {
+      "id": "food-cherry",
+      "category": "food",
+      "title": "樱桃",
+      "titleEn": "Cherry",
+      "subtitle": "车厘子",
+      "aliases": [
+        "樱桃",
+        "车厘子",
+        "Cherry"
+      ],
+      "image": "assets/food/food-cherry.webp",
+      "width": 442,
+      "height": 640
+    },
+    {
+      "id": "food-mango",
+      "category": "food",
+      "title": "芒果",
+      "titleEn": "Mango",
+      "subtitle": "水果",
+      "aliases": [
+        "芒果",
+        "Mango"
+      ],
+      "image": "assets/food/food-mango.webp",
+      "width": 640,
+      "height": 427
+    },
+    {
+      "id": "food-durian",
+      "category": "food",
+      "title": "榴莲",
+      "titleEn": "Durian",
+      "subtitle": "热带水果",
+      "aliases": [
+        "榴莲",
+        "Durian"
+      ],
+      "image": "assets/food/food-durian.webp",
+      "width": 640,
+      "height": 553
+    },
+    {
+      "id": "food-grape",
+      "category": "food",
+      "title": "葡萄",
+      "titleEn": "Grape",
+      "subtitle": "提子",
+      "aliases": [
+        "葡萄",
+        "提子",
+        "Grape",
+        "Grapes"
+      ],
+      "image": "assets/food/food-grape.webp",
+      "width": 640,
+      "height": 427
+    },
+    {
+      "id": "food-kiwi",
+      "category": "food",
+      "title": "猕猴桃",
+      "titleEn": "Kiwifruit",
+      "subtitle": "奇异果",
+      "aliases": [
+        "猕猴桃",
+        "奇异果",
+        "Kiwi",
+        "Kiwifruit"
+      ],
+      "image": "assets/food/food-kiwi.webp",
+      "width": 484,
+      "height": 640
+    },
+    {
+      "id": "food-lemon",
+      "category": "food",
+      "title": "柠檬",
+      "titleEn": "Lemon",
+      "subtitle": "柑橘水果",
+      "aliases": [
+        "柠檬",
+        "黄柠檬",
+        "Lemon"
+      ],
+      "image": "assets/food/food-lemon.webp",
+      "width": 640,
+      "height": 480
+    },
+    {
+      "id": "food-chocolate",
+      "category": "food",
+      "title": "巧克力",
+      "titleEn": "Chocolate",
+      "subtitle": "可可甜食",
+      "aliases": [
+        "巧克力",
+        "朱古力",
+        "Chocolate"
+      ],
+      "image": "assets/food/food-chocolate.webp",
+      "width": 640,
+      "height": 480
+    },
+    {
+      "id": "basketball",
+      "category": "sports",
+      "title": "篮球",
+      "titleEn": "Basketball",
+      "subtitle": "球类运动",
+      "aliases": [
+        "篮球",
+        "打篮球",
+        "扣篮",
+        "灌篮",
+        "Basketball"
+      ],
+      "image": "assets/sports/basketball.webp",
+      "width": 720,
+      "height": 480
+    },
+    {
+      "id": "football-soccer",
+      "category": "sports",
+      "title": "足球",
+      "titleEn": "Football / Soccer",
+      "subtitle": "球类运动",
+      "aliases": [
+        "足球",
+        "踢足球",
+        "踢球",
+        "Football",
+        "Soccer"
+      ],
+      "image": "assets/sports/football-soccer.webp",
+      "width": 720,
+      "height": 490
+    },
+    {
+      "id": "tennis",
+      "category": "sports",
+      "title": "网球",
+      "titleEn": "Tennis",
+      "subtitle": "球拍运动",
+      "aliases": [
+        "网球",
+        "打网球",
+        "Tennis"
+      ],
+      "image": "assets/sports/tennis.webp",
+      "width": 480,
+      "height": 720
+    },
+    {
+      "id": "swimming",
+      "category": "sports",
+      "title": "游泳",
+      "titleEn": "Swimming",
+      "subtitle": "水上运动",
+      "aliases": [
+        "游泳",
+        "自由泳",
+        "蝶泳",
+        "泳池",
+        "Swimming"
+      ],
+      "image": "assets/sports/swimming.webp",
+      "width": 720,
+      "height": 482
+    },
+    {
+      "id": "skiing",
+      "category": "sports",
+      "title": "滑雪",
+      "titleEn": "Alpine Skiing",
+      "subtitle": "冰雪运动",
+      "aliases": [
+        "滑雪",
+        "高山滑雪",
+        "双板滑雪",
+        "Skiing",
+        "Ski"
+      ],
+      "image": "assets/sports/skiing.webp",
+      "width": 720,
+      "height": 480
+    },
+    {
+      "id": "boxing",
+      "category": "sports",
+      "title": "拳击",
+      "titleEn": "Boxing",
+      "subtitle": "格斗运动",
+      "aliases": [
+        "拳击",
+        "打拳击",
+        "拳击赛",
+        "Boxing"
+      ],
+      "image": "assets/sports/boxing.webp",
+      "width": 665,
+      "height": 594
+    },
+    {
+      "id": "surfing",
+      "category": "sports",
+      "title": "冲浪",
+      "titleEn": "Surfing",
+      "subtitle": "水上运动",
+      "aliases": [
+        "冲浪",
+        "滑浪",
+        "Surfing",
+        "Surf"
+      ],
+      "image": "assets/sports/surfing.webp",
+      "width": 720,
+      "height": 477
+    },
+    {
+      "id": "cycling",
+      "category": "sports",
+      "title": "自行车",
+      "titleEn": "Road Cycling",
+      "subtitle": "公路自行车赛",
+      "aliases": [
+        "自行车",
+        "骑行",
+        "单车",
+        "公路自行车",
+        "自行车赛",
+        "Cycling",
+        "Bicycle"
+      ],
+      "image": "assets/sports/cycling.webp",
+      "width": 720,
+      "height": 540
+    },
+    {
+      "id": "baseball",
+      "category": "sports",
+      "title": "棒球",
+      "titleEn": "Baseball",
+      "subtitle": "球类运动",
+      "aliases": [
+        "棒球",
+        "打棒球",
+        "Baseball"
+      ],
+      "image": "assets/sports/baseball.webp",
+      "width": 720,
+      "height": 540
+    },
+    {
+      "id": "golf",
+      "category": "sports",
+      "title": "高尔夫",
+      "titleEn": "Golf",
+      "subtitle": "草地运动",
+      "aliases": [
+        "高尔夫",
+        "高尔夫球",
+        "打高尔夫",
+        "Golf"
+      ],
+      "image": "assets/sports/golf.webp",
+      "width": 720,
+      "height": 538
+    },
+    {
+      "id": "badminton",
+      "category": "sports",
+      "title": "羽毛球",
+      "titleEn": "Badminton",
+      "subtitle": "球拍运动",
+      "aliases": [
+        "羽毛球",
+        "打羽毛球",
+        "Badminton"
+      ],
+      "image": "assets/sports/badminton.webp",
+      "width": 720,
+      "height": 478
+    },
+    {
+      "id": "table-tennis",
+      "category": "sports",
+      "title": "乒乓球",
+      "titleEn": "Table Tennis",
+      "subtitle": "球拍运动",
+      "aliases": [
+        "乒乓球",
+        "乒乓",
+        "打乒乓球",
+        "国球",
+        "Table Tennis",
+        "Ping Pong"
+      ],
+      "image": "assets/sports/table-tennis.webp",
+      "width": 720,
+      "height": 480
+    },
+    {
+      "id": "archery",
+      "category": "sports",
+      "title": "射箭",
+      "titleEn": "Archery",
+      "subtitle": "靶场运动",
+      "aliases": [
+        "射箭",
+        "弓箭",
+        "Archery"
+      ],
+      "image": "assets/sports/archery.webp",
+      "width": 720,
+      "height": 467
+    },
+    {
+      "id": "fencing",
+      "category": "sports",
+      "title": "击剑",
+      "titleEn": "Fencing",
+      "subtitle": "对抗运动",
+      "aliases": [
+        "击剑",
+        "剑击",
+        "花剑",
+        "重剑",
+        "Fencing"
+      ],
+      "image": "assets/sports/fencing.webp",
+      "width": 720,
+      "height": 478
+    },
+    {
+      "id": "skateboarding",
+      "category": "sports",
+      "title": "滑板",
+      "titleEn": "Skateboarding",
+      "subtitle": "街头极限运动",
+      "aliases": [
+        "滑板",
+        "玩滑板",
+        "Skateboarding",
+        "Skateboard"
+      ],
+      "image": "assets/sports/skateboarding.webp",
+      "width": 480,
+      "height": 720
+    },
+    {
+      "id": "ice-hockey",
+      "category": "sports",
+      "title": "冰球",
+      "titleEn": "Ice Hockey",
+      "subtitle": "冰雪运动",
+      "aliases": [
+        "冰球",
+        "冰上曲棍球",
+        "Ice Hockey",
+        "Hockey"
+      ],
+      "image": "assets/sports/ice-hockey.webp",
+      "width": 720,
+      "height": 521
+    },
+    {
+      "id": "volleyball",
+      "category": "sports",
+      "title": "排球",
+      "titleEn": "Volleyball",
+      "subtitle": "球类运动",
+      "aliases": [
+        "排球",
+        "打排球",
+        "女排",
+        "沙滩排球",
+        "Volleyball"
+      ],
+      "image": "assets/sports/volleyball.webp",
+      "width": 680,
+      "height": 400
+    },
+    {
+      "id": "american-football",
+      "category": "sports",
+      "title": "橄榄球",
+      "titleEn": "American Football",
+      "subtitle": "美式橄榄球",
+      "aliases": [
+        "橄榄球",
+        "美式橄榄球",
+        "英式橄榄球",
+        "American Football",
+        "Rugby"
+      ],
+      "image": "assets/sports/american-football.webp",
+      "width": 591,
+      "height": 680
+    },
+    {
+      "id": "gymnastics",
+      "category": "sports",
+      "title": "体操",
+      "titleEn": "Artistic Gymnastics",
+      "subtitle": "竞技体操",
+      "aliases": [
+        "体操",
+        "竞技体操",
+        "吊环",
+        "平衡木",
+        "鞍马",
+        "Gymnastics"
+      ],
+      "image": "assets/sports/gymnastics.webp",
+      "width": 680,
+      "height": 453
+    },
+    {
+      "id": "diving",
+      "category": "sports",
+      "title": "跳水",
+      "titleEn": "Diving",
+      "subtitle": "水上运动",
+      "aliases": [
+        "跳水",
+        "跳台跳水",
+        "Diving"
+      ],
+      "image": "assets/sports/diving.webp",
+      "width": 680,
+      "height": 453
+    },
+    {
+      "id": "figure-skating",
+      "category": "sports",
+      "title": "花样滑冰",
+      "titleEn": "Figure Skating",
+      "subtitle": "冰雪运动",
+      "aliases": [
+        "花样滑冰",
+        "花滑",
+        "滑冰",
+        "溜冰",
+        "Figure Skating"
+      ],
+      "image": "assets/sports/figure-skating.webp",
+      "width": 452,
+      "height": 680
+    },
+    {
+      "id": "snowboarding",
+      "category": "sports",
+      "title": "单板滑雪",
+      "titleEn": "Snowboarding",
+      "subtitle": "冰雪运动",
+      "aliases": [
+        "单板滑雪",
+        "单板",
+        "滑雪板",
+        "Snowboarding",
+        "Snowboard"
+      ],
+      "image": "assets/sports/snowboarding.webp",
+      "width": 680,
+      "height": 399
+    },
+    {
+      "id": "rowing",
+      "category": "sports",
+      "title": "赛艇",
+      "titleEn": "Rowing",
+      "subtitle": "水上运动",
+      "aliases": [
+        "赛艇",
+        "划船",
+        "皮划艇",
+        "划艇",
+        "Rowing"
+      ],
+      "image": "assets/sports/rowing.webp",
+      "width": 680,
+      "height": 453
+    },
+    {
+      "id": "sailing",
+      "category": "sports",
+      "title": "帆船",
+      "titleEn": "Sailing",
+      "subtitle": "水上运动",
+      "aliases": [
+        "帆船",
+        "帆板",
+        "帆船赛",
+        "Sailing"
+      ],
+      "image": "assets/sports/sailing.webp",
+      "width": 680,
+      "height": 679
+    },
+    {
+      "id": "weightlifting",
+      "category": "sports",
+      "title": "举重",
+      "titleEn": "Weightlifting",
+      "subtitle": "力量运动",
+      "aliases": [
+        "举重",
+        "抓举",
+        "挺举",
+        "Weightlifting"
+      ],
+      "image": "assets/sports/weightlifting.webp",
+      "width": 551,
+      "height": 680
+    },
+    {
+      "id": "judo",
+      "category": "sports",
+      "title": "柔道",
+      "titleEn": "Judo",
+      "subtitle": "格斗运动",
+      "aliases": [
+        "柔道",
+        "摔跤",
+        "Judo"
+      ],
+      "image": "assets/sports/judo.webp",
+      "width": 526,
+      "height": 680
+    },
+    {
+      "id": "taekwondo",
+      "category": "sports",
+      "title": "跆拳道",
+      "titleEn": "Taekwondo",
+      "subtitle": "格斗运动",
+      "aliases": [
+        "跆拳道",
+        "空手道",
+        "Taekwondo"
+      ],
+      "image": "assets/sports/taekwondo.webp",
+      "width": 675,
+      "height": 533
+    },
+    {
+      "id": "sprinting",
+      "category": "sports",
+      "title": "短跑",
+      "titleEn": "Sprint / Track",
+      "subtitle": "田径运动",
+      "aliases": [
+        "短跑",
+        "跑步",
+        "田径",
+        "百米",
+        "赛跑",
+        "跨栏",
+        "Sprint",
+        "Running",
+        "Track"
+      ],
+      "image": "assets/sports/sprinting.webp",
+      "width": 505,
+      "height": 680
+    },
+    {
+      "id": "high-jump",
+      "category": "sports",
+      "title": "跳高",
+      "titleEn": "High Jump",
+      "subtitle": "田径运动",
+      "aliases": [
+        "跳高",
+        "背越式跳高",
+        "High Jump"
+      ],
+      "image": "assets/sports/high-jump.webp",
+      "width": 490,
+      "height": 680
+    },
+    {
+      "id": "pole-vault",
+      "category": "sports",
+      "title": "撑杆跳高",
+      "titleEn": "Pole Vault",
+      "subtitle": "田径运动",
+      "aliases": [
+        "撑杆跳高",
+        "撑杆跳",
+        "撑竿跳",
+        "Pole Vault"
+      ],
+      "image": "assets/sports/pole-vault.webp",
+      "width": 510,
+      "height": 680
+    },
+    {
+      "id": "rock-climbing",
+      "category": "sports",
+      "title": "攀岩",
+      "titleEn": "Rock Climbing",
+      "subtitle": "极限运动",
+      "aliases": [
+        "攀岩",
+        "抱石",
+        "爬山",
+        "Rock Climbing",
+        "Climbing"
+      ],
+      "image": "assets/sports/rock-climbing.webp",
+      "width": 680,
+      "height": 454
+    },
+    {
+      "id": "snooker",
+      "category": "sports",
+      "title": "台球",
+      "titleEn": "Snooker / Billiards",
+      "subtitle": "室内运动",
+      "aliases": [
+        "台球",
+        "桌球",
+        "斯诺克",
+        "撞球",
+        "Snooker",
+        "Billiards",
+        "Pool"
+      ],
+      "image": "assets/sports/snooker.webp",
+      "width": 680,
+      "height": 438
+    },
+    {
+      "id": "bowling",
+      "category": "sports",
+      "title": "保龄球",
+      "titleEn": "Bowling",
+      "subtitle": "室内运动",
+      "aliases": [
+        "保龄球",
+        "打保龄球",
+        "Bowling"
+      ],
+      "image": "assets/sports/bowling.webp",
+      "width": 500,
+      "height": 250
+    },
+    {
+      "id": "formula-one",
+      "category": "sports",
+      "title": "F1赛车",
+      "titleEn": "Formula One",
+      "subtitle": "赛车运动",
+      "aliases": [
+        "赛车",
+        "F1",
+        "F1赛车",
+        "一级方程式",
+        "方程式赛车",
+        "Formula One",
+        "Formula 1",
+        "Racing"
+      ],
+      "image": "assets/sports/formula-one.webp",
+      "width": 680,
+      "height": 325
+    },
+    {
+      "id": "equestrian",
+      "category": "sports",
+      "title": "马术",
+      "titleEn": "Equestrian",
+      "subtitle": "场地障碍赛",
+      "aliases": [
+        "马术",
+        "骑马",
+        "赛马",
+        "障碍赛",
+        "Equestrian",
+        "Horse Riding"
+      ],
+      "image": "assets/sports/equestrian.webp",
+      "width": 680,
+      "height": 453
+    },
+    {
+      "id": "curling",
+      "category": "sports",
+      "title": "冰壶",
+      "titleEn": "Curling",
+      "subtitle": "冰雪运动",
+      "aliases": [
+        "冰壶",
+        "冰壶球",
+        "Curling"
+      ],
+      "image": "assets/sports/curling.webp",
+      "width": 640,
+      "height": 480
+    },
+    {
+      "id": "water-polo",
+      "category": "sports",
+      "title": "水球",
+      "titleEn": "Water Polo",
+      "subtitle": "水上运动",
+      "aliases": [
+        "水球",
+        "打水球",
+        "Water Polo"
+      ],
+      "image": "assets/sports/water-polo.webp",
+      "width": 680,
+      "height": 509
+    },
+    {
+      "id": "cricket",
+      "category": "sports",
+      "title": "板球",
+      "titleEn": "Cricket",
+      "subtitle": "球类运动",
+      "aliases": [
+        "板球",
+        "Cricket"
+      ],
+      "image": "assets/sports/cricket.webp",
+      "width": 680,
+      "height": 295
+    },
+    {
+      "id": "wrestling",
+      "category": "sports",
+      "title": "摔跤",
+      "titleEn": "Wrestling",
+      "subtitle": "格斗运动",
+      "aliases": [
+        "摔跤",
+        "自由式摔跤",
+        "古典式摔跤",
+        "Wrestling"
+      ],
+      "image": "assets/sports/wrestling.webp",
+      "width": 680,
+      "height": 446
+    },
+    {
+      "id": "marathon",
+      "category": "sports",
+      "title": "马拉松",
+      "titleEn": "Marathon",
+      "subtitle": "长跑运动",
+      "aliases": [
+        "马拉松",
+        "长跑",
+        "路跑",
+        "Marathon"
+      ],
+      "image": "assets/sports/marathon.webp",
+      "width": 680,
+      "height": 453
+    },
+    {
+      "id": "paris",
+      "category": "cities",
+      "title": "巴黎",
+      "titleEn": "Paris",
+      "subtitle": "法国 · 埃菲尔铁塔",
+      "aliases": [
+        "巴黎",
+        "埃菲尔铁塔",
+        "法国巴黎",
+        "巴黎铁塔",
+        "Paris",
+        "Eiffel Tower"
+      ],
+      "image": "assets/cities/paris.webp",
+      "width": 432,
+      "height": 720
+    },
+    {
+      "id": "tokyo",
+      "category": "cities",
+      "title": "东京",
+      "titleEn": "Tokyo",
+      "subtitle": "日本 · 东京塔",
+      "aliases": [
+        "东京",
+        "日本东京",
+        "东京塔",
+        "Tokyo",
+        "Tokyo Tower"
+      ],
+      "image": "assets/cities/tokyo.webp",
+      "width": 540,
+      "height": 720
+    },
+    {
+      "id": "new-york",
+      "category": "cities",
+      "title": "纽约",
+      "titleEn": "New York",
+      "subtitle": "美国 · 自由女神像",
+      "aliases": [
+        "纽约",
+        "自由女神",
+        "自由女神像",
+        "曼哈顿",
+        "New York",
+        "Statue of Liberty"
+      ],
+      "image": "assets/cities/new-york.webp",
+      "width": 470,
+      "height": 720
+    },
+    {
+      "id": "london",
+      "category": "cities",
+      "title": "伦敦",
+      "titleEn": "London",
+      "subtitle": "英国 · 伦敦塔桥",
+      "aliases": [
+        "伦敦",
+        "伦敦塔桥",
+        "塔桥",
+        "英国伦敦",
+        "London",
+        "Tower Bridge"
+      ],
+      "image": "assets/cities/london.webp",
+      "width": 720,
+      "height": 480
+    },
+    {
+      "id": "beijing",
+      "category": "cities",
+      "title": "北京",
+      "titleEn": "Beijing",
+      "subtitle": "中国 · 紫禁城故宫",
+      "aliases": [
+        "北京",
+        "故宫",
+        "紫禁城",
+        "天安门",
+        "Beijing",
+        "Forbidden City"
+      ],
+      "image": "assets/cities/beijing.webp",
+      "width": 720,
+      "height": 360
+    },
+    {
+      "id": "sydney",
+      "category": "cities",
+      "title": "悉尼",
+      "titleEn": "Sydney",
+      "subtitle": "澳大利亚 · 悉尼歌剧院",
+      "aliases": [
+        "悉尼",
+        "悉尼歌剧院",
+        "雪梨",
+        "Sydney",
+        "Sydney Opera House"
+      ],
+      "image": "assets/cities/sydney.webp",
+      "width": 720,
+      "height": 480
+    },
+    {
+      "id": "venice",
+      "category": "cities",
+      "title": "威尼斯",
+      "titleEn": "Venice",
+      "subtitle": "意大利 · 大运河",
+      "aliases": [
+        "威尼斯",
+        "威尼斯水城",
+        "水城",
+        "Venice"
+      ],
+      "image": "assets/cities/venice.webp",
+      "width": 720,
+      "height": 394
+    },
+    {
+      "id": "cairo",
+      "category": "cities",
+      "title": "开罗",
+      "titleEn": "Cairo",
+      "subtitle": "埃及 · 吉萨金字塔",
+      "aliases": [
+        "开罗",
+        "埃及",
+        "金字塔",
+        "吉萨金字塔",
+        "埃及金字塔",
+        "Cairo",
+        "Pyramids",
+        "Giza"
+      ],
+      "image": "assets/cities/cairo.webp",
+      "width": 720,
+      "height": 405
+    },
+    {
+      "id": "san-francisco",
+      "category": "cities",
+      "title": "旧金山",
+      "titleEn": "San Francisco",
+      "subtitle": "美国 · 金门大桥",
+      "aliases": [
+        "旧金山",
+        "三藩市",
+        "金门大桥",
+        "San Francisco",
+        "Golden Gate Bridge"
+      ],
+      "image": "assets/cities/san-francisco.webp",
+      "width": 720,
+      "height": 450
+    },
+    {
+      "id": "rio",
+      "category": "cities",
+      "title": "里约热内卢",
+      "titleEn": "Rio de Janeiro",
+      "subtitle": "巴西 · 救世基督像",
+      "aliases": [
+        "里约热内卢",
+        "里约",
+        "基督像",
+        "巴西里约",
+        "Rio de Janeiro",
+        "Rio",
+        "Christ the Redeemer"
+      ],
+      "image": "assets/cities/rio.webp",
+      "width": 480,
+      "height": 720
+    },
+    {
+      "id": "rome",
+      "category": "cities",
+      "title": "罗马",
+      "titleEn": "Rome",
+      "subtitle": "意大利 · 斗兽场",
+      "aliases": [
+        "罗马",
+        "罗马斗兽场",
+        "斗兽场",
+        "古罗马斗兽场",
+        "Rome",
+        "Colosseum"
+      ],
+      "image": "assets/cities/rome.webp",
+      "width": 720,
+      "height": 505
+    },
+    {
+      "id": "santorini",
+      "category": "cities",
+      "title": "圣托里尼",
+      "titleEn": "Santorini",
+      "subtitle": "希腊 · 爱琴海",
+      "aliases": [
+        "圣托里尼",
+        "希腊",
+        "爱琴海",
+        "伊亚",
+        "Santorini"
+      ],
+      "image": "assets/cities/santorini.webp",
+      "width": 720,
+      "height": 479
+    },
+    {
+      "id": "dubai",
+      "category": "cities",
+      "title": "迪拜",
+      "titleEn": "Dubai",
+      "subtitle": "阿联酋 · 哈利法塔",
+      "aliases": [
+        "迪拜",
+        "哈利法塔",
+        "迪拜塔",
+        "Dubai",
+        "Burj Khalifa"
+      ],
+      "image": "assets/cities/dubai.webp",
+      "width": 720,
+      "height": 481
+    },
+    {
+      "id": "agra",
+      "category": "cities",
+      "title": "阿格拉",
+      "titleEn": "Agra",
+      "subtitle": "印度 · 泰姬陵",
+      "aliases": [
+        "阿格拉",
+        "泰姬陵",
+        "印度泰姬陵",
+        "Agra",
+        "Taj Mahal"
+      ],
+      "image": "assets/cities/agra.webp",
+      "width": 720,
+      "height": 473
+    },
+    {
+      "id": "shanghai",
+      "category": "cities",
+      "title": "上海",
+      "titleEn": "Shanghai",
+      "subtitle": "中国 · 陆家嘴东方明珠",
+      "aliases": [
+        "上海",
+        "陆家嘴",
+        "东方明珠",
+        "外滩",
+        "Shanghai",
+        "Pudong"
+      ],
+      "image": "assets/cities/shanghai.webp",
+      "width": 344,
+      "height": 720
+    },
+    {
+      "id": "kyoto",
+      "category": "cities",
+      "title": "京都",
+      "titleEn": "Kyoto",
+      "subtitle": "日本 · 金阁寺",
+      "aliases": [
+        "京都",
+        "金阁寺",
+        "鹿苑寺",
+        "Kyoto",
+        "Kinkaku-ji"
+      ],
+      "image": "assets/cities/kyoto.webp",
+      "width": 480,
+      "height": 720
+    },
+    {
+      "id": "hong-kong",
+      "category": "cities",
+      "title": "香港",
+      "titleEn": "Hong Kong",
+      "subtitle": "中国 · 维多利亚港",
+      "aliases": [
+        "香港",
+        "维多利亚港",
+        "维港",
+        "Hong Kong",
+        "Victoria Harbour"
+      ],
+      "image": "assets/cities/hong-kong.webp",
+      "width": 680,
+      "height": 341
+    },
+    {
+      "id": "taipei",
+      "category": "cities",
+      "title": "台北",
+      "titleEn": "Taipei",
+      "subtitle": "中国台湾 · 台北101",
+      "aliases": [
+        "台北",
+        "台北101",
+        "101大楼",
+        "Taipei",
+        "Taipei 101"
+      ],
+      "image": "assets/cities/taipei.webp",
+      "width": 680,
+      "height": 453
+    },
+    {
+      "id": "singapore",
+      "category": "cities",
+      "title": "新加坡",
+      "titleEn": "Singapore",
+      "subtitle": "滨海湾金沙",
+      "aliases": [
+        "新加坡",
+        "滨海湾",
+        "滨海湾金沙",
+        "金沙酒店",
+        "鱼尾狮",
+        "Singapore",
+        "Marina Bay Sands"
+      ],
+      "image": "assets/cities/singapore.webp",
+      "width": 680,
+      "height": 453
+    },
+    {
+      "id": "seoul",
+      "category": "cities",
+      "title": "首尔",
+      "titleEn": "Seoul",
+      "subtitle": "韩国 · N首尔塔",
+      "aliases": [
+        "首尔",
+        "汉城",
+        "南山塔",
+        "首尔塔",
+        "韩国首尔",
+        "Seoul",
+        "N Seoul Tower"
+      ],
+      "image": "assets/cities/seoul.webp",
+      "width": 410,
+      "height": 680
+    },
+    {
+      "id": "bangkok",
+      "category": "cities",
+      "title": "曼谷",
+      "titleEn": "Bangkok",
+      "subtitle": "泰国 · 大皇宫",
+      "aliases": [
+        "曼谷",
+        "泰国",
+        "大皇宫",
+        "玉佛寺",
+        "Bangkok",
+        "Grand Palace"
+      ],
+      "image": "assets/cities/bangkok.webp",
+      "width": 680,
+      "height": 453
+    },
+    {
+      "id": "kuala-lumpur",
+      "category": "cities",
+      "title": "吉隆坡",
+      "titleEn": "Kuala Lumpur",
+      "subtitle": "马来西亚 · 双子塔",
+      "aliases": [
+        "吉隆坡",
+        "双子塔",
+        "双峰塔",
+        "石油双塔",
+        "Kuala Lumpur",
+        "Petronas Towers"
+      ],
+      "image": "assets/cities/kuala-lumpur.webp",
+      "width": 680,
+      "height": 382
+    },
+    {
+      "id": "barcelona",
+      "category": "cities",
+      "title": "巴塞罗那",
+      "titleEn": "Barcelona",
+      "subtitle": "西班牙 · 圣家堂",
+      "aliases": [
+        "巴塞罗那",
+        "圣家堂",
+        "圣家族大教堂",
+        "高迪",
+        "Barcelona",
+        "Sagrada Familia"
+      ],
+      "image": "assets/cities/barcelona.webp",
+      "width": 453,
+      "height": 680
+    },
+    {
+      "id": "athens",
+      "category": "cities",
+      "title": "雅典",
+      "titleEn": "Athens",
+      "subtitle": "希腊 · 帕特农神庙",
+      "aliases": [
+        "雅典",
+        "雅典卫城",
+        "帕特农神庙",
+        "卫城",
+        "Athens",
+        "Parthenon",
+        "Acropolis"
+      ],
+      "image": "assets/cities/athens.webp",
+      "width": 680,
+      "height": 478
+    },
+    {
+      "id": "istanbul",
+      "category": "cities",
+      "title": "伊斯坦布尔",
+      "titleEn": "Istanbul",
+      "subtitle": "土耳其 · 圣索菲亚大教堂",
+      "aliases": [
+        "伊斯坦布尔",
+        "圣索菲亚大教堂",
+        "圣索菲亚",
+        "蓝色清真寺",
+        "君士坦丁堡",
+        "Istanbul",
+        "Hagia Sophia"
+      ],
+      "image": "assets/cities/istanbul.webp",
+      "width": 680,
+      "height": 411
+    },
+    {
+      "id": "prague",
+      "category": "cities",
+      "title": "布拉格",
+      "titleEn": "Prague",
+      "subtitle": "捷克 · 查理大桥",
+      "aliases": [
+        "布拉格",
+        "查理大桥",
+        "捷克布拉格",
+        "Prague",
+        "Charles Bridge"
+      ],
+      "image": "assets/cities/prague.webp",
+      "width": 680,
+      "height": 453
+    },
+    {
+      "id": "amsterdam",
+      "category": "cities",
+      "title": "阿姆斯特丹",
+      "titleEn": "Amsterdam",
+      "subtitle": "荷兰 · 运河街景",
+      "aliases": [
+        "阿姆斯特丹",
+        "荷兰",
+        "运河",
+        "Amsterdam"
+      ],
+      "image": "assets/cities/amsterdam.webp",
+      "width": 680,
+      "height": 453
+    },
+    {
+      "id": "moscow",
+      "category": "cities",
+      "title": "莫斯科",
+      "titleEn": "Moscow",
+      "subtitle": "俄罗斯 · 圣瓦西里大教堂",
+      "aliases": [
+        "莫斯科",
+        "红场",
+        "圣瓦西里大教堂",
+        "克里姆林宫",
+        "俄罗斯",
+        "Moscow",
+        "Red Square",
+        "Saint Basil"
+      ],
+      "image": "assets/cities/moscow.webp",
+      "width": 613,
+      "height": 680
+    },
+    {
+      "id": "berlin",
+      "category": "cities",
+      "title": "柏林",
+      "titleEn": "Berlin",
+      "subtitle": "德国 · 勃兰登堡门",
+      "aliases": [
+        "柏林",
+        "勃兰登堡门",
+        "德国柏林",
+        "Berlin",
+        "Brandenburg Gate"
+      ],
+      "image": "assets/cities/berlin.webp",
+      "width": 680,
+      "height": 453
+    },
+    {
+      "id": "florence",
+      "category": "cities",
+      "title": "佛罗伦萨",
+      "titleEn": "Florence",
+      "subtitle": "意大利 · 圣母百花大教堂",
+      "aliases": [
+        "佛罗伦萨",
+        "翡冷翠",
+        "圣母百花大教堂",
+        "百花大教堂",
+        "Florence",
+        "Duomo"
+      ],
+      "image": "assets/cities/florence.webp",
+      "width": 680,
+      "height": 455
+    },
+    {
+      "id": "pisa",
+      "category": "cities",
+      "title": "比萨",
+      "titleEn": "Pisa",
+      "subtitle": "意大利 · 比萨斜塔",
+      "aliases": [
+        "比萨",
+        "比萨斜塔",
+        "斜塔",
+        "Pisa",
+        "Leaning Tower of Pisa"
+      ],
+      "image": "assets/cities/pisa.webp",
+      "width": 488,
+      "height": 680
+    },
+    {
+      "id": "toronto",
+      "category": "cities",
+      "title": "多伦多",
+      "titleEn": "Toronto",
+      "subtitle": "加拿大 · 加拿大国家电视塔",
+      "aliases": [
+        "多伦多",
+        "CN塔",
+        "多伦多塔",
+        "加拿大电视塔",
+        "Toronto",
+        "CN Tower"
+      ],
+      "image": "assets/cities/toronto.webp",
+      "width": 267,
+      "height": 680
+    },
+    {
+      "id": "chicago",
+      "category": "cities",
+      "title": "芝加哥",
+      "titleEn": "Chicago",
+      "subtitle": "美国 · 云门大豆子",
+      "aliases": [
+        "芝加哥",
+        "云门",
+        "大豆子",
+        "千禧公园",
+        "Chicago",
+        "Cloud Gate"
+      ],
+      "image": "assets/cities/chicago.webp",
+      "width": 377,
+      "height": 250
+    },
+    {
+      "id": "seattle",
+      "category": "cities",
+      "title": "西雅图",
+      "titleEn": "Seattle",
+      "subtitle": "美国 · 太空针塔",
+      "aliases": [
+        "西雅图",
+        "太空针塔",
+        "太空针",
+        "Seattle",
+        "Space Needle"
+      ],
+      "image": "assets/cities/seattle.webp",
+      "width": 345,
+      "height": 680
+    },
+    {
+      "id": "washington-dc",
+      "category": "cities",
+      "title": "华盛顿",
+      "titleEn": "Washington, D.C.",
+      "subtitle": "美国 · 国会大厦",
+      "aliases": [
+        "华盛顿",
+        "华盛顿特区",
+        "国会山",
+        "国会大厦",
+        "白宫",
+        "Washington",
+        "US Capitol"
+      ],
+      "image": "assets/cities/washington-dc.webp",
+      "width": 680,
+      "height": 361
+    },
+    {
+      "id": "los-angeles",
+      "category": "cities",
+      "title": "洛杉矶",
+      "titleEn": "Los Angeles",
+      "subtitle": "美国 · 好莱坞标志",
+      "aliases": [
+        "洛杉矶",
+        "好莱坞",
+        "好莱坞标志",
+        "Los Angeles",
+        "Hollywood"
+      ],
+      "image": "assets/cities/los-angeles.webp",
+      "width": 680,
+      "height": 453
+    },
+    {
+      "id": "cape-town",
+      "category": "cities",
+      "title": "开普敦",
+      "titleEn": "Cape Town",
+      "subtitle": "南非 · 桌山",
+      "aliases": [
+        "开普敦",
+        "桌山",
+        "南非开普敦",
+        "Cape Town",
+        "Table Mountain"
+      ],
+      "image": "assets/cities/cape-town.webp",
+      "width": 680,
+      "height": 445
+    },
+    {
+      "id": "lhasa",
+      "category": "cities",
+      "title": "拉萨",
+      "titleEn": "Lhasa",
+      "subtitle": "中国西藏 · 布达拉宫",
+      "aliases": [
+        "拉萨",
+        "布达拉宫",
+        "西藏",
+        "Lhasa",
+        "Potala Palace"
+      ],
+      "image": "assets/cities/lhasa.webp",
+      "width": 680,
+      "height": 453
+    },
+    {
+      "id": "hangzhou",
+      "category": "cities",
+      "title": "杭州",
+      "titleEn": "Hangzhou",
+      "subtitle": "中国 · 西湖雷峰塔",
+      "aliases": [
+        "杭州",
+        "西湖",
+        "雷峰塔",
+        "Hangzhou",
+        "West Lake"
+      ],
+      "image": "assets/cities/hangzhou.webp",
+      "width": 680,
+      "height": 510
+    },
+    {
+      "id": "guangzhou",
+      "category": "cities",
+      "title": "广州",
+      "titleEn": "Guangzhou",
+      "subtitle": "中国 · 广州塔小蛮腰",
+      "aliases": [
+        "广州",
+        "广州塔",
+        "小蛮腰",
+        "Guangzhou",
+        "Canton Tower"
+      ],
+      "image": "assets/cities/guangzhou.webp",
+      "width": 360,
+      "height": 680
+    },
+    {
+      "id": "flag-cn",
+      "category": "flags",
+      "title": "中国",
+      "titleEn": "China",
+      "subtitle": "五星红旗",
+      "aliases": [
+        "中国",
+        "中国国旗",
+        "五星红旗",
+        "China"
+      ],
+      "image": "assets/flags/flag-cn.webp",
+      "width": 640,
+      "height": 427
+    },
+    {
+      "id": "flag-us",
+      "category": "flags",
+      "title": "美国",
+      "titleEn": "United States",
+      "subtitle": "星条旗",
+      "aliases": [
+        "美国",
+        "美国国旗",
+        "星条旗",
+        "USA",
+        "United States",
+        "America"
+      ],
+      "image": "assets/flags/flag-us.webp",
+      "width": 640,
+      "height": 337
+    },
+    {
+      "id": "flag-jp",
+      "category": "flags",
+      "title": "日本",
+      "titleEn": "Japan",
+      "subtitle": "日章旗",
+      "aliases": [
+        "日本",
+        "日本国旗",
+        "Japan"
+      ],
+      "image": "assets/flags/flag-jp.webp",
+      "width": 640,
+      "height": 427
+    },
+    {
+      "id": "flag-gb",
+      "category": "flags",
+      "title": "英国",
+      "titleEn": "United Kingdom",
+      "subtitle": "米字旗",
+      "aliases": [
+        "英国",
+        "英国国旗",
+        "米字旗",
+        "UK",
+        "United Kingdom",
+        "Britain"
+      ],
+      "image": "assets/flags/flag-gb.webp",
+      "width": 640,
+      "height": 320
+    },
+    {
+      "id": "flag-fr",
+      "category": "flags",
+      "title": "法国",
+      "titleEn": "France",
+      "subtitle": "三色旗",
+      "aliases": [
+        "法国",
+        "法国国旗",
+        "France"
+      ],
+      "image": "assets/flags/flag-fr.webp",
+      "width": 640,
+      "height": 427
+    },
+    {
+      "id": "flag-de",
+      "category": "flags",
+      "title": "德国",
+      "titleEn": "Germany",
+      "subtitle": "黑红金三色旗",
+      "aliases": [
+        "德国",
+        "德国国旗",
+        "Germany"
+      ],
+      "image": "assets/flags/flag-de.webp",
+      "width": 640,
+      "height": 384
+    },
+    {
+      "id": "flag-it",
+      "category": "flags",
+      "title": "意大利",
+      "titleEn": "Italy",
+      "subtitle": "绿白红三色旗",
+      "aliases": [
+        "意大利",
+        "意大利国旗",
+        "Italy"
+      ],
+      "image": "assets/flags/flag-it.webp",
+      "width": 640,
+      "height": 427
+    },
+    {
+      "id": "flag-kr",
+      "category": "flags",
+      "title": "韩国",
+      "titleEn": "South Korea",
+      "subtitle": "太极旗",
+      "aliases": [
+        "韩国",
+        "韩国国旗",
+        "太极旗",
+        "South Korea",
+        "Korea"
+      ],
+      "image": "assets/flags/flag-kr.webp",
+      "width": 640,
+      "height": 427
+    },
+    {
+      "id": "flag-ca",
+      "category": "flags",
+      "title": "加拿大",
+      "titleEn": "Canada",
+      "subtitle": "枫叶旗",
+      "aliases": [
+        "加拿大",
+        "加拿大国旗",
+        "枫叶旗",
+        "Canada"
+      ],
+      "image": "assets/flags/flag-ca.webp",
+      "width": 640,
+      "height": 320
+    },
+    {
+      "id": "flag-au",
+      "category": "flags",
+      "title": "澳大利亚",
+      "titleEn": "Australia",
+      "subtitle": "南十字星旗",
+      "aliases": [
+        "澳大利亚",
+        "澳洲",
+        "澳大利亚国旗",
+        "Australia"
+      ],
+      "image": "assets/flags/flag-au.webp",
+      "width": 640,
+      "height": 320
+    },
+    {
+      "id": "flag-br",
+      "category": "flags",
+      "title": "巴西",
+      "titleEn": "Brazil",
+      "subtitle": "绿黄蓝菱形旗",
+      "aliases": [
+        "巴西",
+        "巴西国旗",
+        "Brazil"
+      ],
+      "image": "assets/flags/flag-br.webp",
+      "width": 640,
+      "height": 448
+    },
+    {
+      "id": "flag-in",
+      "category": "flags",
+      "title": "印度",
+      "titleEn": "India",
+      "subtitle": "法轮三色旗",
+      "aliases": [
+        "印度",
+        "印度国旗",
+        "India"
+      ],
+      "image": "assets/flags/flag-in.webp",
+      "width": 640,
+      "height": 427
+    },
+    {
+      "id": "flag-ru",
+      "category": "flags",
+      "title": "俄罗斯",
+      "titleEn": "Russia",
+      "subtitle": "白蓝红三色旗",
+      "aliases": [
+        "俄罗斯",
+        "俄国",
+        "俄罗斯国旗",
+        "Russia"
+      ],
+      "image": "assets/flags/flag-ru.webp",
+      "width": 640,
+      "height": 427
+    },
+    {
+      "id": "flag-es",
+      "category": "flags",
+      "title": "西班牙",
+      "titleEn": "Spain",
+      "subtitle": "红黄红国旗",
+      "aliases": [
+        "西班牙",
+        "西班牙国旗",
+        "Spain"
+      ],
+      "image": "assets/flags/flag-es.webp",
+      "width": 640,
+      "height": 427
+    },
+    {
+      "id": "flag-ch",
+      "category": "flags",
+      "title": "瑞士",
+      "titleEn": "Switzerland",
+      "subtitle": "红底白十字",
+      "aliases": [
+        "瑞士",
+        "瑞士国旗",
+        "Switzerland"
+      ],
+      "image": "assets/flags/flag-ch.webp",
+      "width": 640,
+      "height": 640
+    },
+    {
+      "id": "flag-se",
+      "category": "flags",
+      "title": "瑞典",
+      "titleEn": "Sweden",
+      "subtitle": "蓝底黄十字",
+      "aliases": [
+        "瑞典",
+        "瑞典国旗",
+        "Sweden"
+      ],
+      "image": "assets/flags/flag-se.webp",
+      "width": 640,
+      "height": 400
+    },
+    {
+      "id": "flag-no",
+      "category": "flags",
+      "title": "挪威",
+      "titleEn": "Norway",
+      "subtitle": "北欧十字旗",
+      "aliases": [
+        "挪威",
+        "挪威国旗",
+        "Norway"
+      ],
+      "image": "assets/flags/flag-no.webp",
+      "width": 640,
+      "height": 466
+    },
+    {
+      "id": "flag-dk",
+      "category": "flags",
+      "title": "丹麦",
+      "titleEn": "Denmark",
+      "subtitle": "红底白北欧十字",
+      "aliases": [
+        "丹麦",
+        "丹麦国旗",
+        "Denmark"
+      ],
+      "image": "assets/flags/flag-dk.webp",
+      "width": 640,
+      "height": 485
+    },
+    {
+      "id": "flag-fi",
+      "category": "flags",
+      "title": "芬兰",
+      "titleEn": "Finland",
+      "subtitle": "白底蓝十字",
+      "aliases": [
+        "芬兰",
+        "芬兰国旗",
+        "Finland"
+      ],
+      "image": "assets/flags/flag-fi.webp",
+      "width": 640,
+      "height": 391
+    },
+    {
+      "id": "flag-gr",
+      "category": "flags",
+      "title": "希腊",
+      "titleEn": "Greece",
+      "subtitle": "蓝白条纹十字",
+      "aliases": [
+        "希腊",
+        "希腊国旗",
+        "Greece"
+      ],
+      "image": "assets/flags/flag-gr.webp",
+      "width": 640,
+      "height": 427
+    },
+    {
+      "id": "flag-tr",
+      "category": "flags",
+      "title": "土耳其",
+      "titleEn": "Turkey",
+      "subtitle": "星月旗",
+      "aliases": [
+        "土耳其",
+        "土耳其国旗",
+        "Turkey"
+      ],
+      "image": "assets/flags/flag-tr.webp",
+      "width": 640,
+      "height": 427
+    },
+    {
+      "id": "flag-ar",
+      "category": "flags",
+      "title": "阿根廷",
+      "titleEn": "Argentina",
+      "subtitle": "五月太阳旗",
+      "aliases": [
+        "阿根廷",
+        "阿根廷国旗",
+        "Argentina"
+      ],
+      "image": "assets/flags/flag-ar.webp",
+      "width": 640,
+      "height": 400
+    },
+    {
+      "id": "flag-mx",
+      "category": "flags",
+      "title": "墨西哥",
+      "titleEn": "Mexico",
+      "subtitle": "鹰蛇仙人掌旗",
+      "aliases": [
+        "墨西哥",
+        "墨西哥国旗",
+        "Mexico"
+      ],
+      "image": "assets/flags/flag-mx.webp",
+      "width": 640,
+      "height": 366
+    },
+    {
+      "id": "flag-za",
+      "category": "flags",
+      "title": "南非",
+      "titleEn": "South Africa",
+      "subtitle": "六色Y字旗",
+      "aliases": [
+        "南非",
+        "南非国旗",
+        "South Africa"
+      ],
+      "image": "assets/flags/flag-za.webp",
+      "width": 640,
+      "height": 427
+    },
+    {
+      "id": "flag-eg",
+      "category": "flags",
+      "title": "埃及",
+      "titleEn": "Egypt",
+      "subtitle": "萨拉丁之鹰旗",
+      "aliases": [
+        "埃及",
+        "埃及国旗",
+        "Egypt"
+      ],
+      "image": "assets/flags/flag-eg.webp",
+      "width": 640,
+      "height": 427
+    },
+    {
+      "id": "flag-nl",
+      "category": "flags",
+      "title": "荷兰",
+      "titleEn": "Netherlands",
+      "subtitle": "红白蓝三色旗",
+      "aliases": [
+        "荷兰",
+        "荷兰国旗",
+        "Netherlands"
+      ],
+      "image": "assets/flags/flag-nl.webp",
+      "width": 640,
+      "height": 427
+    },
+    {
+      "id": "flag-be",
+      "category": "flags",
+      "title": "比利时",
+      "titleEn": "Belgium",
+      "subtitle": "黑黄红竖条旗",
+      "aliases": [
+        "比利时",
+        "比利时国旗",
+        "Belgium"
+      ],
+      "image": "assets/flags/flag-be.webp",
+      "width": 640,
+      "height": 555
+    },
+    {
+      "id": "flag-pt",
+      "category": "flags",
+      "title": "葡萄牙",
+      "titleEn": "Portugal",
+      "subtitle": "绿红国旗",
+      "aliases": [
+        "葡萄牙",
+        "葡萄牙国旗",
+        "Portugal"
+      ],
+      "image": "assets/flags/flag-pt.webp",
+      "width": 640,
+      "height": 427
+    },
+    {
+      "id": "flag-ua",
+      "category": "flags",
+      "title": "乌克兰",
+      "titleEn": "Ukraine",
+      "subtitle": "蓝黄双色旗",
+      "aliases": [
+        "乌克兰",
+        "乌克兰国旗",
+        "Ukraine"
+      ],
+      "image": "assets/flags/flag-ua.webp",
+      "width": 640,
+      "height": 427
+    },
+    {
+      "id": "flag-pl",
+      "category": "flags",
+      "title": "波兰",
+      "titleEn": "Poland",
+      "subtitle": "白红双色旗",
+      "aliases": [
+        "波兰",
+        "波兰国旗",
+        "Poland"
+      ],
+      "image": "assets/flags/flag-pl.webp",
+      "width": 640,
+      "height": 400
+    },
+    {
+      "id": "flag-sg",
+      "category": "flags",
+      "title": "新加坡",
+      "titleEn": "Singapore",
+      "subtitle": "星月红白旗",
+      "aliases": [
+        "新加坡",
+        "新加坡国旗",
+        "Singapore"
+      ],
+      "image": "assets/flags/flag-sg.webp",
+      "width": 640,
+      "height": 427
+    },
+    {
+      "id": "flag-th",
+      "category": "flags",
+      "title": "泰国",
+      "titleEn": "Thailand",
+      "subtitle": "红白蓝五条旗",
+      "aliases": [
+        "泰国",
+        "泰国国旗",
+        "Thailand"
+      ],
+      "image": "assets/flags/flag-th.webp",
+      "width": 640,
+      "height": 427
+    },
+    {
+      "id": "flag-vn",
+      "category": "flags",
+      "title": "越南",
+      "titleEn": "Vietnam",
+      "subtitle": "金星红旗",
+      "aliases": [
+        "越南",
+        "越南国旗",
+        "Vietnam"
+      ],
+      "image": "assets/flags/flag-vn.webp",
+      "width": 640,
+      "height": 427
+    },
+    {
+      "id": "flag-my",
+      "category": "flags",
+      "title": "马来西亚",
+      "titleEn": "Malaysia",
+      "subtitle": "辉煌条纹",
+      "aliases": [
+        "马来西亚",
+        "大马",
+        "马来西亚国旗",
+        "Malaysia"
+      ],
+      "image": "assets/flags/flag-my.webp",
+      "width": 640,
+      "height": 320
+    },
+    {
+      "id": "flag-id",
+      "category": "flags",
+      "title": "印度尼西亚",
+      "titleEn": "Indonesia",
+      "subtitle": "红白旗",
+      "aliases": [
+        "印度尼西亚",
+        "印尼",
+        "印尼国旗",
+        "Indonesia"
+      ],
+      "image": "assets/flags/flag-id.webp",
+      "width": 640,
+      "height": 427
+    },
+    {
+      "id": "flag-nz",
+      "category": "flags",
+      "title": "新西兰",
+      "titleEn": "New Zealand",
+      "subtitle": "红星南十字旗",
+      "aliases": [
+        "新西兰",
+        "纽西兰",
+        "新西兰国旗",
+        "New Zealand"
+      ],
+      "image": "assets/flags/flag-nz.webp",
+      "width": 640,
+      "height": 320
+    },
+    {
+      "id": "flag-il",
+      "category": "flags",
+      "title": "以色列",
+      "titleEn": "Israel",
+      "subtitle": "大卫之星旗",
+      "aliases": [
+        "以色列",
+        "以色列国旗",
+        "Israel"
+      ],
+      "image": "assets/flags/flag-il.webp",
+      "width": 640,
+      "height": 466
+    },
+    {
+      "id": "flag-sa",
+      "category": "flags",
+      "title": "沙特阿拉伯",
+      "titleEn": "Saudi Arabia",
+      "subtitle": "绿底宝剑旗",
+      "aliases": [
+        "沙特阿拉伯",
+        "沙特",
+        "沙特国旗",
+        "Saudi Arabia"
+      ],
+      "image": "assets/flags/flag-sa.webp",
+      "width": 640,
+      "height": 427
+    },
+    {
+      "id": "flag-jm",
+      "category": "flags",
+      "title": "牙买加",
+      "titleEn": "Jamaica",
+      "subtitle": "黄叉黑绿旗",
+      "aliases": [
+        "牙买加",
+        "牙买加国旗",
+        "Jamaica"
+      ],
+      "image": "assets/flags/flag-jm.webp",
+      "width": 640,
+      "height": 320
+    },
+    {
+      "id": "flag-np",
+      "category": "flags",
+      "title": "尼泊尔",
+      "titleEn": "Nepal",
+      "subtitle": "双三角旗",
+      "aliases": [
+        "尼泊尔",
+        "尼泊尔国旗",
+        "Nepal"
+      ],
+      "image": "assets/flags/flag-np.webp",
+      "width": 525,
+      "height": 640
+    },
+    {
+      "id": "char-pikachu",
+      "category": "characters",
+      "title": "皮卡丘",
+      "titleEn": "Pikachu",
+      "subtitle": "宝可梦",
+      "aliases": [
+        "皮卡丘",
+        "比卡超",
+        "宝可梦",
+        "Pikachu"
+      ],
+      "image": "assets/characters/char-pikachu.webp",
+      "width": 316,
+      "height": 316
+    },
+    {
+      "id": "char-mario",
+      "category": "characters",
+      "title": "马里奥",
+      "titleEn": "Mario",
+      "subtitle": "超级马里奥",
+      "aliases": [
+        "马里奥",
+        "马力欧",
+        "超级玛丽",
+        "Mario"
+      ],
+      "image": "assets/characters/char-mario.webp",
+      "width": 275,
+      "height": 362
+    },
+    {
+      "id": "char-doraemon",
+      "category": "characters",
+      "title": "哆啦A梦",
+      "titleEn": "Doraemon",
+      "subtitle": "藤子·F·不二雄",
+      "aliases": [
+        "哆啦A梦",
+        "机器猫",
+        "小叮当",
+        "蓝胖子",
+        "Doraemon"
+      ],
+      "image": "assets/characters/char-doraemon.webp",
+      "width": 286,
+      "height": 348
+    },
+    {
+      "id": "char-spongebob",
+      "category": "characters",
+      "title": "海绵宝宝",
+      "titleEn": "SpongeBob",
+      "subtitle": "尼克动画",
+      "aliases": [
+        "海绵宝宝",
+        "SpongeBob"
+      ],
+      "image": "assets/characters/char-spongebob.webp",
+      "width": 495,
+      "height": 640
+    },
+    {
+      "id": "char-conan",
+      "category": "characters",
+      "title": "柯南",
+      "titleEn": "Conan Edogawa",
+      "subtitle": "名侦探柯南",
+      "aliases": [
+        "柯南",
+        "江户川柯南",
+        "名侦探柯南",
+        "Conan"
+      ],
+      "image": "assets/characters/char-conan.webp",
+      "width": 267,
+      "height": 373
+    },
+    {
+      "id": "char-luffy",
+      "category": "characters",
+      "title": "路飞",
+      "titleEn": "Monkey D. Luffy",
+      "subtitle": "海贼王",
+      "aliases": [
+        "路飞",
+        "蒙奇D路飞",
+        "海贼王",
+        "草帽小子",
+        "Luffy"
+      ],
+      "image": "assets/characters/char-luffy.webp",
+      "width": 220,
+      "height": 426
+    },
+    {
+      "id": "char-goku",
+      "category": "characters",
+      "title": "孙悟空",
+      "titleEn": "Son Goku",
+      "subtitle": "七龙珠",
+      "aliases": [
+        "孙悟空",
+        "悟空",
+        "卡卡罗特",
+        "七龙珠",
+        "龙珠",
+        "Goku"
+      ],
+      "image": "assets/characters/char-goku.webp",
+      "width": 257,
+      "height": 388
+    },
+    {
+      "id": "char-naruto",
+      "category": "characters",
+      "title": "鸣人",
+      "titleEn": "Naruto Uzumaki",
+      "subtitle": "火影忍者",
+      "aliases": [
+        "鸣人",
+        "漩涡鸣人",
+        "火影忍者",
+        "火影",
+        "Naruto"
+      ],
+      "image": "assets/characters/char-naruto.webp",
+      "width": 297,
+      "height": 337
+    },
+    {
+      "id": "char-mickey",
+      "category": "characters",
+      "title": "米老鼠",
+      "titleEn": "Mickey Mouse",
+      "subtitle": "迪士尼",
+      "aliases": [
+        "米老鼠",
+        "米奇",
+        "Mickey Mouse",
+        "Mickey"
+      ],
+      "image": "assets/characters/char-mickey.webp",
+      "width": 538,
+      "height": 640
+    },
+    {
+      "id": "char-donald",
+      "category": "characters",
+      "title": "唐老鸭",
+      "titleEn": "Donald Duck",
+      "subtitle": "迪士尼",
+      "aliases": [
+        "唐老鸭",
+        "Donald Duck"
+      ],
+      "image": "assets/characters/char-donald.webp",
+      "width": 270,
+      "height": 351
+    },
+    {
+      "id": "char-pooh",
+      "category": "characters",
+      "title": "小熊维尼",
+      "titleEn": "Winnie the Pooh",
+      "subtitle": "迪士尼",
+      "aliases": [
+        "小熊维尼",
+        "维尼熊",
+        "维尼",
+        "Winnie the Pooh"
+      ],
+      "image": "assets/characters/char-pooh.webp",
+      "width": 266,
+      "height": 373
+    },
+    {
+      "id": "char-hello-kitty",
+      "category": "characters",
+      "title": "凯蒂猫",
+      "titleEn": "Hello Kitty",
+      "subtitle": "三丽鸥",
+      "aliases": [
+        "凯蒂猫",
+        "Hello Kitty",
+        "吉蒂猫"
+      ],
+      "image": "assets/characters/char-hello-kitty.webp",
+      "width": 247,
+      "height": 312
+    },
+    {
+      "id": "char-minion",
+      "category": "characters",
+      "title": "小黄人",
+      "titleEn": "Minions",
+      "subtitle": "神偷奶爸",
+      "aliases": [
+        "小黄人",
+        "小小兵",
+        "Minion",
+        "Minions"
+      ],
+      "image": "assets/characters/char-minion.webp",
+      "width": 480,
+      "height": 640
+    },
+    {
+      "id": "char-elsa",
+      "category": "characters",
+      "title": "艾莎",
+      "titleEn": "Elsa",
+      "subtitle": "冰雪奇缘",
+      "aliases": [
+        "艾莎",
+        "爱莎",
+        "冰雪女王",
+        "冰雪奇缘",
+        "Elsa"
+      ],
+      "image": "assets/characters/char-elsa.webp",
+      "width": 224,
+      "height": 445
+    },
+    {
+      "id": "char-stitch",
+      "category": "characters",
+      "title": "史迪奇",
+      "titleEn": "Stitch",
+      "subtitle": "星际宝贝",
+      "aliases": [
+        "史迪奇",
+        "史迪仔",
+        "星际宝贝",
+        "Stitch"
+      ],
+      "image": "assets/characters/char-stitch.webp",
+      "width": 463,
+      "height": 640
+    },
+    {
+      "id": "char-buzz",
+      "category": "characters",
+      "title": "巴斯光年",
+      "titleEn": "Buzz Lightyear",
+      "subtitle": "玩具总动员",
+      "aliases": [
+        "巴斯光年",
+        "Buzz Lightyear"
+      ],
+      "image": "assets/characters/char-buzz.webp",
+      "width": 419,
+      "height": 640
+    },
+    {
+      "id": "char-woody",
+      "category": "characters",
+      "title": "胡迪",
+      "titleEn": "Sheriff Woody",
+      "subtitle": "玩具总动员",
+      "aliases": [
+        "胡迪",
+        "警长胡迪",
+        "Woody"
+      ],
+      "image": "assets/characters/char-woody.webp",
+      "width": 348,
+      "height": 640
+    },
+    {
+      "id": "char-spiderman",
+      "category": "characters",
+      "title": "蜘蛛侠",
+      "titleEn": "Spider-Man",
+      "subtitle": "漫威漫画",
+      "aliases": [
+        "蜘蛛侠",
+        "Spider-Man",
+        "Spiderman"
+      ],
+      "image": "assets/characters/char-spiderman.webp",
+      "width": 272,
+      "height": 362
+    },
+    {
+      "id": "char-ironman",
+      "category": "characters",
+      "title": "钢铁侠",
+      "titleEn": "Iron Man",
+      "subtitle": "漫威漫画",
+      "aliases": [
+        "钢铁侠",
+        "托尼斯塔克",
+        "Iron Man"
+      ],
+      "image": "assets/characters/char-ironman.webp",
+      "width": 258,
+      "height": 387
+    },
+    {
+      "id": "char-batman",
+      "category": "characters",
+      "title": "蝙蝠侠",
+      "titleEn": "Batman",
+      "subtitle": "DC 漫画",
+      "aliases": [
+        "蝙蝠侠",
+        "Batman"
+      ],
+      "image": "assets/characters/char-batman.webp",
+      "width": 245,
+      "height": 406
+    },
+    {
+      "id": "char-superman",
+      "category": "characters",
+      "title": "超人",
+      "titleEn": "Superman",
+      "subtitle": "DC 漫画",
+      "aliases": [
+        "超人",
+        "Superman"
+      ],
+      "image": "assets/characters/char-superman.webp",
+      "width": 254,
+      "height": 407
+    },
+    {
+      "id": "char-joker",
+      "category": "characters",
+      "title": "小丑",
+      "titleEn": "Joker",
+      "subtitle": "DC 漫画",
+      "aliases": [
+        "小丑",
+        "Joker"
+      ],
+      "image": "assets/characters/char-joker.webp",
+      "width": 256,
+      "height": 389
+    },
+    {
+      "id": "char-darth-vader",
+      "category": "characters",
+      "title": "黑武士",
+      "titleEn": "Darth Vader",
+      "subtitle": "星球大战",
+      "aliases": [
+        "黑武士",
+        "达斯维达",
+        "达斯维德",
+        "Darth Vader",
+        "Vader"
+      ],
+      "image": "assets/characters/char-darth-vader.webp",
+      "width": 316,
+      "height": 315
+    },
+    {
+      "id": "char-yoda",
+      "category": "characters",
+      "title": "尤达",
+      "titleEn": "Yoda",
+      "subtitle": "星球大战",
+      "aliases": [
+        "尤达",
+        "尤达大师",
+        "Yoda"
+      ],
+      "image": "assets/characters/char-yoda.webp",
+      "width": 250,
+      "height": 288
+    },
+    {
+      "id": "char-sonic",
+      "category": "characters",
+      "title": "索尼克",
+      "titleEn": "Sonic the Hedgehog",
+      "subtitle": "世嘉游戏",
+      "aliases": [
+        "索尼克",
+        "音速小子",
+        "Sonic"
+      ],
+      "image": "assets/characters/char-sonic.webp",
+      "width": 364,
+      "height": 274
+    },
+    {
+      "id": "char-pacman",
+      "category": "characters",
+      "title": "吃豆人",
+      "titleEn": "Pac-Man",
+      "subtitle": "南梦宫",
+      "aliases": [
+        "吃豆人",
+        "小精灵",
+        "Pac-Man",
+        "Pacman"
+      ],
+      "image": "assets/characters/char-pacman.webp",
+      "width": 640,
+      "height": 320
+    },
+    {
+      "id": "char-kirby",
+      "category": "characters",
+      "title": "星之卡比",
+      "titleEn": "Kirby",
+      "subtitle": "任天堂",
+      "aliases": [
+        "星之卡比",
+        "卡比",
+        "Kirby"
+      ],
+      "image": "assets/characters/char-kirby.webp",
+      "width": 336,
+      "height": 297
+    },
+    {
+      "id": "char-link",
+      "category": "characters",
+      "title": "林克",
+      "titleEn": "Link",
+      "subtitle": "塞尔达传说",
+      "aliases": [
+        "林克",
+        "塞尔达",
+        "塞尔达传说",
+        "Link"
+      ],
+      "image": "assets/characters/char-link.webp",
+      "width": 264,
+      "height": 377
+    },
+    {
+      "id": "char-miku",
+      "category": "characters",
+      "title": "初音未来",
+      "titleEn": "Hatsune Miku",
+      "subtitle": "Vocaloid",
+      "aliases": [
+        "初音未来",
+        "初音",
+        "Miku",
+        "Hatsune Miku"
+      ],
+      "image": "assets/characters/char-miku.webp",
+      "width": 640,
+      "height": 275
+    },
+    {
+      "id": "char-astro-boy",
+      "category": "characters",
+      "title": "铁臂阿童木",
+      "titleEn": "Astro Boy",
+      "subtitle": "手冢治虫",
+      "aliases": [
+        "铁臂阿童木",
+        "阿童木",
+        "原子小金刚",
+        "Astro Boy"
+      ],
+      "image": "assets/characters/char-astro-boy.webp",
+      "width": 289,
+      "height": 345
+    },
+    {
+      "id": "char-sailor-moon",
+      "category": "characters",
+      "title": "美少女战士",
+      "titleEn": "Sailor Moon",
+      "subtitle": "武内直子",
+      "aliases": [
+        "美少女战士",
+        "月野兔",
+        "水冰月",
+        "Sailor Moon"
+      ],
+      "image": "assets/characters/char-sailor-moon.webp",
+      "width": 220,
+      "height": 370
+    },
+    {
+      "id": "char-shinchan",
+      "category": "characters",
+      "title": "蜡笔小新",
+      "titleEn": "Crayon Shin-chan",
+      "subtitle": "臼井仪人",
+      "aliases": [
+        "蜡笔小新",
+        "野原新之助",
+        "小新",
+        "Shin-chan"
+      ],
+      "image": "assets/characters/char-shinchan.webp",
+      "width": 306,
+      "height": 342
+    },
+    {
+      "id": "char-snoopy",
+      "category": "characters",
+      "title": "史努比",
+      "titleEn": "Snoopy",
+      "subtitle": "花生漫画",
+      "aliases": [
+        "史努比",
+        "Snoopy"
+      ],
+      "image": "assets/characters/char-snoopy.webp",
+      "width": 294,
+      "height": 340
+    },
+    {
+      "id": "char-garfield",
+      "category": "characters",
+      "title": "加菲猫",
+      "titleEn": "Garfield",
+      "subtitle": "吉姆·戴维斯",
+      "aliases": [
+        "加菲猫",
+        "Garfield"
+      ],
+      "image": "assets/characters/char-garfield.webp",
+      "width": 640,
+      "height": 382
+    },
+    {
+      "id": "char-homer",
+      "category": "characters",
+      "title": "荷马·辛普森",
+      "titleEn": "Homer Simpson",
+      "subtitle": "辛普森一家",
+      "aliases": [
+        "辛普森",
+        "荷马辛普森",
+        "辛普森一家",
+        "Homer Simpson",
+        "Homer"
+      ],
+      "image": "assets/characters/char-homer.webp",
+      "width": 190,
+      "height": 390
+    },
+    {
+      "id": "char-shrek",
+      "category": "characters",
+      "title": "史莱克",
+      "titleEn": "Shrek",
+      "subtitle": "梦工厂",
+      "aliases": [
+        "史莱克",
+        "怪物史莱克",
+        "史瑞克",
+        "Shrek"
+      ],
+      "image": "assets/characters/char-shrek.webp",
+      "width": 255,
+      "height": 391
+    },
+    {
+      "id": "char-bugs-bunny",
+      "category": "characters",
+      "title": "兔八哥",
+      "titleEn": "Bugs Bunny",
+      "subtitle": "华纳兄弟",
+      "aliases": [
+        "兔八哥",
+        "宾尼兔",
+        "Bugs Bunny"
+      ],
+      "image": "assets/characters/char-bugs-bunny.webp",
+      "width": 400,
+      "height": 640
+    },
+    {
+      "id": "char-ultraman",
+      "category": "characters",
+      "title": "奥特曼",
+      "titleEn": "Ultraman",
+      "subtitle": "圆谷制作",
+      "aliases": [
+        "奥特曼",
+        "咸蛋超人",
+        "超人力霸王",
+        "Ultraman"
+      ],
+      "image": "assets/characters/char-ultraman.webp",
+      "width": 250,
+      "height": 417
+    },
+    {
+      "id": "char-godzilla",
+      "category": "characters",
+      "title": "哥斯拉",
+      "titleEn": "Godzilla",
+      "subtitle": "东宝怪兽",
+      "aliases": [
+        "哥斯拉",
+        "哥吉拉",
+        "Godzilla"
+      ],
+      "image": "assets/characters/char-godzilla.webp",
+      "width": 635,
+      "height": 640
+    },
+    {
+      "id": "char-tom-jerry",
+      "category": "characters",
+      "title": "猫和老鼠",
+      "titleEn": "Tom and Jerry",
+      "subtitle": "米高梅动画",
+      "aliases": [
+        "猫和老鼠",
+        "汤姆和杰瑞",
+        "汤姆猫",
+        "Tom and Jerry"
+      ],
+      "image": "assets/characters/char-tom-jerry.webp",
+      "width": 202,
+      "height": 322
+    },
+    {
+      "id": "einstein",
+      "category": "people",
+      "title": "爱因斯坦",
+      "titleEn": "Albert Einstein",
+      "subtitle": "物理学家",
+      "aliases": [
+        "爱因斯坦",
+        "阿尔伯特爱因斯坦",
+        "Einstein",
+        "Albert Einstein"
+      ],
+      "image": "assets/people/einstein.webp",
+      "width": 549,
+      "height": 680
+    },
+    {
+      "id": "marilyn-monroe",
+      "category": "people",
+      "title": "玛丽莲·梦露",
+      "titleEn": "Marilyn Monroe",
+      "subtitle": "演员",
+      "aliases": [
+        "玛丽莲梦露",
+        "梦露",
+        "Marilyn Monroe"
+      ],
+      "image": "assets/people/marilyn-monroe.webp",
+      "width": 463,
+      "height": 680
+    },
+    {
+      "id": "audrey-hepburn",
+      "category": "people",
+      "title": "奥黛丽·赫本",
+      "titleEn": "Audrey Hepburn",
+      "subtitle": "演员",
+      "aliases": [
+        "奥黛丽赫本",
+        "赫本",
+        "Audrey Hepburn"
+      ],
+      "image": "assets/people/audrey-hepburn.webp",
+      "width": 492,
+      "height": 680
+    },
+    {
+      "id": "steve-jobs",
+      "category": "people",
+      "title": "乔布斯",
+      "titleEn": "Steve Jobs",
+      "subtitle": "苹果联合创始人",
+      "aliases": [
+        "乔布斯",
+        "史蒂夫乔布斯",
+        "Steve Jobs"
+      ],
+      "image": "assets/people/steve-jobs.webp",
+      "width": 511,
+      "height": 680
+    },
+    {
+      "id": "bruce-lee",
+      "category": "people",
+      "title": "李小龙",
+      "titleEn": "Bruce Lee",
+      "subtitle": "武术家 · 演员",
+      "aliases": [
+        "李小龙",
+        "Bruce Lee"
+      ],
+      "image": "assets/people/bruce-lee.webp",
+      "width": 545,
+      "height": 680
+    },
+    {
+      "id": "michael-jordan",
+      "category": "people",
+      "title": "迈克尔·乔丹",
+      "titleEn": "Michael Jordan",
+      "subtitle": "篮球运动员",
+      "aliases": [
+        "乔丹",
+        "迈克尔乔丹",
+        "飞人乔丹",
+        "Michael Jordan",
+        "Jordan"
+      ],
+      "image": "assets/people/michael-jordan.webp",
+      "width": 398,
+      "height": 568
+    },
+    {
+      "id": "michael-jackson",
+      "category": "people",
+      "title": "迈克尔·杰克逊",
+      "titleEn": "Michael Jackson",
+      "subtitle": "流行音乐之王",
+      "aliases": [
+        "迈克尔杰克逊",
+        "杰克逊",
+        "MJ",
+        "Michael Jackson"
+      ],
+      "image": "assets/people/michael-jackson.webp",
+      "width": 512,
+      "height": 680
+    },
+    {
+      "id": "charlie-chaplin",
+      "category": "people",
+      "title": "卓别林",
+      "titleEn": "Charlie Chaplin",
+      "subtitle": "喜剧大师",
+      "aliases": [
+        "卓别林",
+        "查理卓别林",
+        "Charlie Chaplin",
+        "Chaplin"
+      ],
+      "image": "assets/people/charlie-chaplin.webp",
+      "width": 477,
+      "height": 680
+    },
+    {
+      "id": "elon-musk",
+      "category": "people",
+      "title": "马斯克",
+      "titleEn": "Elon Musk",
+      "subtitle": "企业家",
+      "aliases": [
+        "马斯克",
+        "埃隆马斯克",
+        "伊隆马斯克",
+        "Elon Musk",
+        "Musk"
+      ],
+      "image": "assets/people/elon-musk.webp",
+      "width": 510,
+      "height": 680
+    },
+    {
+      "id": "barack-obama",
+      "category": "people",
+      "title": "奥巴马",
+      "titleEn": "Barack Obama",
+      "subtitle": "美国第44任总统",
+      "aliases": [
+        "奥巴马",
+        "巴拉克奥巴马",
+        "Barack Obama",
+        "Obama"
+      ],
+      "image": "assets/people/barack-obama.webp",
+      "width": 544,
+      "height": 680
+    },
+    {
+      "id": "donald-trump",
+      "category": "people",
+      "title": "特朗普",
+      "titleEn": "Donald Trump",
+      "subtitle": "美国总统",
+      "aliases": [
+        "特朗普",
+        "川普",
+        "唐纳德特朗普",
+        "Donald Trump",
+        "Trump"
+      ],
+      "image": "assets/people/donald-trump.webp",
+      "width": 544,
+      "height": 680
+    },
+    {
+      "id": "queen-elizabeth",
+      "category": "people",
+      "title": "伊丽莎白二世",
+      "titleEn": "Queen Elizabeth II",
+      "subtitle": "英国女王",
+      "aliases": [
+        "伊丽莎白二世",
+        "英国女王",
+        "伊丽莎白女王",
+        "女王",
+        "Queen Elizabeth",
+        "Elizabeth II"
+      ],
+      "image": "assets/people/queen-elizabeth.webp",
+      "width": 510,
+      "height": 680
+    },
+    {
+      "id": "churchill",
+      "category": "people",
+      "title": "丘吉尔",
+      "titleEn": "Winston Churchill",
+      "subtitle": "英国首相",
+      "aliases": [
+        "丘吉尔",
+        "温斯顿丘吉尔",
+        "Winston Churchill",
+        "Churchill"
+      ],
+      "image": "assets/people/churchill.webp",
+      "width": 547,
+      "height": 680
+    },
+    {
+      "id": "lincoln",
+      "category": "people",
+      "title": "林肯",
+      "titleEn": "Abraham Lincoln",
+      "subtitle": "美国第16任总统",
+      "aliases": [
+        "林肯",
+        "亚伯拉罕林肯",
+        "Abraham Lincoln",
+        "Lincoln"
+      ],
+      "image": "assets/people/lincoln.webp",
+      "width": 528,
+      "height": 680
+    },
+    {
+      "id": "gandhi",
+      "category": "people",
+      "title": "甘地",
+      "titleEn": "Mahatma Gandhi",
+      "subtitle": "印度圣雄",
+      "aliases": [
+        "甘地",
+        "圣雄甘地",
+        "Mahatma Gandhi",
+        "Gandhi"
+      ],
+      "image": "assets/people/gandhi.webp",
+      "width": 545,
+      "height": 680
+    },
+    {
+      "id": "che-guevara",
+      "category": "people",
+      "title": "切·格瓦拉",
+      "titleEn": "Che Guevara",
+      "subtitle": "革命家",
+      "aliases": [
+        "切格瓦拉",
+        "格瓦拉",
+        "Che Guevara"
+      ],
+      "image": "assets/people/che-guevara.webp",
+      "width": 587,
+      "height": 680
+    },
+    {
+      "id": "mandela",
+      "category": "people",
+      "title": "曼德拉",
+      "titleEn": "Nelson Mandela",
+      "subtitle": "南非总统",
+      "aliases": [
+        "曼德拉",
+        "纳尔逊曼德拉",
+        "Nelson Mandela",
+        "Mandela"
+      ],
+      "image": "assets/people/mandela.webp",
+      "width": 526,
+      "height": 680
+    },
+    {
+      "id": "marie-curie",
+      "category": "people",
+      "title": "居里夫人",
+      "titleEn": "Marie Curie",
+      "subtitle": "物理学家 · 化学家",
+      "aliases": [
+        "居里夫人",
+        "玛丽居里",
+        "Marie Curie",
+        "Curie"
+      ],
+      "image": "assets/people/marie-curie.webp",
+      "width": 500,
+      "height": 680
+    },
+    {
+      "id": "newton",
+      "category": "people",
+      "title": "牛顿",
+      "titleEn": "Isaac Newton",
+      "subtitle": "物理学家 · 数学家",
+      "aliases": [
+        "牛顿",
+        "艾萨克牛顿",
+        "Isaac Newton",
+        "Newton"
+      ],
+      "image": "assets/people/newton.webp",
+      "width": 565,
+      "height": 680
+    },
+    {
+      "id": "darwin",
+      "category": "people",
+      "title": "达尔文",
+      "titleEn": "Charles Darwin",
+      "subtitle": "生物学家",
+      "aliases": [
+        "达尔文",
+        "查尔斯达尔文",
+        "Charles Darwin",
+        "Darwin"
+      ],
+      "image": "assets/people/darwin.webp",
+      "width": 517,
+      "height": 680
+    },
+    {
+      "id": "hawking",
+      "category": "people",
+      "title": "霍金",
+      "titleEn": "Stephen Hawking",
+      "subtitle": "理论物理学家",
+      "aliases": [
+        "霍金",
+        "史蒂芬霍金",
+        "斯蒂芬霍金",
+        "Stephen Hawking",
+        "Hawking"
+      ],
+      "image": "assets/people/hawking.webp",
+      "width": 250,
+      "height": 359
+    },
+    {
+      "id": "tesla",
+      "category": "people",
+      "title": "特斯拉",
+      "titleEn": "Nikola Tesla",
+      "subtitle": "发明家 · 电气工程师",
+      "aliases": [
+        "特斯拉",
+        "尼古拉特斯拉",
+        "Nikola Tesla",
+        "Tesla"
+      ],
+      "image": "assets/people/tesla.webp",
+      "width": 507,
+      "height": 680
+    },
+    {
+      "id": "beethoven",
+      "category": "people",
+      "title": "贝多芬",
+      "titleEn": "Ludwig van Beethoven",
+      "subtitle": "作曲家",
+      "aliases": [
+        "贝多芬",
+        "Beethoven",
+        "Ludwig van Beethoven"
+      ],
+      "image": "assets/people/beethoven.webp",
+      "width": 546,
+      "height": 680
+    },
+    {
+      "id": "mozart",
+      "category": "people",
+      "title": "莫扎特",
+      "titleEn": "Wolfgang Amadeus Mozart",
+      "subtitle": "作曲家",
+      "aliases": [
+        "莫扎特",
+        "Mozart"
+      ],
+      "image": "assets/people/mozart.webp",
+      "width": 510,
+      "height": 680
+    },
+    {
+      "id": "shakespeare",
+      "category": "people",
+      "title": "莎士比亚",
+      "titleEn": "William Shakespeare",
+      "subtitle": "剧作家 · 诗人",
+      "aliases": [
+        "莎士比亚",
+        "威廉莎士比亚",
+        "Shakespeare",
+        "William Shakespeare"
+      ],
+      "image": "assets/people/shakespeare.webp",
+      "width": 533,
+      "height": 680
+    },
+    {
+      "id": "frida-kahlo",
+      "category": "people",
+      "title": "弗里达·卡罗",
+      "titleEn": "Frida Kahlo",
+      "subtitle": "画家",
+      "aliases": [
+        "弗里达",
+        "弗里达卡罗",
+        "芙烈达",
+        "Frida Kahlo",
+        "Frida"
+      ],
+      "image": "assets/people/frida-kahlo.webp",
+      "width": 453,
+      "height": 680
+    },
+    {
+      "id": "salvador-dali",
+      "category": "people",
+      "title": "达利",
+      "titleEn": "Salvador Dalí",
+      "subtitle": "超现实主义画家",
+      "aliases": [
+        "达利",
+        "萨尔瓦多达利",
+        "Salvador Dali",
+        "Dali"
+      ],
+      "image": "assets/people/salvador-dali.webp",
+      "width": 529,
+      "height": 680
+    },
+    {
+      "id": "picasso",
+      "category": "people",
+      "title": "毕加索",
+      "titleEn": "Pablo Picasso",
+      "subtitle": "画家",
+      "aliases": [
+        "毕加索",
+        "巴勃罗毕加索",
+        "Pablo Picasso",
+        "Picasso"
+      ],
+      "image": "assets/people/picasso.webp",
+      "width": 199,
+      "height": 247
+    },
+    {
+      "id": "miyazaki",
+      "category": "people",
+      "title": "宫崎骏",
+      "titleEn": "Hayao Miyazaki",
+      "subtitle": "动画导演",
+      "aliases": [
+        "宫崎骏",
+        "Hayao Miyazaki",
+        "Miyazaki"
+      ],
+      "image": "assets/people/miyazaki.webp",
+      "width": 342,
+      "height": 519
+    },
+    {
+      "id": "taylor-swift",
+      "category": "people",
+      "title": "泰勒·斯威夫特",
+      "titleEn": "Taylor Swift",
+      "subtitle": "歌手",
+      "aliases": [
+        "泰勒斯威夫特",
+        "霉霉",
+        "泰勒",
+        "Taylor Swift"
+      ],
+      "image": "assets/people/taylor-swift.webp",
+      "width": 478,
+      "height": 680
+    },
+    {
+      "id": "elvis-presley",
+      "category": "people",
+      "title": "猫王",
+      "titleEn": "Elvis Presley",
+      "subtitle": "摇滚乐之王",
+      "aliases": [
+        "猫王",
+        "埃尔维斯普雷斯利",
+        "普雷斯利",
+        "Elvis Presley",
+        "Elvis"
+      ],
+      "image": "assets/people/elvis-presley.webp",
+      "width": 527,
+      "height": 680
+    },
+    {
+      "id": "freddie-mercury",
+      "category": "people",
+      "title": "弗雷迪·默丘里",
+      "titleEn": "Freddie Mercury",
+      "subtitle": "皇后乐队主唱",
+      "aliases": [
+        "弗雷迪默丘里",
+        "皇后乐队",
+        "佛莱迪",
+        "牙叔",
+        "Freddie Mercury",
+        "Queen"
+      ],
+      "image": "assets/people/freddie-mercury.webp",
+      "width": 458,
+      "height": 680
+    },
+    {
+      "id": "bob-marley",
+      "category": "people",
+      "title": "鲍勃·马利",
+      "titleEn": "Bob Marley",
+      "subtitle": "雷鬼音乐大师",
+      "aliases": [
+        "鲍勃马利",
+        "马利",
+        "Bob Marley"
+      ],
+      "image": "assets/people/bob-marley.webp",
+      "width": 510,
+      "height": 680
+    },
+    {
+      "id": "messi",
+      "category": "people",
+      "title": "梅西",
+      "titleEn": "Lionel Messi",
+      "subtitle": "足球运动员",
+      "aliases": [
+        "梅西",
+        "里奥梅西",
+        "莱昂内尔梅西",
+        "Lionel Messi",
+        "Messi"
+      ],
+      "image": "assets/people/messi.webp",
+      "width": 453,
+      "height": 680
+    },
+    {
+      "id": "cristiano-ronaldo",
+      "category": "people",
+      "title": "C罗",
+      "titleEn": "Cristiano Ronaldo",
+      "subtitle": "足球运动员",
+      "aliases": [
+        "C罗",
+        "西罗",
+        "罗纳尔多",
+        "克里斯蒂亚诺罗纳尔多",
+        "Cristiano Ronaldo",
+        "Ronaldo",
+        "CR7"
+      ],
+      "image": "assets/people/cristiano-ronaldo.webp",
+      "width": 454,
+      "height": 680
+    },
+    {
+      "id": "kobe-bryant",
+      "category": "people",
+      "title": "科比",
+      "titleEn": "Kobe Bryant",
+      "subtitle": "篮球运动员",
+      "aliases": [
+        "科比",
+        "科比布莱恩特",
+        "黑曼巴",
+        "Kobe Bryant",
+        "Kobe"
+      ],
+      "image": "assets/people/kobe-bryant.webp",
+      "width": 680,
+      "height": 648
+    },
+    {
+      "id": "yao-ming",
+      "category": "people",
+      "title": "姚明",
+      "titleEn": "Yao Ming",
+      "subtitle": "篮球运动员",
+      "aliases": [
+        "姚明",
+        "Yao Ming"
+      ],
+      "image": "assets/people/yao-ming.webp",
+      "width": 510,
+      "height": 680
+    },
+    {
+      "id": "jackie-chan",
+      "category": "people",
+      "title": "成龙",
+      "titleEn": "Jackie Chan",
+      "subtitle": "演员 · 导演",
+      "aliases": [
+        "成龙",
+        "Jackie Chan"
+      ],
+      "image": "assets/people/jackie-chan.webp",
+      "width": 510,
+      "height": 680
+    },
+    {
+      "id": "jay-chou",
+      "category": "people",
+      "title": "周杰伦",
+      "titleEn": "Jay Chou",
+      "subtitle": "音乐人 · 歌手",
+      "aliases": [
+        "周杰伦",
+        "周董",
+        "杰伦",
+        "Jay Chou"
+      ],
+      "image": "assets/people/jay-chou.webp",
+      "width": 555,
+      "height": 680
+    },
+    {
+      "id": "lu-xun",
+      "category": "people",
+      "title": "鲁迅",
+      "titleEn": "Lu Xun",
+      "subtitle": "文学家 · 思想家",
+      "aliases": [
+        "鲁迅",
+        "周树人",
+        "Lu Xun"
+      ],
+      "image": "assets/people/lu-xun.webp",
+      "width": 510,
+      "height": 680
+    },
+    {
+      "id": "godfather",
+      "category": "movies",
+      "title": "教父",
+      "titleEn": "The Godfather",
+      "subtitle": "弗朗西斯·福特·科波拉 · 1972",
+      "aliases": [
+        "教父",
+        "The Godfather",
+        "Godfather"
+      ],
+      "image": "assets/movies/godfather.webp",
+      "width": 220,
+      "height": 330
+    },
+    {
+      "id": "shawshank",
+      "category": "movies",
+      "title": "肖申克的救赎",
+      "titleEn": "The Shawshank Redemption",
+      "subtitle": "弗兰克·德拉邦特 · 1994",
+      "aliases": [
+        "肖申克的救赎",
+        "刺激1995",
+        "月黑高飞",
+        "Shawshank Redemption",
+        "The Shawshank Redemption"
+      ],
+      "image": "assets/movies/shawshank.webp",
+      "width": 248,
+      "height": 372
+    },
+    {
+      "id": "titanic",
+      "category": "movies",
+      "title": "泰坦尼克号",
+      "titleEn": "Titanic",
+      "subtitle": "詹姆斯·卡梅隆 · 1997",
+      "aliases": [
+        "泰坦尼克号",
+        "铁达尼号",
+        "Titanic"
+      ],
+      "image": "assets/movies/titanic.webp",
+      "width": 259,
+      "height": 386
+    },
+    {
+      "id": "inception",
+      "category": "movies",
+      "title": "盗梦空间",
+      "titleEn": "Inception",
+      "subtitle": "克里斯托弗·诺兰 · 2010",
+      "aliases": [
+        "盗梦空间",
+        "全面启动",
+        "潜行凶间",
+        "Inception"
+      ],
+      "image": "assets/movies/inception.webp",
+      "width": 220,
+      "height": 326
+    },
+    {
+      "id": "interstellar",
+      "category": "movies",
+      "title": "星际穿越",
+      "titleEn": "Interstellar",
+      "subtitle": "克里斯托弗·诺兰 · 2014",
+      "aliases": [
+        "星际穿越",
+        "星际效应",
+        "星际启示录",
+        "Interstellar"
+      ],
+      "image": "assets/movies/interstellar.webp",
+      "width": 220,
+      "height": 326
+    },
+    {
+      "id": "the-matrix",
+      "category": "movies",
+      "title": "黑客帝国",
+      "titleEn": "The Matrix",
+      "subtitle": "沃卓斯基姐妹 · 1999",
+      "aliases": [
+        "黑客帝国",
+        "骇客任务",
+        "廿二世纪杀人网络",
+        "The Matrix",
+        "Matrix"
+      ],
+      "image": "assets/movies/the-matrix.webp",
+      "width": 260,
+      "height": 376
+    },
+    {
+      "id": "jurassic-park",
+      "category": "movies",
+      "title": "侏罗纪公园",
+      "titleEn": "Jurassic Park",
+      "subtitle": "史蒂文·斯皮尔伯格 · 1993",
+      "aliases": [
+        "侏罗纪公园",
+        "侏罗纪世界",
+        "Jurassic Park"
+      ],
+      "image": "assets/movies/jurassic-park.webp",
+      "width": 220,
+      "height": 328
+    },
+    {
+      "id": "pulp-fiction",
+      "category": "movies",
+      "title": "低俗小说",
+      "titleEn": "Pulp Fiction",
+      "subtitle": "昆汀·塔伦蒂诺 · 1994",
+      "aliases": [
+        "低俗小说",
+        "黑色追缉令",
+        "危险人物",
+        "Pulp Fiction"
+      ],
+      "image": "assets/movies/pulp-fiction.webp",
+      "width": 261,
+      "height": 385
+    },
+    {
+      "id": "forrest-gump",
+      "category": "movies",
+      "title": "阿甘正传",
+      "titleEn": "Forrest Gump",
+      "subtitle": "罗伯特·泽米吉斯 · 1994",
+      "aliases": [
+        "阿甘正传",
+        "阿甘",
+        "Forrest Gump"
+      ],
+      "image": "assets/movies/forrest-gump.webp",
+      "width": 248,
+      "height": 359
+    },
+    {
+      "id": "dark-knight",
+      "category": "movies",
+      "title": "蝙蝠侠：黑暗骑士",
+      "titleEn": "The Dark Knight",
+      "subtitle": "克里斯托弗·诺兰 · 2008",
+      "aliases": [
+        "黑暗骑士",
+        "蝙蝠侠黑暗骑士",
+        "蝙蝠侠",
+        "小丑",
+        "The Dark Knight",
+        "Dark Knight",
+        "Batman"
+      ],
+      "image": "assets/movies/dark-knight.webp",
+      "width": 259,
+      "height": 383
+    },
+    {
+      "id": "spirited-away",
+      "category": "movies",
+      "title": "千与千寻",
+      "titleEn": "Spirited Away",
+      "subtitle": "宫崎骏 · 2001",
+      "aliases": [
+        "千与千寻",
+        "神隐少女",
+        "千寻",
+        "Spirited Away"
+      ],
+      "image": "assets/movies/spirited-away.webp",
+      "width": 265,
+      "height": 376
+    },
+    {
+      "id": "totoro",
+      "category": "movies",
+      "title": "龙猫",
+      "titleEn": "My Neighbor Totoro",
+      "subtitle": "宫崎骏 · 1988",
+      "aliases": [
+        "龙猫",
+        "邻家的豆豆龙",
+        "豆豆龙",
+        "Totoro",
+        "My Neighbor Totoro"
+      ],
+      "image": "assets/movies/totoro.webp",
+      "width": 268,
+      "height": 371
+    },
+    {
+      "id": "parasite",
+      "category": "movies",
+      "title": "寄生虫",
+      "titleEn": "Parasite",
+      "subtitle": "奉俊昊 · 2019",
+      "aliases": [
+        "寄生虫",
+        "寄生上流",
+        "Parasite"
+      ],
+      "image": "assets/movies/parasite.webp",
+      "width": 265,
+      "height": 378
+    },
+    {
+      "id": "lotr-fellowship",
+      "category": "movies",
+      "title": "指环王",
+      "titleEn": "The Lord of the Rings",
+      "subtitle": "彼得·杰克逊 · 2001",
+      "aliases": [
+        "指环王",
+        "魔戒",
+        "护戒使者",
+        "Lord of the Rings",
+        "LOTR"
+      ],
+      "image": "assets/movies/lotr-fellowship.webp",
+      "width": 218,
+      "height": 326
+    },
+    {
+      "id": "harry-potter",
+      "category": "movies",
+      "title": "哈利·波特",
+      "titleEn": "Harry Potter",
+      "subtitle": "克里斯·哥伦布 · 2001",
+      "aliases": [
+        "哈利波特",
+        "哈利·波特",
+        "魔法石",
+        "Harry Potter"
+      ],
+      "image": "assets/movies/harry-potter.webp",
+      "width": 365,
+      "height": 273
+    },
+    {
+      "id": "star-wars",
+      "category": "movies",
+      "title": "星球大战",
+      "titleEn": "Star Wars",
+      "subtitle": "乔治·卢卡斯 · 1977",
+      "aliases": [
+        "星球大战",
+        "星战",
+        "Star Wars"
+      ],
+      "image": "assets/movies/star-wars.webp",
+      "width": 252,
+      "height": 385
+    },
+    {
+      "id": "jaws",
+      "category": "movies",
+      "title": "大白鲨",
+      "titleEn": "Jaws",
+      "subtitle": "史蒂文·斯皮尔伯格 · 1975",
+      "aliases": [
+        "大白鲨",
+        "Jaws"
+      ],
+      "image": "assets/movies/jaws.webp",
+      "width": 452,
+      "height": 680
+    },
+    {
+      "id": "et",
+      "category": "movies",
+      "title": "E.T.外星人",
+      "titleEn": "E.T. the Extra-Terrestrial",
+      "subtitle": "史蒂文·斯皮尔伯格 · 1982",
+      "aliases": [
+        "外星人",
+        "ET外星人",
+        "E.T.",
+        "ET",
+        "Extra-Terrestrial"
+      ],
+      "image": "assets/movies/et.webp",
+      "width": 253,
+      "height": 394
+    },
+    {
+      "id": "back-to-the-future",
+      "category": "movies",
+      "title": "回到未来",
+      "titleEn": "Back to the Future",
+      "subtitle": "罗伯特·泽米吉斯 · 1985",
+      "aliases": [
+        "回到未来",
+        "Back to the Future"
+      ],
+      "image": "assets/movies/back-to-the-future.webp",
+      "width": 251,
+      "height": 397
+    },
+    {
+      "id": "avatar",
+      "category": "movies",
+      "title": "阿凡达",
+      "titleEn": "Avatar",
+      "subtitle": "詹姆斯·卡梅隆 · 2009",
+      "aliases": [
+        "阿凡达",
+        "Avatar"
+      ],
+      "image": "assets/movies/avatar.webp",
+      "width": 250,
+      "height": 370
+    },
+    {
+      "id": "la-la-land",
+      "category": "movies",
+      "title": "爱乐之城",
+      "titleEn": "La La Land",
+      "subtitle": "达米恩·查泽雷 · 2016",
+      "aliases": [
+        "爱乐之城",
+        "乐来越爱你",
+        "星声梦里人",
+        "La La Land"
+      ],
+      "image": "assets/movies/la-la-land.webp",
+      "width": 260,
+      "height": 385
+    },
+    {
+      "id": "truman-show",
+      "category": "movies",
+      "title": "楚门的世界",
+      "titleEn": "The Truman Show",
+      "subtitle": "彼得·威尔 · 1998",
+      "aliases": [
+        "楚门的世界",
+        "真人秀",
+        "Truman Show",
+        "The Truman Show"
+      ],
+      "image": "assets/movies/truman-show.webp",
+      "width": 220,
+      "height": 327
+    },
+    {
+      "id": "fight-club",
+      "category": "movies",
+      "title": "搏击俱乐部",
+      "titleEn": "Fight Club",
+      "subtitle": "大卫·芬奇 · 1999",
+      "aliases": [
+        "搏击俱乐部",
+        "斗阵俱乐部",
+        "搏击会",
+        "Fight Club"
+      ],
+      "image": "assets/movies/fight-club.webp",
+      "width": 260,
+      "height": 384
+    },
+    {
+      "id": "silence-of-the-lambs",
+      "category": "movies",
+      "title": "沉默的羔羊",
+      "titleEn": "The Silence of the Lambs",
+      "subtitle": "乔纳森·戴米 · 1991",
+      "aliases": [
+        "沉默的羔羊",
+        "Silence of the Lambs",
+        "The Silence of the Lambs"
+      ],
+      "image": "assets/movies/silence-of-the-lambs.webp",
+      "width": 220,
+      "height": 326
+    },
+    {
+      "id": "leon",
+      "category": "movies",
+      "title": "这个杀手不太冷",
+      "titleEn": "Léon: The Professional",
+      "subtitle": "吕克·贝松 · 1994",
+      "aliases": [
+        "这个杀手不太冷",
+        "杀手莱昂",
+        "终极追杀令",
+        "莱昂",
+        "Leon",
+        "The Professional"
+      ],
+      "image": "assets/movies/leon.webp",
+      "width": 248,
+      "height": 341
+    },
+    {
+      "id": "farewell-concubine",
+      "category": "movies",
+      "title": "霸王别姬",
+      "titleEn": "Farewell My Concubine",
+      "subtitle": "陈凯歌 · 1993",
+      "aliases": [
+        "霸王别姬",
+        "Farewell My Concubine"
+      ],
+      "image": "assets/movies/farewell-concubine.webp",
+      "width": 250,
+      "height": 376
+    },
+    {
+      "id": "in-the-mood-for-love",
+      "category": "movies",
+      "title": "花样年华",
+      "titleEn": "In the Mood for Love",
+      "subtitle": "王家卫 · 2000",
+      "aliases": [
+        "花样年华",
+        "In the Mood for Love"
+      ],
+      "image": "assets/movies/in-the-mood-for-love.webp",
+      "width": 265,
+      "height": 376
+    },
+    {
+      "id": "crouching-tiger",
+      "category": "movies",
+      "title": "卧虎藏龙",
+      "titleEn": "Crouching Tiger, Hidden Dragon",
+      "subtitle": "李安 · 2000",
+      "aliases": [
+        "卧虎藏龙",
+        "Crouching Tiger Hidden Dragon",
+        "Crouching Tiger"
+      ],
+      "image": "assets/movies/crouching-tiger.webp",
+      "width": 260,
+      "height": 385
+    },
+    {
+      "id": "wall-e",
+      "category": "movies",
+      "title": "机器人总动员",
+      "titleEn": "WALL-E",
+      "subtitle": "安德鲁·斯坦顿 · 2008",
+      "aliases": [
+        "机器人总动员",
+        "瓦力",
+        "太空奇兵威E",
+        "WALL-E",
+        "Walle"
+      ],
+      "image": "assets/movies/wall-e.webp",
+      "width": 260,
+      "height": 385
+    },
+    {
+      "id": "toy-story",
+      "category": "movies",
+      "title": "玩具总动员",
+      "titleEn": "Toy Story",
+      "subtitle": "约翰·拉塞特 · 1995",
+      "aliases": [
+        "玩具总动员",
+        "反斗奇兵",
+        "Toy Story"
+      ],
+      "image": "assets/movies/toy-story.webp",
+      "width": 250,
+      "height": 373
+    },
+    {
+      "id": "lion-king",
+      "category": "movies",
+      "title": "狮子王",
+      "titleEn": "The Lion King",
+      "subtitle": "罗杰·阿勒斯 · 1994",
+      "aliases": [
+        "狮子王",
+        "The Lion King",
+        "Lion King"
+      ],
+      "image": "assets/movies/lion-king.webp",
+      "width": 248,
+      "height": 368
+    },
+    {
+      "id": "dune",
+      "category": "movies",
+      "title": "沙丘",
+      "titleEn": "Dune",
+      "subtitle": "丹尼斯·维伦纽瓦 · 2021",
+      "aliases": [
+        "沙丘",
+        "Dune"
+      ],
+      "image": "assets/movies/dune.webp",
+      "width": 259,
+      "height": 384
+    },
+    {
+      "id": "oppenheimer",
+      "category": "movies",
+      "title": "奥本海默",
+      "titleEn": "Oppenheimer",
+      "subtitle": "克里斯托弗·诺兰 · 2023",
+      "aliases": [
+        "奥本海默",
+        "Oppenheimer"
+      ],
+      "image": "assets/movies/oppenheimer.webp",
+      "width": 259,
+      "height": 384
+    },
+    {
+      "id": "grand-budapest",
+      "category": "movies",
+      "title": "布达佩斯大饭店",
+      "titleEn": "The Grand Budapest Hotel",
+      "subtitle": "韦斯·安德森 · 2014",
+      "aliases": [
+        "布达佩斯大饭店",
+        "布达佩斯大酒店",
+        "Grand Budapest Hotel"
+      ],
+      "image": "assets/movies/grand-budapest.webp",
+      "width": 220,
+      "height": 344
+    },
+    {
+      "id": "blade-runner",
+      "category": "movies",
+      "title": "银翼杀手",
+      "titleEn": "Blade Runner",
+      "subtitle": "雷德利·斯科特 · 1982",
+      "aliases": [
+        "银翼杀手",
+        "Blade Runner"
+      ],
+      "image": "assets/movies/blade-runner.webp",
+      "width": 251,
+      "height": 380
+    },
+    {
+      "id": "space-odyssey",
+      "category": "movies",
+      "title": "2001太空漫游",
+      "titleEn": "2001: A Space Odyssey",
+      "subtitle": "斯坦利·库布里克 · 1968",
+      "aliases": [
+        "2001太空漫游",
+        "太空漫游",
+        "2001",
+        "Space Odyssey"
+      ],
+      "image": "assets/movies/space-odyssey.webp",
+      "width": 261,
+      "height": 390
+    },
+    {
+      "id": "shining",
+      "category": "movies",
+      "title": "闪灵",
+      "titleEn": "The Shining",
+      "subtitle": "斯坦利·库布里克 · 1980",
+      "aliases": [
+        "闪灵",
+        "鬼店",
+        "The Shining",
+        "Shining"
+      ],
+      "image": "assets/movies/shining.webp",
+      "width": 263,
+      "height": 379
+    },
+    {
+      "id": "eeaao",
+      "category": "movies",
+      "title": "瞬息全宇宙",
+      "titleEn": "Everything Everywhere All at Once",
+      "subtitle": "关家永 / 丹尼尔·施纳特 · 2022",
+      "aliases": [
+        "瞬息全宇宙",
+        "妈的多重宇宙",
+        "奇异女侠玩救宇宙",
+        "Everything Everywhere All at Once"
+      ],
+      "image": "assets/movies/eeaao.webp",
+      "width": 250,
+      "height": 370
+    },
+    {
+      "id": "roman-holiday",
+      "category": "movies",
+      "title": "罗马假日",
+      "titleEn": "Roman Holiday",
+      "subtitle": "威廉·惠勒 · 1953",
+      "aliases": [
+        "罗马假日",
+        "Roman Holiday"
+      ],
+      "image": "assets/movies/roman-holiday.webp",
+      "width": 476,
+      "height": 720
+    },
+    {
+      "id": "casablanca",
+      "category": "movies",
+      "title": "卡萨布兰卡",
+      "titleEn": "Casablanca",
+      "subtitle": "迈克尔·柯蒂兹 · 1942",
+      "aliases": [
+        "卡萨布兰卡",
+        "北非谍影",
+        "Casablanca"
+      ],
+      "image": "assets/movies/casablanca.webp",
+      "width": 486,
+      "height": 720
+    },
+    {
+      "id": "mona-lisa",
+      "category": "art",
+      "title": "蒙娜丽莎",
+      "titleEn": "Mona Lisa",
+      "subtitle": "列奥纳多·达·芬奇 · 约1503",
+      "aliases": [
+        "蒙娜丽莎",
+        "蒙娜丽莎的微笑",
+        "蒙纳丽莎",
+        "Mona Lisa",
+        "La Gioconda"
+      ],
+      "image": "assets/art/mona-lisa.webp",
+      "width": 483,
+      "height": 720
+    },
+    {
+      "id": "starry-night",
+      "category": "art",
+      "title": "星月夜",
+      "titleEn": "The Starry Night",
+      "subtitle": "文森特·梵高 · 1889",
+      "aliases": [
+        "星月夜",
+        "星空",
+        "星夜",
+        "梵高星空",
+        "Starry Night",
+        "The Starry Night"
+      ],
+      "image": "assets/art/starry-night.webp",
+      "width": 720,
+      "height": 574
+    },
+    {
+      "id": "great-wave",
+      "category": "art",
+      "title": "神奈川冲浪里",
+      "titleEn": "The Great Wave off Kanagawa",
+      "subtitle": "葛饰北斋 · 约1831",
+      "aliases": [
+        "神奈川冲浪里",
+        "神奈川",
+        "冲浪里",
+        "巨浪",
+        "大浪",
+        "海浪",
+        "Great Wave",
+        "Kanagawa"
+      ],
+      "image": "assets/art/great-wave.webp",
+      "width": 720,
+      "height": 484
+    },
+    {
+      "id": "the-scream",
+      "category": "art",
+      "title": "呐喊",
+      "titleEn": "The Scream",
+      "subtitle": "爱德华·蒙克 · 1893",
+      "aliases": [
+        "呐喊",
+        "尖叫",
+        "蒙克呐喊",
+        "The Scream",
+        "Scream"
+      ],
+      "image": "assets/art/the-scream.webp",
+      "width": 580,
+      "height": 720
+    },
+    {
+      "id": "pearl-earring",
+      "category": "art",
+      "title": "戴珍珠耳环的少女",
+      "titleEn": "Girl with a Pearl Earring",
+      "subtitle": "约翰内斯·维米尔 · 约1665",
+      "aliases": [
+        "戴珍珠耳环的少女",
+        "珍珠耳环少女",
+        "珍珠耳环",
+        "戴珍珠耳环",
+        "Girl with a Pearl Earring",
+        "Pearl Earring"
+      ],
+      "image": "assets/art/pearl-earring.webp",
+      "width": 608,
+      "height": 720
+    },
+    {
+      "id": "last-supper",
+      "category": "art",
+      "title": "最后的晚餐",
+      "titleEn": "The Last Supper",
+      "subtitle": "列奥纳多·达·芬奇 · 约1498",
+      "aliases": [
+        "最后的晚餐",
+        "最后晚餐",
+        "The Last Supper",
+        "Last Supper"
+      ],
+      "image": "assets/art/last-supper.webp",
+      "width": 720,
+      "height": 375
+    },
+    {
+      "id": "sunflowers",
+      "category": "art",
+      "title": "向日葵",
+      "titleEn": "Sunflowers",
+      "subtitle": "文森特·梵高 · 1888",
+      "aliases": [
+        "向日葵",
+        "梵高向日葵",
+        "花瓶里的向日葵",
+        "Sunflowers"
+      ],
+      "image": "assets/art/sunflowers.webp",
+      "width": 571,
+      "height": 720
+    },
+    {
+      "id": "birth-of-venus",
+      "category": "art",
+      "title": "维纳斯的诞生",
+      "titleEn": "The Birth of Venus",
+      "subtitle": "桑德罗·波提切利 · 约1485",
+      "aliases": [
+        "维纳斯的诞生",
+        "维纳斯诞生",
+        "维纳斯",
+        "Birth of Venus",
+        "The Birth of Venus"
+      ],
+      "image": "assets/art/birth-of-venus.webp",
+      "width": 720,
+      "height": 452
+    },
+    {
+      "id": "liberty-leading",
+      "category": "art",
+      "title": "自由引导人民",
+      "titleEn": "Liberty Leading the People",
+      "subtitle": "欧仁·德拉克罗瓦 · 1830",
+      "aliases": [
+        "自由引导人民",
+        "自由女神引导人民",
+        "Liberty Leading the People"
+      ],
+      "image": "assets/art/liberty-leading.webp",
+      "width": 720,
+      "height": 576
+    },
+    {
+      "id": "american-gothic",
+      "category": "art",
+      "title": "美国哥特式",
+      "titleEn": "American Gothic",
+      "subtitle": "格兰特·伍德 · 1930",
+      "aliases": [
+        "美国哥特式",
+        "哥特式",
+        "美国哥特",
+        "American Gothic"
+      ],
+      "image": "assets/art/american-gothic.webp",
+      "width": 596,
+      "height": 720
+    },
+    {
+      "id": "the-kiss",
+      "category": "art",
+      "title": "吻",
+      "titleEn": "The Kiss",
+      "subtitle": "古斯塔夫·克里姆特 · 1908",
+      "aliases": [
+        "吻",
+        "克里姆特的吻",
+        "亲吻",
+        "The Kiss",
+        "Klimt Kiss"
+      ],
+      "image": "assets/art/the-kiss.webp",
+      "width": 718,
+      "height": 720
+    },
+    {
+      "id": "impression-sunrise",
+      "category": "art",
+      "title": "印象·日出",
+      "titleEn": "Impression, Sunrise",
+      "subtitle": "克劳德·莫奈 · 1872",
+      "aliases": [
+        "印象日出",
+        "印象·日出",
+        "日出印象",
+        "莫奈日出",
+        "Impression Sunrise"
+      ],
+      "image": "assets/art/impression-sunrise.webp",
+      "width": 720,
+      "height": 559
+    },
+    {
+      "id": "creation-of-adam",
+      "category": "art",
+      "title": "创造亚当",
+      "titleEn": "The Creation of Adam",
+      "subtitle": "米开朗基罗 · 约1512",
+      "aliases": [
+        "创造亚当",
+        "创世纪",
+        "上帝创造亚当",
+        "Creation of Adam"
+      ],
+      "image": "assets/art/creation-of-adam.webp",
+      "width": 720,
+      "height": 327
+    },
+    {
+      "id": "night-watch",
+      "category": "art",
+      "title": "夜巡",
+      "titleEn": "The Night Watch",
+      "subtitle": "伦勃朗 · 1642",
+      "aliases": [
+        "夜巡",
+        "伦勃朗夜巡",
+        "The Night Watch",
+        "Night Watch"
+      ],
+      "image": "assets/art/night-watch.webp",
+      "width": 720,
+      "height": 586
+    },
+    {
+      "id": "wanderer-fog",
+      "category": "art",
+      "title": "雾海上的旅人",
+      "titleEn": "Wanderer above the Sea of Fog",
+      "subtitle": "卡斯帕·大卫·弗里德里希 · 1818",
+      "aliases": [
+        "雾海上的旅人",
+        "雾海旅人",
+        "雾海上的漫游者",
+        "Wanderer above the Sea of Fog"
+      ],
+      "image": "assets/art/wanderer-fog.webp",
+      "width": 561,
+      "height": 720
+    },
+    {
+      "id": "cafe-terrace",
+      "category": "art",
+      "title": "夜晚露天咖啡座",
+      "titleEn": "Café Terrace at Night",
+      "subtitle": "文森特·梵高 · 1888",
+      "aliases": [
+        "夜晚露天咖啡座",
+        "星空下的咖啡馆",
+        "夜晚的咖啡馆",
+        "露天咖啡座",
+        "夜间咖啡馆",
+        "Cafe Terrace at Night"
+      ],
+      "image": "assets/art/cafe-terrace.webp",
+      "width": 577,
+      "height": 720
+    },
+    {
+      "id": "persistence-of-memory",
+      "category": "art",
+      "title": "记忆的永恒",
+      "titleEn": "The Persistence of Memory",
+      "subtitle": "萨尔瓦多·达利 · 1931",
+      "aliases": [
+        "记忆的永恒",
+        "永恒的记忆",
+        "融化的钟表",
+        "软钟",
+        "达利",
+        "Persistence of Memory"
+      ],
+      "image": "assets/art/persistence-of-memory.webp",
+      "width": 371,
+      "height": 268
+    },
+    {
+      "id": "guernica",
+      "category": "art",
+      "title": "格尔尼卡",
+      "titleEn": "Guernica",
+      "subtitle": "巴勃罗·毕加索 · 1937",
+      "aliases": [
+        "格尔尼卡",
+        "毕加索格尔尼卡",
+        "Guernica"
+      ],
+      "image": "assets/art/guernica.webp",
+      "width": 464,
+      "height": 211
+    },
+    {
+      "id": "school-of-athens",
+      "category": "art",
+      "title": "雅典学院",
+      "titleEn": "The School of Athens",
+      "subtitle": "拉斐尔 · 1511",
+      "aliases": [
+        "雅典学院",
+        "School of Athens",
+        "The School of Athens"
+      ],
+      "image": "assets/art/school-of-athens.webp",
+      "width": 680,
+      "height": 528
+    },
+    {
+      "id": "las-meninas",
+      "category": "art",
+      "title": "宫娥",
+      "titleEn": "Las Meninas",
+      "subtitle": "迭戈·委拉斯开兹 · 1656",
+      "aliases": [
+        "宫娥",
+        "宫女",
+        "Las Meninas"
+      ],
+      "image": "assets/art/las-meninas.webp",
+      "width": 591,
+      "height": 680
+    },
+    {
+      "id": "grande-jatte",
+      "category": "art",
+      "title": "大碗岛的星期天下午",
+      "titleEn": "A Sunday Afternoon on the Island of La Grande Jatte",
+      "subtitle": "乔治·修拉 · 1886",
+      "aliases": [
+        "大碗岛的星期天下午",
+        "大碗岛的星期天",
+        "大碗岛",
+        "星期天下午",
+        "La Grande Jatte",
+        "Sunday Afternoon"
+      ],
+      "image": "assets/art/grande-jatte.webp",
+      "width": 680,
+      "height": 453
+    },
+    {
+      "id": "nighthawks",
+      "category": "art",
+      "title": "夜鹰",
+      "titleEn": "Nighthawks",
+      "subtitle": "爱德华·霍珀 · 1942",
+      "aliases": [
+        "夜鹰",
+        "夜游者",
+        "深夜食堂",
+        "Nighthawks"
+      ],
+      "image": "assets/art/nighthawks.webp",
+      "width": 680,
+      "height": 371
+    },
+    {
+      "id": "son-of-man",
+      "category": "art",
+      "title": "人类之子",
+      "titleEn": "The Son of Man",
+      "subtitle": "勒内·马格里特 · 1964",
+      "aliases": [
+        "人类之子",
+        "青苹果",
+        "绿苹果男人",
+        "马格里特",
+        "The Son of Man",
+        "Son of Man"
+      ],
+      "image": "assets/art/son-of-man.webp",
+      "width": 276,
+      "height": 362
+    },
+    {
+      "id": "water-lilies",
+      "category": "art",
+      "title": "睡莲",
+      "titleEn": "Water Lilies",
+      "subtitle": "克劳德·莫奈 · 1906",
+      "aliases": [
+        "睡莲",
+        "莫奈睡莲",
+        "莲花",
+        "Water Lilies"
+      ],
+      "image": "assets/art/water-lilies.webp",
+      "width": 680,
+      "height": 653
+    },
+    {
+      "id": "arnolfini-portrait",
+      "category": "art",
+      "title": "阿诺芬尼夫妇像",
+      "titleEn": "Arnolfini Portrait",
+      "subtitle": "扬·凡·艾克 · 1434",
+      "aliases": [
+        "阿诺芬尼夫妇像",
+        "阿诺芬尼夫妇",
+        "阿尔诺菲尼夫妇像",
+        "Arnolfini Portrait"
+      ],
+      "image": "assets/art/arnolfini-portrait.webp",
+      "width": 497,
+      "height": 680
+    },
+    {
+      "id": "whistlers-mother",
+      "category": "art",
+      "title": "惠斯勒的母亲",
+      "titleEn": "Whistler's Mother",
+      "subtitle": "詹姆斯·惠斯勒 · 1871",
+      "aliases": [
+        "惠斯勒的母亲",
+        "灰与黑的协奏曲",
+        "Whistlers Mother",
+        "Whistler's Mother"
+      ],
+      "image": "assets/art/whistlers-mother.webp",
+      "width": 680,
+      "height": 605
+    },
+    {
+      "id": "the-swing",
+      "category": "art",
+      "title": "秋千",
+      "titleEn": "The Swing",
+      "subtitle": "让-奥诺雷·弗拉戈纳尔 · 1767",
+      "aliases": [
+        "秋千",
+        "荡秋千",
+        "The Swing"
+      ],
+      "image": "assets/art/the-swing.webp",
+      "width": 526,
+      "height": 680
+    },
+    {
+      "id": "ophelia",
+      "category": "art",
+      "title": "奥菲莉娅",
+      "titleEn": "Ophelia",
+      "subtitle": "约翰·埃弗里特·米莱 · 1852",
+      "aliases": [
+        "奥菲莉娅",
+        "奥菲利亚",
+        "Ophelia"
+      ],
+      "image": "assets/art/ophelia.webp",
+      "width": 680,
+      "height": 463
+    },
+    {
+      "id": "napoleon-alps",
+      "category": "art",
+      "title": "拿破仑翻越阿尔卑斯山",
+      "titleEn": "Napoleon Crossing the Alps",
+      "subtitle": "雅克-路易·大卫 · 1801",
+      "aliases": [
+        "拿破仑翻越阿尔卑斯山",
+        "拿破仑跨越阿尔卑斯山",
+        "跨越阿尔卑斯山的拿破仑",
+        "拿破仑",
+        "Napoleon Crossing the Alps"
+      ],
+      "image": "assets/art/napoleon-alps.webp",
+      "width": 569,
+      "height": 680
+    },
+    {
+      "id": "the-gleaners",
+      "category": "art",
+      "title": "拾穗者",
+      "titleEn": "The Gleaners",
+      "subtitle": "让-弗朗索瓦·米勒 · 1857",
+      "aliases": [
+        "拾穗者",
+        "拾穗",
+        "米勒拾穗者",
+        "The Gleaners",
+        "Gleaners"
+      ],
+      "image": "assets/art/the-gleaners.webp",
+      "width": 680,
+      "height": 509
+    },
+    {
+      "id": "mondrian-composition",
+      "category": "art",
+      "title": "红黄蓝构图",
+      "titleEn": "Composition with Red, Blue and Yellow",
+      "subtitle": "皮特·蒙德里安 · 1930",
+      "aliases": [
+        "红黄蓝构图",
+        "红黄蓝的构成",
+        "蒙德里安",
+        "格子画",
+        "Composition with Red Blue and Yellow",
+        "Mondrian"
+      ],
+      "image": "assets/art/mondrian-composition.webp",
+      "width": 671,
+      "height": 680
+    },
+    {
+      "id": "campbells-soup",
+      "category": "art",
+      "title": "金宝汤罐头",
+      "titleEn": "Campbell's Soup Cans",
+      "subtitle": "安迪·沃霍尔 · 1962",
+      "aliases": [
+        "金宝汤罐头",
+        "康宝汤罐头",
+        "汤罐头",
+        "安迪沃霍尔",
+        "Campbells Soup Cans",
+        "Campbell's Soup Cans"
+      ],
+      "image": "assets/art/campbells-soup.webp",
+      "width": 680,
+      "height": 395
+    },
+    {
+      "id": "pollock-no-31",
+      "category": "art",
+      "title": "第5号，1948",
+      "titleEn": "No. 5, 1948",
+      "subtitle": "杰克逊·波洛克 · 1948",
+      "aliases": [
+        "第5号",
+        "第五号",
+        "波洛克",
+        "滴画",
+        "No 5 1948",
+        "No. 5, 1948",
+        "Pollock"
+      ],
+      "image": "assets/art/pollock-no-31.webp",
+      "width": 221,
+      "height": 449
+    },
+    {
+      "id": "the-dance",
+      "category": "art",
+      "title": "舞蹈",
+      "titleEn": "The Dance",
+      "subtitle": "亨利·马蒂斯 · 1910",
+      "aliases": [
+        "舞蹈",
+        "马蒂斯舞蹈",
+        "跳舞",
+        "The Dance",
+        "La Danse"
+      ],
+      "image": "assets/art/the-dance.webp",
+      "width": 680,
+      "height": 456
+    },
+    {
+      "id": "raft-of-medusa",
+      "category": "art",
+      "title": "梅杜萨之筏",
+      "titleEn": "The Raft of the Medusa",
+      "subtitle": "泰奥多尔·席里柯 · 1819",
+      "aliases": [
+        "梅杜萨之筏",
+        "美杜莎之筏",
+        "Raft of the Medusa"
+      ],
+      "image": "assets/art/raft-of-medusa.webp",
+      "width": 680,
+      "height": 464
+    },
+    {
+      "id": "garden-of-earthly-delights",
+      "category": "art",
+      "title": "人间乐园",
+      "titleEn": "The Garden of Earthly Delights",
+      "subtitle": "希罗尼穆斯·博斯 · 约1500",
+      "aliases": [
+        "人间乐园",
+        "尘世乐园",
+        "Garden of Earthly Delights"
+      ],
+      "image": "assets/art/garden-of-earthly-delights.webp",
+      "width": 680,
+      "height": 387
+    },
+    {
+      "id": "bedroom-in-arles",
+      "category": "art",
+      "title": "在阿尔勒的卧室",
+      "titleEn": "Bedroom in Arles",
+      "subtitle": "文森特·梵高 · 1888",
+      "aliases": [
+        "在阿尔勒的卧室",
+        "阿尔勒的卧室",
+        "梵高的卧室",
+        "卧室",
+        "Bedroom in Arles"
+      ],
+      "image": "assets/art/bedroom-in-arles.webp",
+      "width": 680,
+      "height": 540
+    },
+    {
+      "id": "lady-with-ermine",
+      "category": "art",
+      "title": "抱银鼠的女子",
+      "titleEn": "Lady with an Ermine",
+      "subtitle": "列奥纳多·达·芬奇 · 约1490",
+      "aliases": [
+        "抱银鼠的女子",
+        "抱貂女子",
+        "银貂女子",
+        "Lady with an Ermine"
+      ],
+      "image": "assets/art/lady-with-ermine.webp",
+      "width": 506,
+      "height": 680
+    },
+    {
+      "id": "moulin-de-la-galette",
+      "category": "art",
+      "title": "煎饼磨坊的舞会",
+      "titleEn": "Bal du moulin de la Galette",
+      "subtitle": "皮埃尔-奥古斯特·雷诺阿 · 1876",
+      "aliases": [
+        "煎饼磨坊的舞会",
+        "红磨坊的舞会",
+        "煎饼磨坊",
+        "Bal du moulin de la Galette"
+      ],
+      "image": "assets/art/moulin-de-la-galette.webp",
+      "width": 680,
+      "height": 506
+    },
+    {
+      "id": "christinas-world",
+      "category": "art",
+      "title": "克里斯蒂娜的世界",
+      "titleEn": "Christina's World",
+      "subtitle": "安德鲁·怀斯 · 1948",
+      "aliases": [
+        "克里斯蒂娜的世界",
+        "克里斯汀娜的世界",
+        "Christinas World",
+        "Christina's World"
+      ],
+      "image": "assets/art/christinas-world.webp",
+      "width": 395,
+      "height": 265
+    },
+    {
+      "id": "alb-abbey-road",
+      "category": "albums",
+      "title": "艾比路",
+      "titleEn": "Abbey Road",
+      "subtitle": "The Beatles · 1969",
+      "aliases": [
+        "艾比路",
+        "披头士",
+        "Abbey Road",
+        "Beatles"
+      ],
+      "image": "assets/albums/alb-abbey-road.webp",
+      "width": 640,
+      "height": 640
+    },
+    {
+      "id": "alb-dark-side",
+      "category": "albums",
+      "title": "月之暗面",
+      "titleEn": "The Dark Side of the Moon",
+      "subtitle": "Pink Floyd · 1973",
+      "aliases": [
+        "月之暗面",
+        "平克弗洛伊德",
+        "三棱镜",
+        "Dark Side of the Moon",
+        "Pink Floyd"
+      ],
+      "image": "assets/albums/alb-dark-side.webp",
+      "width": 640,
+      "height": 640
+    },
+    {
+      "id": "alb-nevermind",
+      "category": "albums",
+      "title": "Nevermind",
+      "titleEn": "Nevermind",
+      "subtitle": "Nirvana · 1991",
+      "aliases": [
+        "Nevermind",
+        "涅槃",
+        "涅槃乐队",
+        "Nirvana"
+      ],
+      "image": "assets/albums/alb-nevermind.webp",
+      "width": 300,
+      "height": 300
+    },
+    {
+      "id": "alb-thriller",
+      "category": "albums",
+      "title": "颤栗",
+      "titleEn": "Thriller",
+      "subtitle": "Michael Jackson · 1982",
+      "aliases": [
+        "颤栗",
+        "Thriller",
+        "迈克尔杰克逊"
+      ],
+      "image": "assets/albums/alb-thriller.webp",
+      "width": 300,
+      "height": 300
+    },
+    {
+      "id": "alb-velvet-banana",
+      "category": "albums",
+      "title": "地下丝绒与妮可",
+      "titleEn": "The Velvet Underground & Nico",
+      "subtitle": "Velvet Underground · 1967",
+      "aliases": [
+        "地下丝绒",
+        "香蕉",
+        "地下丝绒与妮可",
+        "Velvet Underground"
+      ],
+      "image": "assets/albums/alb-velvet-banana.webp",
+      "width": 300,
+      "height": 300
+    },
+    {
+      "id": "alb-sgt-pepper",
+      "category": "albums",
+      "title": "佩珀军士",
+      "titleEn": "Sgt. Pepper's Lonely Hearts Club Band",
+      "subtitle": "The Beatles · 1967",
+      "aliases": [
+        "佩珀军士",
+        "寂寞芳心俱乐部",
+        "Sgt Pepper"
+      ],
+      "image": "assets/albums/alb-sgt-pepper.webp",
+      "width": 316,
+      "height": 316
+    },
+    {
+      "id": "alb-rumours",
+      "category": "albums",
+      "title": "Rumours",
+      "titleEn": "Rumours",
+      "subtitle": "Fleetwood Mac · 1977",
+      "aliases": [
+        "Rumours",
+        "佛利伍麦克",
+        "Fleetwood Mac"
+      ],
+      "image": "assets/albums/alb-rumours.webp",
+      "width": 300,
+      "height": 300
+    },
+    {
+      "id": "alb-born-usa",
+      "category": "albums",
+      "title": "生于美国",
+      "titleEn": "Born in the U.S.A.",
+      "subtitle": "Bruce Springsteen · 1984",
+      "aliases": [
+        "生于美国",
+        "Born in the USA",
+        "Springsteen"
+      ],
+      "image": "assets/albums/alb-born-usa.webp",
+      "width": 300,
+      "height": 300
+    },
+    {
+      "id": "alb-purple-rain",
+      "category": "albums",
+      "title": "紫雨",
+      "titleEn": "Purple Rain",
+      "subtitle": "Prince · 1984",
+      "aliases": [
+        "紫雨",
+        "Purple Rain",
+        "Prince"
+      ],
+      "image": "assets/albums/alb-purple-rain.webp",
+      "width": 300,
+      "height": 300
+    },
+    {
+      "id": "alb-ok-computer",
+      "category": "albums",
+      "title": "OK Computer",
+      "titleEn": "OK Computer",
+      "subtitle": "Radiohead · 1997",
+      "aliases": [
+        "OK Computer",
+        "电台司令",
+        "Radiohead"
+      ],
+      "image": "assets/albums/alb-ok-computer.webp",
+      "width": 316,
+      "height": 316
+    },
+    {
+      "id": "alb-1989",
+      "category": "albums",
+      "title": "1989",
+      "titleEn": "1989",
+      "subtitle": "Taylor Swift · 2014",
+      "aliases": [
+        "1989",
+        "泰勒1989"
+      ],
+      "image": "assets/albums/alb-1989.webp",
+      "width": 300,
+      "height": 300
+    },
+    {
+      "id": "alb-hotel-california",
+      "category": "albums",
+      "title": "加州旅馆",
+      "titleEn": "Hotel California",
+      "subtitle": "Eagles · 1976",
+      "aliases": [
+        "加州旅馆",
+        "老鹰乐队",
+        "Hotel California",
+        "Eagles"
+      ],
+      "image": "assets/albums/alb-hotel-california.webp",
+      "width": 300,
+      "height": 300
+    },
+    {
+      "id": "alb-kind-of-blue",
+      "category": "albums",
+      "title": "泛蓝调调",
+      "titleEn": "Kind of Blue",
+      "subtitle": "Miles Davis · 1959",
+      "aliases": [
+        "泛蓝调调",
+        "Kind of Blue",
+        "迈尔斯戴维斯",
+        "Miles Davis"
+      ],
+      "image": "assets/albums/alb-kind-of-blue.webp",
+      "width": 316,
+      "height": 316
+    },
+    {
+      "id": "alb-ram",
+      "category": "albums",
+      "title": "随机存取记忆",
+      "titleEn": "Random Access Memories",
+      "subtitle": "Daft Punk · 2013",
+      "aliases": [
+        "随机存取记忆",
+        "蠢朋克",
+        "Random Access Memories",
+        "Daft Punk"
+      ],
+      "image": "assets/albums/alb-ram.webp",
+      "width": 300,
+      "height": 300
+    },
+    {
+      "id": "alb-tpab",
+      "category": "albums",
+      "title": "To Pimp a Butterfly",
+      "titleEn": "To Pimp a Butterfly",
+      "subtitle": "Kendrick Lamar · 2015",
+      "aliases": [
+        "To Pimp a Butterfly",
+        "肯德里克拉马尔",
+        "Kendrick Lamar"
+      ],
+      "image": "assets/albums/alb-tpab.webp",
+      "width": 300,
+      "height": 300
+    },
+    {
+      "id": "alb-aladdin-sane",
+      "category": "albums",
+      "title": "Aladdin Sane",
+      "titleEn": "Aladdin Sane",
+      "subtitle": "David Bowie · 1973",
+      "aliases": [
+        "Aladdin Sane",
+        "大卫鲍伊",
+        "闪电妆",
+        "David Bowie",
+        "Bowie"
+      ],
+      "image": "assets/albums/alb-aladdin-sane.webp",
+      "width": 300,
+      "height": 300
+    },
+    {
+      "id": "alb-unknown-pleasures",
+      "category": "albums",
+      "title": "未知的愉悦",
+      "titleEn": "Unknown Pleasures",
+      "subtitle": "Joy Division · 1979",
+      "aliases": [
+        "未知的愉悦",
+        "脉冲星",
+        "快乐小分队",
+        "Unknown Pleasures",
+        "Joy Division"
+      ],
+      "image": "assets/albums/alb-unknown-pleasures.webp",
+      "width": 316,
+      "height": 316
+    },
+    {
+      "id": "alb-london-calling",
+      "category": "albums",
+      "title": "伦敦呼唤",
+      "titleEn": "London Calling",
+      "subtitle": "The Clash · 1979",
+      "aliases": [
+        "伦敦呼唤",
+        "冲撞乐队",
+        "London Calling",
+        "The Clash"
+      ],
+      "image": "assets/albums/alb-london-calling.webp",
+      "width": 300,
+      "height": 300
+    },
+    {
+      "id": "alb-night-at-opera",
+      "category": "albums",
+      "title": "歌剧之夜",
+      "titleEn": "A Night at the Opera",
+      "subtitle": "Queen · 1975",
+      "aliases": [
+        "歌剧之夜",
+        "皇后乐队",
+        "波西米亚狂想曲",
+        "A Night at the Opera"
+      ],
+      "image": "assets/albums/alb-night-at-opera.webp",
+      "width": 300,
+      "height": 300
+    },
+    {
+      "id": "alb-the-wall",
+      "category": "albums",
+      "title": "迷墙",
+      "titleEn": "The Wall",
+      "subtitle": "Pink Floyd · 1979",
+      "aliases": [
+        "迷墙",
+        "The Wall"
+      ],
+      "image": "assets/albums/alb-the-wall.webp",
+      "width": 640,
+      "height": 640
+    },
+    {
+      "id": "alb-wish-you-were-here",
+      "category": "albums",
+      "title": "愿你在此",
+      "titleEn": "Wish You Were Here",
+      "subtitle": "Pink Floyd · 1975",
+      "aliases": [
+        "愿你在此",
+        "燃烧的握手",
+        "Wish You Were Here"
+      ],
+      "image": "assets/albums/alb-wish-you-were-here.webp",
+      "width": 300,
+      "height": 300
+    },
+    {
+      "id": "alb-appetite",
+      "category": "albums",
+      "title": "毁灭的欲望",
+      "titleEn": "Appetite for Destruction",
+      "subtitle": "Guns N' Roses · 1987",
+      "aliases": [
+        "毁灭的欲望",
+        "枪花",
+        "枪与玫瑰",
+        "Appetite for Destruction",
+        "Guns N Roses"
+      ],
+      "image": "assets/albums/alb-appetite.webp",
+      "width": 316,
+      "height": 316
+    },
+    {
+      "id": "alb-blonde",
+      "category": "albums",
+      "title": "Blonde",
+      "titleEn": "Blonde",
+      "subtitle": "Frank Ocean · 2016",
+      "aliases": [
+        "Blonde",
+        "法海",
+        "Frank Ocean"
+      ],
+      "image": "assets/albums/alb-blonde.webp",
+      "width": 316,
+      "height": 316
+    },
+    {
+      "id": "alb-igor",
+      "category": "albums",
+      "title": "IGOR",
+      "titleEn": "Igor",
+      "subtitle": "Tyler, the Creator · 2019",
+      "aliases": [
+        "IGOR",
+        "Igor",
+        "Tyler the Creator"
+      ],
+      "image": "assets/albums/alb-igor.webp",
+      "width": 316,
+      "height": 316
+    },
+    {
+      "id": "alb-after-hours",
+      "category": "albums",
+      "title": "After Hours",
+      "titleEn": "After Hours",
+      "subtitle": "The Weeknd · 2020",
+      "aliases": [
+        "After Hours",
+        "盆栽哥",
+        "The Weeknd"
+      ],
+      "image": "assets/albums/alb-after-hours.webp",
+      "width": 300,
+      "height": 300
+    },
+    {
+      "id": "alb-21",
+      "category": "albums",
+      "title": "21",
+      "titleEn": "21",
+      "subtitle": "Adele · 2011",
+      "aliases": [
+        "21",
+        "阿黛尔",
+        "Adele"
+      ],
+      "image": "assets/albums/alb-21.webp",
+      "width": 300,
+      "height": 298
+    },
+    {
+      "id": "alb-am",
+      "category": "albums",
+      "title": "AM",
+      "titleEn": "AM",
+      "subtitle": "Arctic Monkeys · 2013",
+      "aliases": [
+        "AM",
+        "北极猴子",
+        "Arctic Monkeys"
+      ],
+      "image": "assets/albums/alb-am.webp",
+      "width": 300,
+      "height": 300
+    },
+    {
+      "id": "alb-currents",
+      "category": "albums",
+      "title": "Currents",
+      "titleEn": "Currents",
+      "subtitle": "Tame Impala · 2015",
+      "aliases": [
+        "Currents",
+        "Tame Impala"
+      ],
+      "image": "assets/albums/alb-currents.webp",
+      "width": 316,
+      "height": 316
+    },
+    {
+      "id": "alb-demon-days",
+      "category": "albums",
+      "title": "恶魔的日子",
+      "titleEn": "Demon Days",
+      "subtitle": "Gorillaz · 2005",
+      "aliases": [
+        "恶魔的日子",
+        "街头霸王乐队",
+        "猩猩乐队",
+        "Demon Days",
+        "Gorillaz"
+      ],
+      "image": "assets/albums/alb-demon-days.webp",
+      "width": 300,
+      "height": 300
+    },
+    {
+      "id": "alb-graduation",
+      "category": "albums",
+      "title": "毕业",
+      "titleEn": "Graduation",
+      "subtitle": "Kanye West · 2007",
+      "aliases": [
+        "毕业",
+        "侃爷",
+        "Graduation",
+        "Kanye West"
+      ],
+      "image": "assets/albums/alb-graduation.webp",
+      "width": 300,
+      "height": 300
+    },
+    {
+      "id": "alb-bad",
+      "category": "albums",
+      "title": "Bad",
+      "titleEn": "Bad",
+      "subtitle": "Michael Jackson · 1987",
+      "aliases": [
+        "Bad",
+        "飙"
+      ],
+      "image": "assets/albums/alb-bad.webp",
+      "width": 300,
+      "height": 300
+    },
+    {
+      "id": "alb-discovery",
+      "category": "albums",
+      "title": "Discovery",
+      "titleEn": "Discovery",
+      "subtitle": "Daft Punk · 2001",
+      "aliases": [
+        "Discovery",
+        "发现"
+      ],
+      "image": "assets/albums/alb-discovery.webp",
+      "width": 316,
+      "height": 316
+    },
+    {
+      "id": "alb-back-in-black",
+      "category": "albums",
+      "title": "Back in Black",
+      "titleEn": "Back in Black",
+      "subtitle": "AC/DC · 1980",
+      "aliases": [
+        "Back in Black",
+        "ACDC",
+        "AC/DC"
+      ],
+      "image": "assets/albums/alb-back-in-black.webp",
+      "width": 640,
+      "height": 640
+    },
+    {
+      "id": "alb-ziggy",
+      "category": "albums",
+      "title": "齐格星尘",
+      "titleEn": "Ziggy Stardust",
+      "subtitle": "David Bowie · 1972",
+      "aliases": [
+        "齐格星尘",
+        "Ziggy Stardust"
+      ],
+      "image": "assets/albums/alb-ziggy.webp",
+      "width": 321,
+      "height": 310
+    },
+    {
+      "id": "alb-jay-fantasy",
+      "category": "albums",
+      "title": "范特西",
+      "titleEn": "Fantasy",
+      "subtitle": "周杰伦 · 2001",
+      "aliases": [
+        "范特西",
+        "周杰伦范特西",
+        "Fantasy"
+      ],
+      "image": "assets/albums/alb-jay-fantasy.webp",
+      "width": 295,
+      "height": 337
+    },
+    {
+      "id": "alb-jay-yehuimei",
+      "category": "albums",
+      "title": "叶惠美",
+      "titleEn": "Ye Hui Mei",
+      "subtitle": "周杰伦 · 2003",
+      "aliases": [
+        "叶惠美",
+        "以父之名",
+        "Ye Hui Mei"
+      ],
+      "image": "assets/albums/alb-jay-yehuimei.webp",
+      "width": 317,
+      "height": 316
+    },
+    {
+      "id": "alb-jay-chopin",
+      "category": "albums",
+      "title": "十一月的萧邦",
+      "titleEn": "November's Chopin",
+      "subtitle": "周杰伦 · 2005",
+      "aliases": [
+        "十一月的萧邦",
+        "夜曲",
+        "Novembers Chopin"
+      ],
+      "image": "assets/albums/alb-jay-chopin.webp",
+      "width": 316,
+      "height": 316
+    },
+    {
+      "id": "alb-jay-still-fantasy",
+      "category": "albums",
+      "title": "依然范特西",
+      "titleEn": "Still Fantasy",
+      "subtitle": "周杰伦 · 2006",
+      "aliases": [
+        "依然范特西",
+        "Still Fantasy"
+      ],
+      "image": "assets/albums/alb-jay-still-fantasy.webp",
+      "width": 316,
+      "height": 316
+    },
+    {
+      "id": "alb-american-idiot",
+      "category": "albums",
+      "title": "美国白痴",
+      "titleEn": "American Idiot",
+      "subtitle": "Green Day · 2004",
+      "aliases": [
+        "美国白痴",
+        "绿日乐队",
+        "American Idiot",
+        "Green Day"
+      ],
+      "image": "assets/albums/alb-american-idiot.webp",
+      "width": 300,
+      "height": 300
+    },
+    {
+      "id": "alb-in-the-court",
+      "category": "albums",
+      "title": "绯红国王的宫殿",
+      "titleEn": "In the Court of the Crimson King",
+      "subtitle": "King Crimson · 1969",
+      "aliases": [
+        "绯红国王",
+        "绯红国王的宫殿",
+        "King Crimson",
+        "Crimson King"
+      ],
+      "image": "assets/albums/alb-in-the-court.webp",
+      "width": 307,
+      "height": 300
+    },
+    {
+      "id": "his-apollo11",
+      "category": "history",
+      "title": "阿波罗登月",
+      "titleEn": "Apollo 11 Moon Landing",
+      "subtitle": "1969 · 巴兹·奥尔德林",
+      "aliases": [
+        "阿波罗登月",
+        "登月",
+        "阿波罗11号",
+        "月球漫步",
+        "Apollo 11",
+        "Moon Landing"
+      ],
+      "image": "assets/history/his-apollo11.webp",
+      "width": 633,
+      "height": 640
+    },
+    {
+      "id": "his-vj-kiss",
+      "category": "history",
+      "title": "时代广场胜利之吻",
+      "titleEn": "V-J Day in Times Square",
+      "subtitle": "1945 · 阿尔弗雷德·艾森施泰特",
+      "aliases": [
+        "胜利之吻",
+        "时代广场胜利之吻",
+        "水兵之吻",
+        "VJ Day",
+        "Times Square Kiss"
+      ],
+      "image": "assets/history/his-vj-kiss.webp",
+      "width": 265,
+      "height": 396
+    },
+    {
+      "id": "his-lunch-skyscraper",
+      "category": "history",
+      "title": "摩天大楼上的午餐",
+      "titleEn": "Lunch atop a Skyscraper",
+      "subtitle": "1932 · 洛克菲勒中心",
+      "aliases": [
+        "摩天大楼上的午餐",
+        "高空午餐",
+        "摩天大楼午餐",
+        "钢梁午餐",
+        "Lunch atop a Skyscraper"
+      ],
+      "image": "assets/history/his-lunch-skyscraper.webp",
+      "width": 640,
+      "height": 503
+    },
+    {
+      "id": "his-iwo-jima",
+      "category": "history",
+      "title": "硫磺岛升旗",
+      "titleEn": "Raising the Flag on Iwo Jima",
+      "subtitle": "1945 · 乔·罗森塔尔",
+      "aliases": [
+        "硫磺岛升旗",
+        "硫磺岛",
+        "Iwo Jima"
+      ],
+      "image": "assets/history/his-iwo-jima.webp",
+      "width": 640,
+      "height": 485
+    },
+    {
+      "id": "his-earthrise",
+      "category": "history",
+      "title": "地出",
+      "titleEn": "Earthrise",
+      "subtitle": "1968 · 阿波罗8号",
+      "aliases": [
+        "地出",
+        "地球升起",
+        "Earthrise"
+      ],
+      "image": "assets/history/his-earthrise.webp",
+      "width": 640,
+      "height": 640
+    },
+    {
+      "id": "his-blue-marble",
+      "category": "history",
+      "title": "蓝色弹珠",
+      "titleEn": "The Blue Marble",
+      "subtitle": "1972 · 阿波罗17号",
+      "aliases": [
+        "蓝色弹珠",
+        "地球",
+        "The Blue Marble",
+        "Blue Marble"
+      ],
+      "image": "assets/history/his-blue-marble.webp",
+      "width": 640,
+      "height": 640
+    },
+    {
+      "id": "his-pale-blue-dot",
+      "category": "history",
+      "title": "暗淡蓝点",
+      "titleEn": "Pale Blue Dot",
+      "subtitle": "1990 · 旅行者1号",
+      "aliases": [
+        "暗淡蓝点",
+        "淡蓝点",
+        "Pale Blue Dot"
+      ],
+      "image": "assets/history/his-pale-blue-dot.webp",
+      "width": 453,
+      "height": 614
+    },
+    {
+      "id": "his-pillars-creation",
+      "category": "history",
+      "title": "创生之柱",
+      "titleEn": "Pillars of Creation",
+      "subtitle": "1995 · 哈勃太空望远镜",
+      "aliases": [
+        "创生之柱",
+        "鹰状星云",
+        "Pillars of Creation"
+      ],
+      "image": "assets/history/his-pillars-creation.webp",
+      "width": 640,
+      "height": 631
+    },
+    {
+      "id": "his-black-hole",
+      "category": "history",
+      "title": "首张黑洞照片",
+      "titleEn": "First Image of a Black Hole",
+      "subtitle": "2019 · 事件视界望远镜 M87*",
+      "aliases": [
+        "黑洞",
+        "黑洞照片",
+        "首张黑洞照片",
+        "甜甜圈黑洞",
+        "Black Hole",
+        "M87"
+      ],
+      "image": "assets/history/his-black-hole.webp",
+      "width": 640,
+      "height": 640
+    },
+    {
+      "id": "his-berlin-wall",
+      "category": "history",
+      "title": "柏林墙倒塌",
+      "titleEn": "Fall of the Berlin Wall",
+      "subtitle": "1989 · 德国柏林",
+      "aliases": [
+        "柏林墙",
+        "柏林墙倒塌",
+        "推倒柏林墙",
+        "Berlin Wall"
+      ],
+      "image": "assets/history/his-berlin-wall.webp",
+      "width": 640,
+      "height": 482
+    },
+    {
+      "id": "his-hindenburg",
+      "category": "history",
+      "title": "兴登堡号空难",
+      "titleEn": "Hindenburg Disaster",
+      "subtitle": "1937 · 飞艇起火",
+      "aliases": [
+        "兴登堡号",
+        "兴登堡号空难",
+        "飞艇空难",
+        "Hindenburg"
+      ],
+      "image": "assets/history/his-hindenburg.webp",
+      "width": 640,
+      "height": 511
+    },
+    {
+      "id": "his-migrant-mother",
+      "category": "history",
+      "title": "迁徙的母亲",
+      "titleEn": "Migrant Mother",
+      "subtitle": "1936 · 多萝西娅·兰格",
+      "aliases": [
+        "迁徙的母亲",
+        "移民母亲",
+        "大萧条母亲",
+        "Migrant Mother"
+      ],
+      "image": "assets/history/his-migrant-mother.webp",
+      "width": 492,
+      "height": 640
+    },
+    {
+      "id": "his-afghan-girl",
+      "category": "history",
+      "title": "阿富汗少女",
+      "titleEn": "Afghan Girl",
+      "subtitle": "1984 · 史蒂夫·麦凯瑞",
+      "aliases": [
+        "阿富汗少女",
+        "绿眼睛女孩",
+        "Afghan Girl"
+      ],
+      "image": "assets/history/his-afghan-girl.webp",
+      "width": 254,
+      "height": 400
+    },
+    {
+      "id": "his-reichstag",
+      "category": "history",
+      "title": "攻克柏林国会大厦",
+      "titleEn": "Raising a Flag over the Reichstag",
+      "subtitle": "1945 · 红旗插上国会大厦",
+      "aliases": [
+        "攻克柏林",
+        "柏林国会大厦",
+        "红旗插上国会大厦",
+        "Reichstag"
+      ],
+      "image": "assets/history/his-reichstag.webp",
+      "width": 640,
+      "height": 462
+    },
+    {
+      "id": "his-wright-flight",
+      "category": "history",
+      "title": "莱特兄弟首飞",
+      "titleEn": "Wright Brothers First Flight",
+      "subtitle": "1903 · 基蒂霍克",
+      "aliases": [
+        "莱特兄弟",
+        "莱特兄弟首飞",
+        "第一架飞机",
+        "飞机首飞",
+        "Wright Brothers"
+      ],
+      "image": "assets/history/his-wright-flight.webp",
+      "width": 640,
+      "height": 415
+    },
+    {
+      "id": "his-solvay-1927",
+      "category": "history",
+      "title": "1927索尔维会议",
+      "titleEn": "Solvay Conference 1927",
+      "subtitle": "1927 · 物理学群星合影",
+      "aliases": [
+        "索尔维会议",
+        "1927索尔维会议",
+        "物理学合影",
+        "Solvay Conference"
+      ],
+      "image": "assets/history/his-solvay-1927.webp",
+      "width": 640,
+      "height": 454
+    },
+    {
+      "id": "his-first-xray",
+      "category": "history",
+      "title": "第一张X光片",
+      "titleEn": "First X-ray Photograph",
+      "subtitle": "1895 · 伦琴夫人手骨",
+      "aliases": [
+        "X光片",
+        "第一张X光片",
+        "伦琴",
+        "手骨X光",
+        "First X-ray",
+        "X-ray"
+      ],
+      "image": "assets/history/his-first-xray.webp",
+      "width": 295,
+      "height": 432
+    },
+    {
+      "id": "his-photo-51",
+      "category": "history",
+      "title": "DNA 51号照片",
+      "titleEn": "Photo 51",
+      "subtitle": "1952 · 罗莎琳德·富兰克林",
+      "aliases": [
+        "51号照片",
+        "DNA51号照片",
+        "DNA双螺旋",
+        "Photo 51"
+      ],
+      "image": "assets/history/his-photo-51.webp",
+      "width": 634,
+      "height": 640
+    },
+    {
+      "id": "his-mlk-dream",
+      "category": "history",
+      "title": "我有一个梦想",
+      "titleEn": "I Have a Dream",
+      "subtitle": "1963 · 马丁·路德·金",
+      "aliases": [
+        "我有一个梦想",
+        "马丁路德金",
+        "华盛顿游行",
+        "I Have a Dream",
+        "Martin Luther King"
+      ],
+      "image": "assets/history/his-mlk-dream.webp",
+      "width": 419,
+      "height": 640
+    },
+    {
+      "id": "his-d-day",
+      "category": "history",
+      "title": "诺曼底登陆",
+      "titleEn": "Normandy Landings (D-Day)",
+      "subtitle": "1944 · 奥马哈海滩",
+      "aliases": [
+        "诺曼底登陆",
+        "诺曼底",
+        "D-Day",
+        "Normandy"
+      ],
+      "image": "assets/history/his-d-day.webp",
+      "width": 640,
+      "height": 515
+    },
+    {
+      "id": "his-titanic-ship",
+      "category": "history",
+      "title": "泰坦尼克号起航",
+      "titleEn": "RMS Titanic",
+      "subtitle": "1912 · 南安普敦",
+      "aliases": [
+        "泰坦尼克号",
+        "铁达尼号",
+        "Titanic"
+      ],
+      "image": "assets/history/his-titanic-ship.webp",
+      "width": 640,
+      "height": 392
+    },
+    {
+      "id": "his-woodstock",
+      "category": "history",
+      "title": "伍德斯托克音乐节",
+      "titleEn": "Woodstock",
+      "subtitle": "1969 · 美国纽约州",
+      "aliases": [
+        "伍德斯托克",
+        "伍德斯托克音乐节",
+        "Woodstock"
+      ],
+      "image": "assets/history/his-woodstock.webp",
+      "width": 463,
+      "height": 640
+    },
+    {
+      "id": "his-sputnik",
+      "category": "history",
+      "title": "斯普特尼克一号",
+      "titleEn": "Sputnik 1",
+      "subtitle": "1957 · 首颗人造卫星",
+      "aliases": [
+        "斯普特尼克",
+        "第一颗人造卫星",
+        "人造卫星",
+        "Sputnik"
+      ],
+      "image": "assets/history/his-sputnik.webp",
+      "width": 640,
+      "height": 480
+    },
+    {
+      "id": "his-gagarin",
+      "category": "history",
+      "title": "加加林进入太空",
+      "titleEn": "Yuri Gagarin",
+      "subtitle": "1961 · 人类首次太空飞行",
+      "aliases": [
+        "加加林",
+        "尤里加加林",
+        "Yuri Gagarin",
+        "Gagarin"
+      ],
+      "image": "assets/history/his-gagarin.webp",
+      "width": 480,
+      "height": 640
+    },
+    {
+      "id": "his-concorde",
+      "category": "history",
+      "title": "协和超音速客机",
+      "titleEn": "Concorde",
+      "subtitle": "1969–2003 · 超音速民航",
+      "aliases": [
+        "协和客机",
+        "协和号",
+        "超音速客机",
+        "Concorde"
+      ],
+      "image": "assets/history/his-concorde.webp",
+      "width": 640,
+      "height": 425
+    },
+    {
+      "id": "his-eniac",
+      "category": "history",
+      "title": "埃尼阿克计算机",
+      "titleEn": "ENIAC",
+      "subtitle": "1945 · 早期电子计算机",
+      "aliases": [
+        "埃尼阿克",
+        "第一台计算机",
+        "ENIAC"
+      ],
+      "image": "assets/history/his-eniac.webp",
+      "width": 640,
+      "height": 473
+    },
+    {
+      "id": "his-rosetta-stone",
+      "category": "history",
+      "title": "罗塞塔石碑",
+      "titleEn": "Rosetta Stone",
+      "subtitle": "公元前196年 · 古埃及象形文字",
+      "aliases": [
+        "罗塞塔石碑",
+        "罗塞塔",
+        "Rosetta Stone"
+      ],
+      "image": "assets/history/his-rosetta-stone.webp",
+      "width": 547,
+      "height": 640
+    },
+    {
+      "id": "his-terracotta",
+      "category": "history",
+      "title": "秦始皇兵马俑",
+      "titleEn": "Terracotta Army",
+      "subtitle": "中国西安 · 秦代",
+      "aliases": [
+        "兵马俑",
+        "秦始皇兵马俑",
+        "Terracotta Army"
+      ],
+      "image": "assets/history/his-terracotta.webp",
+      "width": 640,
+      "height": 424
+    },
+    {
+      "id": "his-first-photo",
+      "category": "history",
+      "title": "窗外景色",
+      "titleEn": "View from the Window at Le Gras",
+      "subtitle": "1826 · 人类现存最早照片",
+      "aliases": [
+        "第一张照片",
+        "人类第一张照片",
+        "窗外景色",
+        "View from the Window"
+      ],
+      "image": "assets/history/his-first-photo.webp",
+      "width": 640,
+      "height": 538
+    },
+    {
+      "id": "his-jwst-deep",
+      "category": "history",
+      "title": "韦伯首张深空场",
+      "titleEn": "Webb's First Deep Field",
+      "subtitle": "2022 · 詹姆斯·韦伯望远镜",
+      "aliases": [
+        "韦伯望远镜",
+        "韦伯深空",
+        "深空场",
+        "Webbs First Deep Field",
+        "JWST"
+      ],
+      "image": "assets/history/his-jwst-deep.webp",
+      "width": 627,
+      "height": 640
+    },
+    {
+      "id": "his-voyager-record",
+      "category": "history",
+      "title": "旅行者金唱片",
+      "titleEn": "Voyager Golden Record",
+      "subtitle": "1977 · 致外星文明的唱片",
+      "aliases": [
+        "旅行者金唱片",
+        "金唱片",
+        "旅行者号",
+        "Voyager Golden Record"
+      ],
+      "image": "assets/history/his-voyager-record.webp",
+      "width": 640,
+      "height": 640
+    },
+    {
+      "id": "his-machu-picchu",
+      "category": "history",
+      "title": "马丘比丘",
+      "titleEn": "Machu Picchu",
+      "subtitle": "秘鲁 · 印加帝国遗址",
+      "aliases": [
+        "马丘比丘",
+        "印加遗址",
+        "Machu Picchu"
+      ],
+      "image": "assets/history/his-machu-picchu.webp",
+      "width": 640,
+      "height": 427
+    },
+    {
+      "id": "his-stonehenge",
+      "category": "history",
+      "title": "巨石阵",
+      "titleEn": "Stonehenge",
+      "subtitle": "英国 · 新石器时代",
+      "aliases": [
+        "巨石阵",
+        "英国巨石阵",
+        "Stonehenge"
+      ],
+      "image": "assets/history/his-stonehenge.webp",
+      "width": 640,
+      "height": 480
+    },
+    {
+      "id": "his-easter-island",
+      "category": "history",
+      "title": "复活节岛石像",
+      "titleEn": "Moai (Easter Island)",
+      "subtitle": "智利 · 摩艾石像",
+      "aliases": [
+        "复活节岛",
+        "复活节岛石像",
+        "摩艾石像",
+        "Easter Island",
+        "Moai"
+      ],
+      "image": "assets/history/his-easter-island.webp",
+      "width": 640,
+      "height": 480
+    },
+    {
+      "id": "his-pompeii",
+      "category": "history",
+      "title": "庞贝古城",
+      "titleEn": "Pompeii",
+      "subtitle": "意大利 · 维苏威火山",
+      "aliases": [
+        "庞贝",
+        "庞贝古城",
+        "Pompeii"
+      ],
+      "image": "assets/history/his-pompeii.webp",
+      "width": 640,
+      "height": 394
+    },
+    {
+      "id": "his-petra",
+      "category": "history",
+      "title": "佩特拉古城",
+      "titleEn": "Petra",
+      "subtitle": "约旦 · 玫瑰之城",
+      "aliases": [
+        "佩特拉",
+        "佩特拉古城",
+        "约旦佩特拉",
+        "Petra"
+      ],
+      "image": "assets/history/his-petra.webp",
+      "width": 640,
+      "height": 427
+    },
+    {
+      "id": "his-angkor-wat",
+      "category": "history",
+      "title": "吴哥窟",
+      "titleEn": "Angkor Wat",
+      "subtitle": "柬埔寨 · 高棉帝国",
+      "aliases": [
+        "吴哥窟",
+        "柬埔寨吴哥窟",
+        "Angkor Wat"
+      ],
+      "image": "assets/history/his-angkor-wat.webp",
+      "width": 640,
+      "height": 435
+    },
+    {
+      "id": "his-great-wall",
+      "category": "history",
+      "title": "万里长城",
+      "titleEn": "Great Wall of China",
+      "subtitle": "中国",
+      "aliases": [
+        "长城",
+        "万里长城",
+        "Great Wall"
+      ],
+      "image": "assets/history/his-great-wall.webp",
+      "width": 640,
+      "height": 425
+    },
+    {
+      "id": "his-iss",
+      "category": "history",
+      "title": "国际空间站",
+      "titleEn": "International Space Station",
+      "subtitle": "近地轨道实验室",
+      "aliases": [
+        "国际空间站",
+        "空间站",
+        "ISS",
+        "International Space Station"
+      ],
+      "image": "assets/history/his-iss.webp",
+      "width": 640,
+      "height": 425
+    },
+    {
+      "id": "his-mars-rover",
+      "category": "history",
+      "title": "火星车自拍",
+      "titleEn": "Curiosity Mars Rover",
+      "subtitle": "NASA · 好奇号火星车",
+      "aliases": [
+        "火星车",
+        "好奇号",
+        "火星探测器",
+        "Mars Rover",
+        "Curiosity"
+      ],
+      "image": "assets/history/his-mars-rover.webp",
+      "width": 464,
+      "height": 640
+    }
+  ]
+}
